@@ -315,3 +315,32 @@ def test_entry_price_without_tab():
     assert entry_price({"flights": [{"price": 6530}]}) == 6530
     assert entry_price({"flights": [{"price": 6530}], "tab_price": None}) == 6530
     assert entry_price({"flights": []}) is None
+
+
+def test_history_keeps_search_and_top_flights(tmp_path):
+    r = make_route(days=1)
+    res = run([(r, dt.date(2027, 1, 1))], lambda *a: [flight(p) for p in (7000, 6000, 9000)])[1][0]
+    st = Storage(tmp_path)
+    st.append_history(r.key, START, res, "THB", r.search_key, top_n=2)
+    [row] = st.read_history(r.key, search=r.search_key)
+    assert row["min_price"] == "6000" and row["search"] == r.search_key and row["quality"] == ""
+    flights = st.read_flights(r.key)
+    assert [(f["rank"], f["price"]) for f in flights] == [("1", "6000"), ("2", "7000")]
+    assert st.read_history(r.key, search="other") == []
+
+
+def test_old_history_file_is_upgraded_not_dropped(tmp_path):
+    r = make_route(days=1)
+    st = Storage(tmp_path)
+    path = st.history_path(r.key, START)
+    path.parent.mkdir(parents=True)
+    old_header = "observed_at,depart_date,min_price,currency,airline,stops,duration_min,dep_time,arr_time,n_results,price_level,status"  # noqa: E501
+    path.write_text(
+        old_header + "\n2026-12-05T06:40:00+07:00,2027-01-01,8188,THB,X,1,,,,3,,ok\n", "utf-8"
+    )
+    res = run([(r, dt.date(2027, 1, 1))], lambda *a: [flight(6000)])[1][0]
+    st.append_history(r.key, START, res, "THB", r.search_key)
+    rows = st.read_history(r.key)
+    assert [x["min_price"] for x in rows] == ["8188", "6000"]
+    assert rows[0]["search"] == "" and rows[1]["search"] == r.search_key
+    assert path.read_text("utf-8").splitlines()[0].endswith(",tab_price,search,quality")

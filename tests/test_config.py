@@ -93,3 +93,12 @@ def test_several_airports(tmp_path):
     assert cfg.routes[0].origin == "BKK/DMK"
     with pytest.raises(ConfigError, match="routes.0.from"):
         load_config(write(tmp_path, BASE.replace("from: CNX", "from: [BKK, dmk]")))
+
+
+def test_search_key_names_what_was_searched(tmp_path):
+    text = BASE.replace("from: CNX", "from: [BKK, DMK]") + "    max_stops: 0\n"
+    cfg = load_config(write(tmp_path, text))
+    assert cfg.routes[0].search_key == "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+    text += "    exclude_airlines: [vz, FD]\n    max_duration_h: 8\n"
+    key = load_config(write(tmp_path, text)).routes[0].search_key
+    assert key.endswith("|max_h:8|exclude:FD,VZ")

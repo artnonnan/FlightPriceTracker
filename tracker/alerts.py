@@ -55,6 +55,16 @@ class AlertResult:
         return "\n\n".join(self.messages)
 
 
+def _baseline(best: Offer, route: Route, now: dt.datetime) -> dict[str, Any]:
+    """The price new lows are compared with, tagged with the search it came from."""
+    return {
+        "price": best.price,
+        "depart_date": best.date,
+        "search": route.search_key,
+        "observed_at": now.isoformat(timespec="seconds"),
+    }
+
+
 def current_offers(route: Route, latest: dict[str, Any], today: dt.date) -> list[Offer]:
     """Cheapest flight per upcoming departure date, cheapest first."""
     offers = []
@@ -63,7 +73,7 @@ def current_offers(route: Route, latest: dict[str, Any], today: dt.date) -> list
         if date < today or not (route.depart_from <= date <= route.depart_to):
             continue
         flights = entry.get("flights") or []
-        if not flights:
+        if not flights or entry.get("search", route.search_key) != route.search_key:
             continue
         f = flights[0]
         offers.append(
@@ -114,11 +124,12 @@ def evaluate(
 
         # --- new_low --------------------------------------------------------
         low = rs.get("low")
+        if low and low.get("search", route.search_key) != route.search_key:
+            low = None  # the search changed (airports, stops...): a new baseline
         if low and low.get("depart_date", "") < today.isoformat():
             # the previous low's date has departed: restart the baseline quietly
             low = None
-            rs["low"] = {"price": best.price, "depart_date": best.date,
-                         "observed_at": now.isoformat(timespec="seconds")}  # fmt: skip
+            rs["low"] = _baseline(best, route, now)
         elif route.alert.notify_new_low:
             threshold = low["price"] * (1 - route.alert.min_drop_pct / 100) if low else None
             if low is None or (best.price < low["price"] and best.price <= threshold):
@@ -131,11 +142,9 @@ def evaluate(
                     title = f"🔻 ต่ำสุดใหม่ {baht(best.price)} (เดิม {baht(low['price'])})"
                     more = f"และอีก {others} วันที่ต่ำกว่าเดิม" if others else ""
                 parts.append("\n".join(x for x in [title, best.line(), more] if x))
-                rs["low"] = {"price": best.price, "depart_date": best.date,
-                             "observed_at": now.isoformat(timespec="seconds")}  # fmt: skip
+                rs["low"] = _baseline(best, route, now)
         if not route.alert.notify_new_low and (low is None or best.price < low["price"]):
-            rs["low"] = {"price": best.price, "depart_date": best.date,
-                         "observed_at": now.isoformat(timespec="seconds")}  # fmt: skip
+            rs["low"] = _baseline(best, route, now)
 
         # --- target_price ---------------------------------------------------
         target = route.alert.target_price

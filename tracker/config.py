@@ -31,6 +31,8 @@ class SearchDefaults(BaseModel):
     max_stops: int | None = Field(default=None, ge=0)
     max_duration_h: float | None = Field(default=None, gt=0)
     keep_top_n: int = Field(default=10, ge=1, le=50)
+    # cheapest flights per search kept for good in data/flights (airline / airport comparisons)
+    history_top_n: int = Field(default=5, ge=1, le=50)
 
 
 class AlertConfig(BaseModel):
@@ -77,6 +79,28 @@ class Route(SearchDefaults):
         if self.depart_to < self.depart_from:
             raise ValueError(f"depart_to {self.depart_to} is before depart_from {self.depart_from}")
         return self
+
+    @property
+    def search_key(self) -> str:
+        """What was searched, written on every stored row.
+
+        Rows are compared only with rows of the same search_key, so changing the
+        airports or filters starts a new series instead of deleting old data.
+        Example: "BKK/DMK>KIX|stops:0|economy|adults:1|THB".
+        """
+        stops = "any" if self.max_stops is None else str(self.max_stops)
+        parts = [
+            f"{self.origin}>{self.destination}",
+            f"stops:{stops}",
+            self.seat,
+            f"adults:{self.adults}",
+            self.currency,
+        ]
+        if self.max_duration_h is not None:
+            parts.append(f"max_h:{self.max_duration_h:g}")
+        if self.exclude_airlines:
+            parts.append("exclude:" + ",".join(sorted(a.upper() for a in self.exclude_airlines)))
+        return "|".join(parts)
 
     def depart_dates(self, today: dt.date) -> list[dt.date]:
         """Departure dates still worth searching: from today on, matching weekdays."""

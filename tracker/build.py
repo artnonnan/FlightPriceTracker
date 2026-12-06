@@ -33,8 +33,19 @@ def _quantile(values: list[int], q: float) -> float | None:
 
 def build_route(route: Route, storage: Storage, today: dt.date) -> dict[str, Any]:
     """Return {"summary": ..., "files": {relative path: data}} for one route."""
-    latest = storage.load_latest(route.key)
-    history = storage.read_history(route.key)
+    # Only data of the route's current search: rows from other airports or filters
+    # (and rows marked invalid) stay in data/ but are not compared.
+    search = route.search_key
+    latest_all = storage.load_latest(route.key)
+    latest = {
+        **latest_all,
+        "dates": {
+            d: e
+            for d, e in latest_all.get("dates", {}).items()
+            if e.get("search", search) == search
+        },
+    }
+    history = storage.read_history(route.key, search=search)
 
     # --- calendar: latest cheapest price per upcoming departure date --------
     calendar = []

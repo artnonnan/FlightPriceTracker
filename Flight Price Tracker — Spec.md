@@ -136,11 +136,21 @@ routes:
 
 ## การเก็บข้อมูลใน repo
 
-ประวัติเก็บเฉพาะเที่ยวที่ถูกสุดต่อวันต่อรอบ ส่วนรายละเอียดหลายเที่ยวเก็บแค่ผลล่าสุดแบบเขียนทับ เพื่อไม่ให้ repo โตเร็ว ประมาณ 1 route × 151 วัน × 3 รอบ ≈ 453 แถว/วัน หรือราว 15 MB/ปี (จำนวนวันจะลดลงเองเมื่อวันออกเดินทางผ่านไป)
+ประวัติเก็บเที่ยวที่ถูกสุดต่อวันต่อรอบใน `history/` และเที่ยวที่ถูกสุด `history_top_n` เที่ยว (ค่าเริ่มต้น 5) ใน `flights/` เพื่อเทียบสายการบินและสนามบิน (BKK vs DMK) ย้อนหลังได้ ประมาณ 3 route × ~110 วัน × 3 รอบ ≈ 1,000 แถว/วันใน `history/` (~35 MB/ปี) และ ≤ 5,000 แถว/วันใน `flights/` (~150 MB/ปี; จำนวนวันจะลดลงเองเมื่อวันออกเดินทางผ่านไป)
+
+**กติกาเก็บข้อมูล (ตัดสินใจ 6 ธ.ค. 2026): ไม่ลบประวัติ**
+
+- `history/` และ `flights/` เป็นแบบเขียนต่อท้ายเท่านั้น ห้ามลบหรือแก้ราคาในแถวเดิม
+- ทุกแถวมี `search` = `Route.search_key` เช่น `BKK/DMK>KIX|stops:0|economy|adults:1|THB` บอกว่าค้นด้วยสนามบินและตัวกรองอะไร เปลี่ยน config แล้วไม่ต้องลบข้อมูลเก่า: dashboard, ราคาต่ำสุดที่เคยเจอ และ alert เทียบเฉพาะแถวที่ `search` ตรงกับ config ตอนนี้ (baseline ของ alert เก็บ `search` ไว้ด้วย ถ้าไม่ตรงจะเริ่ม baseline ใหม่)
+- แถวที่รู้ว่าผิดให้ใส่ `quality=invalid:<เหตุผล>` แทนการลบ เช่น `invalid:google-error-13` (รอบที่ runner ของ GitHub โดน Google ปฏิเสธแต่บันทึกเป็น empty) แถวเหล่านี้ไม่ถูกนำไปใช้ แต่ยังอยู่ให้ตรวจย้อนหลัง
+- ไฟล์ที่เขียนด้วยคอลัมน์ชุดเก่าจะถูกเพิ่มคอลัมน์ใหม่ (ค่าว่าง) ตอนเขียนครั้งถัดไป ไม่ทิ้งแถวเดิม
+- ถ้าจำเป็นต้องย้ายข้อมูลจริงๆ (เช่น repo ใหญ่เกิน) ให้ย้ายไป `data/archive/` และบอกเจ้าของก่อน ห้ามลบ
+- `latest/` เป็น snapshot เขียนทับได้ (ไม่ใช่ประวัติ) แต่ละวันเก็บ `search` ไว้ด้วย วันที่ `search` ไม่ตรง config จะไม่ขึ้นใน dashboard จนกว่าจะค้นใหม่
 
 | ไฟล์ | เนื้อหา | วิธีเขียน |
 | --- | --- | --- |
-| `data/history/{route}/{YYYY-MM}.csv` | 1 แถวต่อ (รอบ, วันออกเดินทาง): `observed_at, depart_date, min_price, currency, airline, stops, duration_min, dep_time, arr_time, n_results, price_level, status` | append, แยกไฟล์ตามเดือนที่เก็บ |
+| `data/history/{route}/{YYYY-MM}.csv` | 1 แถวต่อ (รอบ, วันออกเดินทาง): `observed_at, depart_date, min_price, currency, airline, stops, duration_min, dep_time, arr_time, n_results, price_level, status, tab_price, search, quality` (`min_price` = ราคาแท็บ Cheapest ถ้าต่ำกว่า, `tab_price` ว่างถ้าไม่ได้ใช้) | append เท่านั้น, แยกไฟล์ตามเดือนที่เก็บ |
+| `data/flights/{route}/{YYYY-MM}.csv` | `history_top_n` แถวต่อ (รอบ, วันออกเดินทาง): `observed_at, depart_date, rank, price, currency, airlines, airline_code, from_airport, to_airport, stops, layovers, dep_time, arr_time, arr_day_offset, duration_min, search, quality` | append เท่านั้น |
 | `data/latest/{route}.json` | top N เที่ยวที่ถูกสุดต่อวันออกเดินทาง พร้อมรายละเอียด segment และ `checked_at` | เขียนทับเฉพาะวันที่ค้นสำเร็จ |
 | `data/state.json` | ราคาต่ำสุดเท่าที่เคยเจอต่อ route, alert ที่ส่งแล้ว (กันส่งซ้ำ), สถานะรอบล่าสุด | เขียนทับ |
 | `site/data/*.json` | ข้อมูลสรุปที่ dashboard ใช้ (ดูหัวข้อ Dashboard) | สร้างตอน build ไม่ commit (ใส่ `.gitignore`) |
@@ -178,7 +188,7 @@ Job `scrape` — **1 job ต่อ 1 route รันพร้อมกันบ�
 1. checkout → setup uv → `uv sync --frozen`
 2. `uv run python -m tracker scrape --route X --summary-out summaries/summary-X.json [--dry-run]` เขียนสรุปผลลงไฟล์แทน `state.json` เพราะหลาย job ใช้ `state.json` ร่วมกันไม่ได้ job จะล้ม (exit 1) เฉพาะเมื่อค้นสำเร็จไม่ถึงครึ่ง ส่วน route ที่ยังไม่มีเที่ยวบินขายเลยไม่นับว่าล้ม
 3. อัปโหลดสรุปผลเป็น artifact
-4. commit เฉพาะ `data/history/X/` กับ `data/latest/X.json` ด้วยข้อความ `data: X 2026-12-06 21:10 (+151 rows)` แล้ว `git pull --rebase && git push` (ลองใหม่ได้ 5 ครั้ง) แต่ละ job แตะคนละไฟล์จึง rebase ไม่ชนกัน ขั้นนี้ใส่ `if: ${{ !cancelled() }}` ข้อมูลที่ค้นได้ก่อนพังจึงยังถูก commit (แต่ถ้า job โดน timeout GitHub จะข้ามทุกขั้นที่เหลือ ข้อมูลของรอบนั้นจะหาย)
+4. commit เฉพาะ `data/history/X/`, `data/flights/X/` กับ `data/latest/X.json` ด้วยข้อความ `data: X 2026-12-06 21:10 (+151 rows)` แล้ว `git pull --rebase && git push` (ลองใหม่ได้ 5 ครั้ง) แต่ละ job แตะคนละไฟล์จึง rebase ไม่ชนกัน ขั้นนี้ใส่ `if: ${{ !cancelled() }}` ข้อมูลที่ค้นได้ก่อนพังจึงยังถูก commit (แต่ถ้า job โดน timeout GitHub จะข้ามทุกขั้นที่เหลือ ข้อมูลของรอบนั้นจะหาย)
 
 Job `finalize` (`needs: [plan, scrape]`, รันแม้บาง route ล้ม):
 
@@ -267,7 +277,7 @@ FlightPriceTracker/
 │  ├─ alerts.py, telegram.py
 │  └─ build.py        # data/ → site/data/
 ├─ site/ (index.html, app.js, style.css)
-├─ data/ (history/, latest/, state.json)
+├─ data/ (history/, flights/, latest/, state.json)
 ├─ tests/ (fixtures/)
 ├─ pyproject.toml, uv.lock
 └─ README.md

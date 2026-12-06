@@ -47,7 +47,9 @@ def cmd_scrape(args: argparse.Namespace) -> int:
         storage.last_checked,
         max_requests,
         rng,
-        recently_empty=lambda key, date: storage.recently_empty(key, date, started),
+        recently_empty=lambda key, date: storage.recently_empty(
+            key, date, started, search=cfg.route(key).search_key
+        ),
     )
     print(
         f"run {started.isoformat()} · {len(plan)} searches · routes "
@@ -60,12 +62,14 @@ def cmd_scrape(args: argparse.Namespace) -> int:
         nonlocal rows
         if args.dry_run:
             return
-        storage.append_history(route.key, started, result, route.currency)
+        storage.append_history(
+            route.key, started, result, route.currency, route.search_key, route.history_top_n
+        )
         rows += 1
         url = google_flights_url(
             route.origin, route.destination, result.depart_date, options_for(route)
         )
-        storage.update_latest(route.key, started, result, route.keep_top_n, url)
+        storage.update_latest(route.key, started, result, route.keep_top_n, url, route.search_key)
 
     summary = run_scrape(
         plan,

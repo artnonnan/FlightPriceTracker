@@ -61,11 +61,11 @@ def seed(tmp_path):
                 res = DateResult(ROUTE.key, date, "error", error="x")
             else:
                 res = DateResult(ROUTE.key, date, "ok", flights=[flight(price)], n_raw=3)
-            st.append_history(ROUTE.key, observed, res, "THB")
-            st.update_latest(ROUTE.key, observed, res, 10, "https://g")
+            st.append_history(ROUTE.key, observed, res, "THB", ROUTE.search_key)
+            st.update_latest(ROUTE.key, observed, res, 10, "https://g", ROUTE.search_key)
     # a date that already departed must drop out of the calendar
     old = DateResult(ROUTE.key, dt.date(2026, 12, 1), "ok", flights=[flight(100)])
-    st.update_latest(ROUTE.key, runs[0][0], old, 10, "https://g")
+    st.update_latest(ROUTE.key, runs[0][0], old, 10, "https://g", ROUTE.search_key)
     st.save_state({"last_run": {"health": "ok", "started_at": "2026-12-06T13:20:00+07:00"}})
     return st
 
@@ -120,3 +120,23 @@ def test_build_with_no_data(tmp_path):
     assert index["last_run"] is None
     assert index["routes"][0]["current_min"] is None
     assert read(out / "cnx-fuk" / "calendar.json")["dates"] == []
+
+
+def test_other_searches_and_invalid_rows_are_kept_but_not_compared(tmp_path):
+    st = seed(tmp_path)
+    observed = dt.datetime(2026, 12, 6, 21, 10, tzinfo=BKK)
+    cheap = DateResult(ROUTE.key, dt.date(2027, 1, 1), "ok", flights=[flight(3000)], n_raw=1)
+    # same route key, but searched with other settings (e.g. before a config change)
+    st.append_history(ROUTE.key, observed, cheap, "THB", "CNX>FUK|stops:0|economy|adults:1|THB")
+    # a row known to be wrong
+    st.append_history(ROUTE.key, observed, cheap, "THB", ROUTE.search_key)
+    path = st.history_path(ROUTE.key, observed)
+    rows = path.read_text("utf-8").splitlines()
+    rows[-1] = rows[-1] + "invalid:test"  # quality is the last column, empty until now
+    path.write_text("\n".join(rows) + "\n", "utf-8")
+
+    assert len(st.read_history(ROUTE.key, include_invalid=True)) == 9
+    out = tmp_path / "site" / "data"
+    build(CFG, st, out, dt.date(2026, 12, 6), observed)
+    r = read(out / "index.json")["routes"][0]
+    assert r["all_time_low"]["price"] == 8500  # neither 3,000 row counts

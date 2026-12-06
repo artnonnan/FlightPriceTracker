@@ -146,3 +146,21 @@ def test_telegram_send_and_error_hides_token():
     with pytest.raises(telegram.TelegramError) as e:
         telegram.send("x", "SECRET", "42", client=bad)
     assert "SECRET" not in str(e.value)
+
+
+def test_changed_search_starts_a_new_baseline():
+    cfg = config()
+    state = run(cfg, {"2027-01-07": 6000}, {}).state
+    assert state["routes"]["cnx-fuk"]["low"]["search"] == cfg.routes[0].search_key
+    # the route now searches other airports/filters: its old low says nothing
+    state["routes"]["cnx-fuk"]["low"]["search"] = "CNX>FUK|stops:1|economy|adults:1|THB"
+    [msg] = run(cfg, {"2027-01-07": 9000}, state).messages
+    assert "ราคาต่ำสุดที่เจอตอนนี้ ฿9,000" in msg
+
+
+def test_latest_entries_from_another_search_are_ignored():
+    cfg = config()
+    data = latest({"2027-01-07": 5000, "2027-01-08": 9000})
+    data["cnx-fuk"]["dates"]["2027-01-07"]["search"] = "CNX>FUK|stops:1|economy|adults:1|THB"
+    r = evaluate(cfg, data, {}, now=NOW, dashboard_url=URL)
+    assert "฿9,000" in r.messages[0] and "฿5,000" not in r.messages[0]

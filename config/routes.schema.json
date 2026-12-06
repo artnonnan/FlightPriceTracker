@@ -97,6 +97,13 @@
           "title": "Keep Top N",
           "type": "integer"
         },
+        "history_top_n": {
+          "default": 5,
+          "maximum": 50,
+          "minimum": 1,
+          "title": "History Top N",
+          "type": "integer"
+        },
         "key": {
           "pattern": "^[a-z0-9][a-z0-9_-]*$",
           "title": "Key",
@@ -245,6 +252,13 @@
           "maximum": 50,
           "minimum": 1,
           "title": "Keep Top N",
+          "type": "integer"
+        },
+        "history_top_n": {
+          "default": 5,
+          "maximum": 50,
+          "minimum": 1,
+          "title": "History Top N",
           "type": "integer"
         }
       },
