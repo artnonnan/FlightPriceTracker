@@ -32,15 +32,6 @@ routes:
     depart_to:   2027-08-31
     alert: { target_price: null, notify_new_low: true }
 
-  - key: kix-fuk
-    name: "Osaka → Fukuoka"
-    enabled: true
-    from: KIX
-    to: FUK
-    depart_from: 2027-10-01
-    depart_to:   2027-12-31
-    alert: { target_price: null, notify_new_low: true }
-
   - key: bkk-fuk-h1
     name: "Bangkok → Fukuoka (ม.ค.–พ.ค.)"
     enabled: true

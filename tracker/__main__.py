@@ -1,4 +1,4 @@
-"""CLI: python -m tracker scrape [--route KEY] [--dry-run] [--limit N] | alert | build"""
+"""CLI: python -m tracker scrape | routes | finalize | alert | build | schema"""
 
 from __future__ import annotations
 
@@ -14,7 +14,14 @@ from . import telegram
 from .alerts import evaluate
 from .build import build
 from .config import ConfigError, json_schema, load_config
-from .scrape import DEFAULT_MAX_REQUESTS, options_for, parse_delay, plan_requests, run_scrape
+from .scrape import (
+    DEFAULT_MAX_REQUESTS,
+    merge_reports,
+    options_for,
+    parse_delay,
+    plan_requests,
+    run_scrape,
+)
 from .source import google_flights_url
 from .storage import Storage, now_bkk
 
@@ -78,7 +85,12 @@ def cmd_scrape(args: argparse.Namespace) -> int:
         f"rows={rows}"
     )
 
-    if not args.dry_run:
+    if args.summary_out:
+        # parallel job: the finalize job merges every route's summary into state.json
+        out_path = Path(args.summary_out)
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(json.dumps(report, ensure_ascii=False), encoding="utf-8")
+    elif not args.dry_run:
         state = storage.load_state()
         state["last_run"] = report
         storage.save_state(state)
@@ -86,9 +98,38 @@ def cmd_scrape(args: argparse.Namespace) -> int:
     if out := os.environ.get("GITHUB_OUTPUT"):
         with open(out, "a", encoding="utf-8") as fh:
             fh.write(f"rows={rows}\nhealth={report['health']}\n")
-    if report["health"] == "down":
-        print("scraper is down: fewer than half the dates succeeded or none had flights")
+    # Fail the job only when searches themselves failed. A route with no flights
+    # yet (schedule not open) is not a failure; finalize judges the whole run.
+    if summary.mostly_failed:
+        print("scraper is down: fewer than half the dates were searched successfully")
         return 1
+    return 0
+
+
+def cmd_routes(args: argparse.Namespace) -> int:
+    """Print route keys as JSON, for the workflow's job matrix."""
+    cfg = load_config(Path(args.config))
+    keys = [cfg.route(args.route).key] if args.route else [r.key for r in cfg.routes if r.enabled]
+    print(json.dumps(keys))
+    return 0
+
+
+def cmd_finalize(args: argparse.Namespace) -> int:
+    """Merge the parallel jobs' summaries into state.json's last_run."""
+    folder = Path(args.summaries)
+    reports = [json.loads(p.read_text("utf-8")) for p in sorted(folder.glob("*.json"))]
+    merged = merge_reports(reports)
+    if merged is None:
+        print("no route summaries found")
+        return 0
+    storage = Storage(Path(args.data))
+    state = storage.load_state()
+    state["last_run"] = merged
+    storage.save_state(state)
+    print(
+        f"run: health={merged['health']} routes={sorted(merged['routes'])} "
+        f"ok={merged['ok']} empty={merged['empty']} error={merged['error']} rows={merged['rows']}"
+    )
     return 0
 
 
@@ -166,7 +207,18 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--route", help="only this route key (even if disabled)")
     p.add_argument("--dry-run", action="store_true", help="search but write nothing")
     p.add_argument("--limit", type=int, help="search at most N dates (for testing)")
+    p.add_argument(
+        "--summary-out", help="write the run summary here instead of state.json (parallel jobs)"
+    )
     p.set_defaults(func=cmd_scrape)
+
+    p = sub.add_parser("routes", help="print enabled route keys as JSON (job matrix)")
+    p.add_argument("--route", help="only this route key")
+    p.set_defaults(func=cmd_routes)
+
+    p = sub.add_parser("finalize", help="merge parallel route summaries into state.json")
+    p.add_argument("--summaries", required=True, help="folder of summary JSON files")
+    p.set_defaults(func=cmd_finalize)
 
     p = sub.add_parser("alert", help="check alert rules and send them to Telegram")
     p.add_argument("--dry-run", action="store_true", help="print, do not send or save state")

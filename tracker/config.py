@@ -143,4 +143,15 @@ def json_schema() -> dict[str, Any]:
     """JSON Schema for editors (config/routes.schema.json)."""
     schema = Config.model_json_schema(by_alias=True)
     schema["title"] = "Flight Price Tracker routes"
+    # `from`/`to` also accept a list of airports ([BKK, DMK]); see _join_airports
+    props = schema["$defs"]["Route"]["properties"]
+    for name in ("from", "to"):
+        single = props[name]
+        props[name] = {
+            "title": single.get("title", name),
+            "anyOf": [
+                {"type": "string", "pattern": AIRPORTS_PATTERN},
+                {"type": "array", "items": {"type": "string", "pattern": IATA_PATTERN}},
+            ],
+        }
     return schema

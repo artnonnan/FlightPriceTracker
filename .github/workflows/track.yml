@@ -30,6 +30,9 @@ on:
 permissions:
   contents: write
 
+env:
+  PYTHONUNBUFFERED: "1"
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -49,15 +52,42 @@ jobs:
       - name: Test
         run: uv run pytest -q
 
-  scrape:
+  # Which routes to scrape: every enabled route, or the one given to workflow_dispatch.
+  plan:
     needs: test
     if: github.event_name != 'push'
-    # one scrape at a time: two would race on data/ and state.json
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      routes: ${{ steps.routes.outputs.routes }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen
+      - id: routes
+        env:
+          ROUTE: ${{ inputs.route }}
+        run: |
+          args=()
+          if [ -n "$ROUTE" ]; then args+=(--route "$ROUTE"); fi
+          echo "routes=$(uv run python -m tracker routes "${args[@]}")" >> "$GITHUB_OUTPUT"
+
+  # One job per route, all in parallel on separate runners. Each job writes and
+  # commits only its own route's files, so their pushes never conflict.
+  scrape:
+    needs: plan
+    if: needs.plan.outputs.routes != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        route: ${{ fromJSON(needs.plan.outputs.routes) }}
     concurrency:
-      group: scrape
+      group: scrape-${{ matrix.route }}
       cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 60   # 200 searches x ~9 s ≈ 30 min, plus retries
+    timeout-minutes: 45   # one route: up to 151 dates x ~9 s ≈ 23 min, plus retries
     steps:
       - uses: actions/checkout@v5
       - uses: astral-sh/setup-uv@v6
@@ -65,53 +95,106 @@ jobs:
           enable-cache: true
       - run: uv sync --frozen
 
-      - name: Scrape
-        id: scrape
+      - name: Scrape ${{ matrix.route }}
         env:
-          ROUTE: ${{ inputs.route }}
+          ROUTE: ${{ matrix.route }}
           DRY_RUN: ${{ inputs.dry_run }}
-          PYTHONUNBUFFERED: "1"
         run: |
-          args=()
-          if [ -n "$ROUTE" ]; then args+=(--route "$ROUTE"); fi
+          args=(--route "$ROUTE" --summary-out "summaries/summary-$ROUTE.json")
           if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
           uv run python -m tracker scrape "${args[@]}"
 
-      # Runs even if Scrape failed: also reports a failed or down scraper (once a day).
-      - name: Alert
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: summary-${{ matrix.route }}
+          path: summaries/
+          if-no-files-found: ignore
+          retention-days: 3
+
+      # Runs even if Scrape failed: rows are written one date at a time.
+      - name: Commit ${{ matrix.route }} data
         if: ${{ !cancelled() && !inputs.dry_run }}
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          SCRAPE_OUTCOME: ${{ steps.scrape.outcome }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: |
-          args=(--run-url "$RUN_URL")
-          if [ "$SCRAPE_OUTCOME" = "failure" ]; then args+=(--scrape-failed); fi
-          uv run python -m tracker alert "${args[@]}"
-
-      # Runs even if Scrape failed or timed out: rows are written one date at a time.
-      - name: Commit data
-        if: ${{ !cancelled() }}
+          ROUTE: ${{ matrix.route }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          for path in "data/history/$ROUTE" "data/latest/$ROUTE.json"; do
+            if [ -e "$path" ]; then git add -- "$path"; fi
+          done
           if git diff --cached --quiet; then
             echo "no data changes"
             exit 0
           fi
           rows=$(git diff --cached --numstat -- data/history | awk '{s += $1} END {print s + 0}')
-          git commit -q -m "data: $(TZ=Asia/Bangkok date '+%Y-%m-%d %H:%M') (+${rows} rows)"
+          git commit -q -m "data: $ROUTE $(TZ=Asia/Bangkok date '+%Y-%m-%d %H:%M') (+${rows} rows)"
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase -q && git push -q; then exit 0; fi
+            sleep $((attempt * 5 + RANDOM % 10))
+          done
+          exit 1
+
+  # Merge the route summaries into state.json, send alerts, commit state.
+  finalize:
+    needs: [plan, scrape]
+    if: ${{ !cancelled() && needs.plan.result == 'success' && !inputs.dry_run }}
+    concurrency:
+      group: finalize
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}   # includes the data the scrape jobs just pushed
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen
+      - uses: actions/download-artifact@v4
+        continue-on-error: true   # no summaries if every scrape job crashed; alert reports it
+        with:
+          pattern: summary-*
+          path: summaries
+          merge-multiple: true
+      - name: Merge route summaries
+        run: |
+          mkdir -p summaries
+          uv run python -m tracker finalize --summaries summaries
+
+      # Also reports a failed scrape job or a down scraper (once a day).
+      - name: Alert
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SCRAPE_RESULT: ${{ needs.scrape.result }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          args=(--run-url "$RUN_URL")
+          if [ "$SCRAPE_RESULT" = "failure" ]; then args+=(--scrape-failed); fi
+          uv run python -m tracker alert "${args[@]}"
+
+      - name: Commit state
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/state.json
+          if git diff --cached --quiet; then
+            echo "no state changes"
+            exit 0
+          fi
+          git commit -q -m "state: $(TZ=Asia/Bangkok date '+%Y-%m-%d %H:%M')"
           for attempt in 1 2 3; do
             if git pull --rebase -q && git push -q; then exit 0; fi
             sleep $((attempt * 10))
           done
           exit 1
 
-  # Runs after scrape (even if it failed or was skipped on push), never if tests failed.
+  # Runs after finalize (even if scrape failed or was skipped on push), never if tests failed.
   deploy:
-    needs: [test, scrape]
+    needs: [test, finalize]
     if: ${{ !cancelled() && needs.test.result == 'success' && !inputs.dry_run }}
     # deploys queue separately, so a code push never waits for a running scrape;
     # each deploy checks out the latest main, so the newest one wins
@@ -130,7 +213,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.ref_name }}   # latest commit, including data just pushed by scrape
+          ref: ${{ github.ref_name }}   # latest commit, including data just pushed
       - uses: astral-sh/setup-uv@v6
         with:
           enable-cache: true

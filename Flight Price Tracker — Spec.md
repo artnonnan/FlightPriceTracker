@@ -121,10 +121,10 @@ routes:
 **คุมความถี่ (กันโดนบล็อก)**
 
 - เว้นระหว่าง request แบบสุ่ม `REQUEST_DELAY_S=4-9` วินาที (151 วัน ≈ 17–20 นาทีต่อรอบ)
-- เพดาน `MAX_REQUESTS_PER_RUN=200` รวมทุก route ถ้าวันทั้งหมดเกิน ให้ค้นวันที่ยังไม่เคยเช็คก่อน แล้วตามด้วยวันที่เช็คนานที่สุด (ดูจาก `checked_at` ใน `data/latest`)
+- เพดาน `MAX_REQUESTS_PER_RUN=200` ต่อ 1 คำสั่ง scrape (ใน Actions คือต่อ 1 route เพราะแยก job กัน) ถ้าวันทั้งหมดเกิน ให้ค้นวันที่ยังไม่เคยเช็คก่อน แล้วตามด้วยวันที่เช็คนานที่สุด (ดูจาก `checked_at` ใน `data/latest`)
 - สลับลำดับวันที่แบบสุ่มทุกรอบ ไม่ไล่เรียงวันเดิม
 - วันที่ค้นครั้งล่าสุดแล้วไม่มีเที่ยวบินเลย (`empty` มักเป็นเพราะสายการบินยังไม่เปิดขาย) จะค้นซ้ำได้วันละครั้ง เพื่อเก็บโควตาไว้ให้วันที่มีราคา
-- route ที่ตามอยู่ตอนนี้ (6 ธ.ค. 2026): `cnx-fuk` ม.ค.–พ.ค. 27, `bkk-kix` มิ.ย.–ส.ค. 27, `kix-fuk` ต.ค.–ธ.ค. 27, `bkk-fuk-h1` ม.ค.–พ.ค. 27, `bkk-fuk-q4` ต.ค.–ธ.ค. 27 (route ที่ออกจากกรุงเทพค้นทั้ง BKK และ DMK) รวม 578 วัน เกินเพดาน 200 ต่อรอบ แต่ละวันจึงถูกเช็คประมาณวันละครั้ง ส่วน `kix-fuk` ยังไม่มีเที่ยวบินขายในช่วง ต.ค.–ธ.ค. 27 (เช็คแล้วว่าเดือน ม.ค. 27 มี Peach บินตรงอยู่) ระบบจะเริ่มเห็นราคาเองเมื่อสายการบินเปิดขาย
+- route ที่ตามอยู่ตอนนี้ (6 ธ.ค. 2026): `cnx-fuk` ม.ค.–พ.ค. 27, `bkk-kix` มิ.ย.–ส.ค. 27, `bkk-fuk-h1` ม.ค.–พ.ค. 27, `bkk-fuk-q4` ต.ค.–ธ.ค. 27 (route ที่ออกจากกรุงเทพค้นทั้ง BKK และ DMK) รวม 486 วัน แต่ละ route รันเป็น job แยกพร้อมกันและไม่มี route ไหนเกิน 200 วัน ทุกวันจึงถูกเช็คทุกรอบ (วันละ 3 ครั้ง)
 
 **Retry และ health check**
 
@@ -170,19 +170,29 @@ permissions: { contents: write, pages: write, id-token: write }
 
 Job `test`: `ruff check` + `pytest` (ไม่เรียก Google จริง)
 
-Job `scrape` (`needs: test`, ข้ามเมื่อ trigger เป็น `push`), `timeout-minutes: 60` (200 request × ราว 9 วินาที ≈ 30 นาที บวกเวลา retry):
+Job `plan` (`needs: test`, ข้ามเมื่อ trigger เป็น `push`): `python -m tracker routes [--route X]` ส่งรายชื่อ route เป็น JSON ให้ matrix
+
+Job `scrape` — **1 job ต่อ 1 route รันพร้อมกันบนคนละ runner** (`strategy.matrix`, `fail-fast: false`), `timeout-minutes: 45` (route ยาวสุด 151 วัน × ราว 9 วินาที ≈ 23 นาที):
 
 1. checkout → setup uv → `uv sync --frozen`
-2. `uv run python -m tracker scrape [--route X] [--dry-run]` (`--dry-run` = ค้นจริงแต่ไม่เขียนไฟล์) ถ้าสถานะรอบเป็น `down` คำสั่งจะจบด้วย exit code 1 ทำให้ job เป็นสีแดง
-3. `uv run python -m tracker alert` (ใช้ secrets `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`)
-4. commit `data/` ถ้ามีการเปลี่ยนแปลง ด้วยข้อความ `data: 2026-12-06 13:20 (+151 rows)` แล้ว `git pull --rebase && git push` (ขั้นนี้ใส่ `if: ${{ !cancelled() }}` เพื่อให้ข้อมูลที่ค้นได้ก่อนพังยังถูก commit)
-5. ขั้นสุดท้ายใส่ `if: failure()` เพื่อส่ง `scraper_down` ทาง Telegram เพราะถ้า scrape ล้ม ขั้น alert ปกติจะไม่ได้รัน
+2. `uv run python -m tracker scrape --route X --summary-out summaries/summary-X.json [--dry-run]` เขียนสรุปผลลงไฟล์แทน `state.json` เพราะหลาย job ใช้ `state.json` ร่วมกันไม่ได้ job จะล้ม (exit 1) เฉพาะเมื่อค้นสำเร็จไม่ถึงครึ่ง ส่วน route ที่ยังไม่มีเที่ยวบินขายเลยไม่นับว่าล้ม
+3. อัปโหลดสรุปผลเป็น artifact
+4. commit เฉพาะ `data/history/X/` กับ `data/latest/X.json` ด้วยข้อความ `data: X 2026-12-06 21:10 (+151 rows)` แล้ว `git pull --rebase && git push` (ลองใหม่ได้ 5 ครั้ง) แต่ละ job แตะคนละไฟล์จึง rebase ไม่ชนกัน ขั้นนี้ใส่ `if: ${{ !cancelled() }}` ข้อมูลที่ค้นได้ก่อนพังจึงยังถูก commit (แต่ถ้า job โดน timeout GitHub จะข้ามทุกขั้นที่เหลือ ข้อมูลของรอบนั้นจะหาย)
 
-Job `deploy` (`needs: [test, scrape]`, `if: ${{ !cancelled() && needs.test.result == 'success' }}`):
+Job `finalize` (`needs: [plan, scrape]`, รันแม้บาง route ล้ม):
 
-1. checkout ด้วย `ref: ${{ github.ref_name }}` เพื่อให้ได้ commit ข้อมูลที่ scrape เพิ่ง push (ถ้าไม่ใส่ จะได้ commit ที่ทำให้ workflow เริ่ม ซึ่งเป็นข้อมูลเก่า)
+1. checkout `main` ล่าสุด (มีข้อมูลที่ทุก route เพิ่ง push) แล้วดาวน์โหลดสรุปผลทุก route
+2. `python -m tracker finalize` รวมสรุปผลเป็น `state.json` → `last_run` และคิดสถานะรวม (`down` ถ้าค้นสำเร็จไม่ถึงครึ่ง หรือไม่มี route ไหนมีราคาเลย)
+3. `python -m tracker alert` (ใช้ secrets `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`) ส่ง `--scrape-failed` ถ้ามี scrape job ไหนล้ม
+4. commit `data/state.json`
+
+Job `deploy` (`needs: [test, finalize]`, `if: ${{ !cancelled() && needs.test.result == 'success' }}`):
+
+1. checkout ด้วย `ref: ${{ github.ref_name }}` เพื่อให้ได้ commit ข้อมูลล่าสุด (ถ้าไม่ใส่ จะได้ commit ที่ทำให้ workflow เริ่ม ซึ่งเป็นข้อมูลเก่า)
 2. `uv run python -m tracker build` → สร้าง `site/data/*.json`
-3. `actions/upload-pages-artifact` จาก `site/` → `actions/deploy-pages`
+3. `actions/upload-pages-artifact` จาก `site/` → `actions/deploy-pages` (ถ้า Pages ตอบว่า "Deployment failed" จะรอ 60 วินาทีแล้วลองใหม่ 1 ครั้ง)
+
+ล็อก concurrency แยกตาม job: `scrape-{route}` (route เดียวกันรันทีละรอบ), `finalize`, `pages` push โค้ดจึง test และ deploy ได้ทันทีโดยไม่ต้องรอ scrape
 
 ต้องตั้งใน repo: Settings → Pages → Source = GitHub Actions และใส่ secrets ของ Telegram ถ้า scrape ล้มหรือถูกข้าม deploy ยังต้องรันได้จากข้อมูลเดิม (เงื่อนไข `!cancelled()` ข้างบน) แต่ถ้า test ตกจะไม่ deploy
 
@@ -234,7 +244,7 @@ commit ที่ bot push ด้วย `GITHUB_TOKEN` จะไม่ trigger wo
 
 การทำงานจริง (`tracker/alerts.py` + `tracker/telegram.py`):
 
-- ขั้น `alert` ใน workflow รันหลัง scrape ทุกครั้ง แม้ scrape จะล้ม และรันก่อนขั้น commit เพื่อให้ state กันส่งซ้ำถูก commit ไปด้วย ถ้า scrape ล้มจะส่ง `--scrape-failed` เข้ามา จึงไม่ต้องมีขั้น curl แยก
+- ขั้น `alert` อยู่ใน job `finalize` ซึ่งรันหลัง scrape ทุก route แม้บาง route จะล้ม และรันก่อนขั้น commit state เพื่อให้ state กันส่งซ้ำถูก commit ไปด้วย ถ้ามี scrape job ไหนล้มจะส่ง `--scrape-failed` เข้ามา
 - `data/state.json` เก็บ `routes.{key}.low` (ราคาต่ำสุดที่ใช้เทียบ), `routes.{key}.target_sent` (ราคาที่แจ้งไปแล้วต่อวันออกเดินทาง) และ `alerts.scraper_down_date`
 - ถ้าวันออกเดินทางของราคาต่ำสุดเดิมผ่านไปแล้ว ระบบจะตั้งค่าเทียบใหม่จากราคาปัจจุบันโดยไม่แจ้ง
 - ถ้าส่ง Telegram ไม่สำเร็จจะไม่บันทึก state รอบถัดไปจึงส่งใหม่ ถ้ายังไม่ได้ตั้ง secrets จะพิมพ์ข้อความลง log แล้วบันทึก state ตามปกติ

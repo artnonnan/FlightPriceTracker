@@ -25,4 +25,4 @@ uv run ruff check .
 | ตัวแปร | ค่า default | ความหมาย |
 | --- | --- | --- |
 | `REQUEST_DELAY_S` | `4-9` | เว้นระหว่าง request แบบสุ่ม (วินาที) |
-| `MAX_REQUESTS_PER_RUN` | `200` | เพดานจำนวน request ต่อรอบ รวมทุก route |
+| `MAX_REQUESTS_PER_RUN` | `200` | เพดานจำนวน request ต่อ 1 คำสั่ง scrape (ใน Actions แยก job ละ route) |

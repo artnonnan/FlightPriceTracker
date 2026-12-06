@@ -70,6 +70,12 @@ class RunSummary:
         return t
 
     @property
+    def mostly_failed(self) -> bool:
+        """Fewer than half the planned dates were searched successfully."""
+        t = self.totals()
+        return t.planned > 0 and t.succeeded / t.planned < 0.5
+
+    @property
     def health(self) -> str:
         """ok | partial | down | idle (nothing to search)."""
         t = self.totals()
@@ -99,6 +105,26 @@ class RunSummary:
             "mismatch": t.mismatch,
             "routes": {k: {**vars(v)} for k, v in self.routes.items()},
         }
+
+
+def merge_reports(reports: list[dict]) -> dict | None:
+    """Combine per-route run reports (parallel jobs) into one run report."""
+    if not reports:
+        return None
+    routes: dict[str, RouteSummary] = {}
+    for rep in reports:
+        for key, values in rep.get("routes", {}).items():
+            routes[key] = RouteSummary(**values)
+    starts = [rep["started_at"] for rep in reports]
+    ends = [rep.get("finished_at") or rep["started_at"] for rep in reports]
+    summary = RunSummary(
+        started_at=dt.datetime.fromisoformat(min(starts)),
+        finished_at=dt.datetime.fromisoformat(max(ends)),
+        routes=routes,
+    )
+    merged = summary.to_dict()
+    merged["rows"] = sum(rep.get("rows", 0) for rep in reports)
+    return merged
 
 
 def parse_delay(text: str | None) -> tuple[float, float]:
