@@ -125,6 +125,10 @@ class PriceInsight:
     typical_high: int | None
     google_lowest: int | None  # the cheapest price Google says this search has
     level_code: int | None = None  # Google's raw code (2 = typical seen; meaning not documented)
+    # "Cheapest from ฿X" on the Cheapest tab (payload[30]). Usually equals the
+    # cheapest listed flight, but sometimes Google's fuller search found a lower
+    # fare that the page's flight list does not show yet.
+    cheapest_tab: int | None = None
 
 
 class SearchResult(list[Flight]):
@@ -175,6 +179,17 @@ def _price_insight(payload: Any) -> PriceInsight | None:
     return PriceInsight(level, low, high, lowest, code)
 
 
+CHEAPEST_TAB = 30  # [[null, price], token] behind the "Cheapest from ฿X" tab
+
+
+def _cheapest_tab(payload: Any) -> int | None:
+    try:
+        v = payload[CHEAPEST_TAB][0][1]
+    except (IndexError, TypeError):
+        return None
+    return int(v) if isinstance(v, int | float) and v > 0 else None
+
+
 class PageError(Exception):
     """Google returned a page without flight data (blocked, consent wall, layout change)."""
 
@@ -223,6 +238,9 @@ def parse_flight_script(js: str) -> list[Any]:
         if not isinstance(payload[OTHER_FLIGHTS], list) or not payload[OTHER_FLIGHTS]:
             payload[OTHER_FLIGHTS] = [None]
         insight = _price_insight(payload)
+        if (tab := _cheapest_tab(payload)) is not None:
+            insight = insight or PriceInsight(None, None, None, None)
+            insight.cheapest_tab = tab
         payload[OTHER_FLIGHTS][0] = merged or None
         result = parse_js("data:" + json.dumps(payload) + ", sideChannel: {}")
         result.insight = insight

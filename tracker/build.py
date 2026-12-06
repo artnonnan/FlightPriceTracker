@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any
 
 from .config import Config, Route
-from .storage import Storage
+from .storage import Storage, entry_price
 
 SPARKLINE_DAYS = 30
 
@@ -46,7 +46,7 @@ def build_route(route: Route, storage: Storage, today: dt.date) -> dict[str, Any
         calendar.append(
             {
                 "date": date_str,
-                "price": cheapest["price"] if cheapest else None,
+                "price": entry_price(entry),
                 "airlines": cheapest["airlines"] if cheapest else [],
                 "stops": cheapest["stops"] if cheapest else None,
                 "status": entry.get("status"),

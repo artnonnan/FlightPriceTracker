@@ -199,3 +199,32 @@ def test_query_with_several_airports_encodes_all_of_them():
     parsed.ParseFromString(base64.b64decode(single.to_str()))
     assert parsed.data[0].from_airport.airport == "BKK"
     assert "tfs=" in source.google_flights_url("BKK/DMK", "FUK", DATE, SearchOptions())
+
+
+def test_cheapest_tab_price_from_real_page(monkeypatch):
+    # 30 Jan 2027: Google's list starts at AirAsia ฿6,530 while its Cheapest
+    # tab says "from ฿5,896" (what the browser showed after loading).
+    page_js = (FIXTURES / "cnx-fuk-2027-01-30-cheapest-tab.ds1.js").read_text("utf-8")
+    fake_google(monkeypatch, page(page_js))
+    result = search_one_way("CNX", "FUK", DATE, SearchOptions())
+    assert result[0].price == 6530
+    assert result.insight.cheapest_tab == 5896
+
+
+@pytest.mark.parametrize(
+    "fixture, listed, tab",
+    [
+        ("cnx-fuk-2027-01-07-top-flights.ds1.js", 6530, 5852),  # the "from ฿5,852" seen on 7 Jan
+        ("cnx-fuk-2027-02-14-unpriced.ds1.js", 11830, 11830),
+        ("cnx-fuk-2027-03-12.ds1.js", 8188, 8188),
+    ],
+)
+def test_cheapest_tab_on_other_pages(monkeypatch, fixture, listed, tab):
+    fake_google(monkeypatch, page((FIXTURES / fixture).read_text("utf-8")))
+    result = search_one_way("CNX", "FUK", DATE, SearchOptions())
+    assert (result[0].price, result.insight.cheapest_tab) == (listed, tab)
+
+
+def test_cheapest_tab_missing_is_none():
+    assert source._cheapest_tab([None] * 5) is None
+    assert source._cheapest_tab([None] * 30 + [[[None, None], "t"]]) is None

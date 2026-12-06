@@ -256,3 +256,62 @@ def test_recently_empty_dates_wait_a_day(tmp_path):
 
     assert plan_at(START + dt.timedelta(hours=8)) == [dt.date(2027, 1, 1), dt.date(2027, 1, 3)]
     assert dt.date(2027, 1, 2) in plan_at(START + dt.timedelta(hours=25))
+
+
+def _with_tab(prices, tab):
+    from tracker.source import PriceInsight, SearchResult
+
+    def search(*a):
+        res = SearchResult([flight(p) for p in prices])
+        res.insight = PriceInsight("typical", 5300, 10500, google_lowest=prices[0])
+        res.insight.cheapest_tab = tab
+        return res
+
+    return search
+
+
+def test_cheapest_tab_lower_than_list_becomes_min_price(tmp_path):
+    from tracker.storage import entry_price
+
+    r = make_route(days=1)
+    _, [res] = run([(r, dt.date(2027, 1, 1))], _with_tab([6530, 9791], 5896))
+    assert res.tab_price == 5896 and res.min_price == 5896
+    assert res.cheapest.price == 6530  # flight details stay as listed
+    st = Storage(tmp_path)
+    st.append_history(r.key, START, res, "THB")
+    st.update_latest(r.key, START, res, 10, "u")
+    with (tmp_path / "history" / "cnx-fuk" / "2026-12.csv").open(encoding="utf-8") as fh:
+        assert next(csv.DictReader(fh))["min_price"] == "5896"
+    latest = json.loads((tmp_path / "latest" / "cnx-fuk.json").read_text("utf-8"))
+    assert entry_price(latest["dates"]["2027-01-01"]) == 5896
+
+
+def test_cheapest_tab_equal_or_higher_is_ignored():
+    r = make_route(days=1)
+    for tab in (6530, 7000, None):
+        _, [res] = run([(r, dt.date(2027, 1, 1))], _with_tab([6530], tab))
+        assert res.tab_price is None and res.min_price == 6530
+
+
+def test_cheapest_tab_ignored_when_filters_removed_cheaper_flights():
+    # the cheapest listed flight has 2 stops and is filtered out: the tab's fare
+    # may be that flight, so it is not trusted
+    from tracker.source import PriceInsight, SearchResult
+
+    r = make_route(days=1)
+
+    def search(*a):
+        res = SearchResult([flight(5000, stops=2), flight(7000)])
+        res.insight = PriceInsight(None, None, None, None, cheapest_tab=4800)
+        return res
+
+    _, [res] = run([(r, dt.date(2027, 1, 1))], search)
+    assert res.cheapest.price == 7000 and res.tab_price is None and res.min_price == 7000
+
+
+def test_entry_price_without_tab():
+    from tracker.storage import entry_price
+
+    assert entry_price({"flights": [{"price": 6530}]}) == 6530
+    assert entry_price({"flights": [{"price": 6530}], "tab_price": None}) == 6530
+    assert entry_price({"flights": []}) is None

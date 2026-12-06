@@ -41,7 +41,7 @@ def history_row(observed_at: dt.datetime, result: DateResult, currency: str) -> 
     return {
         "observed_at": observed_at.isoformat(timespec="seconds"),
         "depart_date": result.depart_date.isoformat(),
-        "min_price": f.price if f else "",
+        "min_price": result.min_price if f else "",
         "currency": f.currency if f else currency,
         "airline": "+".join(f.airlines) if f else "",
         "stops": f.stops if f else "",
@@ -52,6 +52,16 @@ def history_row(observed_at: dt.datetime, result: DateResult, currency: str) -> 
         "price_level": f.price_level or "" if f else "",
         "status": result.status,
     }
+
+
+def entry_price(entry: dict[str, Any]) -> int | None:
+    """Lowest price of a data/latest date entry (the Cheapest tab's, if lower)."""
+    flights = entry.get("flights") or []
+    if not flights:
+        return None
+    price = flights[0]["price"]
+    tab = entry.get("tab_price")
+    return min(price, tab) if isinstance(tab, int) else price
 
 
 class Storage:
@@ -128,6 +138,7 @@ class Storage:
             "n_raw": result.n_raw,
             "booking_url": booking_url,
             "insight": asdict(result.insight) if result.insight else None,
+            "tab_price": result.tab_price,
             "flights": [f.to_dict() for f in result.flights[:keep_top_n]],
         }
         data["dates"] = dict(sorted(data["dates"].items()))

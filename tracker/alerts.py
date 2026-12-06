@@ -14,6 +14,7 @@ from dataclasses import dataclass, field
 from typing import Any
 
 from .config import Config, Route
+from .storage import entry_price
 
 TH_WEEKDAYS = ["จ.", "อ.", "พ.", "พฤ.", "ศ.", "ส.", "อา."]
 TH_MONTHS = ["ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.",
@@ -66,7 +67,7 @@ def current_offers(route: Route, latest: dict[str, Any], today: dt.date) -> list
             continue
         f = flights[0]
         offers.append(
-            Offer(date_str, f["price"], f.get("airlines") or [], f.get("stops"),
+            Offer(date_str, entry_price(entry), f.get("airlines") or [], f.get("stops"),
                   entry.get("booking_url"))
         )  # fmt: skip
     return sorted(offers, key=lambda o: (o.price, o.date))

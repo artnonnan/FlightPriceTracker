@@ -30,10 +30,20 @@ class DateResult:
     # Google's own cheapest price differs from the cheapest flight we parsed
     # (before our filters): a sign the parser is missing flights.
     mismatch: bool = False
+    # Google's "Cheapest from" price when it is below every flight we parsed.
+    # Only set when our filters removed nothing cheaper (so the fare passes them).
+    tab_price: int | None = None
 
     @property
     def cheapest(self) -> Flight | None:
         return self.flights[0] if self.flights else None
+
+    @property
+    def min_price(self) -> int | None:
+        """The lowest price found for this date: the Cheapest tab's, if lower."""
+        if self.cheapest is None:
+            return None
+        return min(self.cheapest.price, self.tab_price or self.cheapest.price)
 
     @property
     def succeeded(self) -> bool:
@@ -207,6 +217,15 @@ def search_with_retry(
                     f"  !! {route.key} {date}: Google says cheapest is "
                     f"{insight.google_lowest:,} but we parsed {ours:,}"
                 )
+        tab_price = None
+        if kept and insight and insight.cheapest_tab is not None:
+            ours = min(f.price for f in raw)
+            if insight.cheapest_tab < ours and kept[0].price == ours:
+                tab_price = insight.cheapest_tab
+                log(
+                    f"  {route.key} {date}: Cheapest tab says {tab_price:,}, "
+                    f"listed flights start at {ours:,}"
+                )
         if kept and insight:
             kept[0].price_level = insight.level
         return DateResult(
@@ -217,6 +236,7 @@ def search_with_retry(
             n_raw=len(raw),
             insight=insight,
             mismatch=mismatch,
+            tab_price=tab_price,
         )
     raise AssertionError("unreachable")
 

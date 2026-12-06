@@ -352,6 +352,8 @@ async function viewDate(key, date) {
   document.title = `${fmtDate(date)} · ${r.name}`;
   const latest = data.latest;
   const flights = latest?.flights || [];
+  // Google's "Cheapest from" price, stored only when it is below every listed flight
+  const tabPrice = latest?.tab_price != null && flights.length && latest.tab_price < flights[0].price ? latest.tab_price : null;
   const hist = data.history.filter((h) => h.price != null);
   const prices = hist.map((h) => h.price);
   const lowest = prices.length ? Math.min(...prices) : null;
@@ -374,8 +376,8 @@ async function viewDate(key, date) {
     <h1>${esc(fmtDate(date, { weekday: "long", year: "numeric", month: "long" }))}</h1>
     <p class="sub muted">${esc(r.from)} → ${esc(r.to)} · เที่ยวเดียว · ผู้ใหญ่ ${r.adults} คน</p>
     <div class="tiles">
-      <div class="tile"><div class="label">ถูกสุดล่าสุด</div><div class="value">${money(flights[0]?.price)}</div>
-        <div class="note">เช็ค ${esc(fmtDateTime(latest?.checked_at))}</div></div>
+      <div class="tile"><div class="label">ถูกสุดล่าสุด</div><div class="value">${money(tabPrice ?? flights[0]?.price)}</div>
+        <div class="note">${tabPrice != null ? `ตามแท็บ Cheapest ของ Google (ในรายการด้านล่างเริ่มที่ ${money(flights[0]?.price)}) · ` : ""}เช็ค ${esc(fmtDateTime(latest?.checked_at))}</div></div>
       <div class="tile"><div class="label">ต่ำสุดที่เคยเจอของวันนี้</div><div class="value">${money(lowest)}</div>
         <div class="note">จาก ${hist.length} ครั้งที่เช็ค</div></div>
       <div class="tile"><div class="label">Google บอกว่าราคาตอนนี้</div>
