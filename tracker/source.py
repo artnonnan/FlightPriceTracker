@@ -54,7 +54,7 @@ class Flight:
     arr_day_offset: int | None  # days after the departure date
     layovers: list[str] = field(default_factory=list)
     segments: list[Segment] = field(default_factory=list)
-    price_level: str | None = None  # fast-flights 3.x does not expose Google's insight
+    price_level: str | None = None  # Google's low/typical/high for this search (cheapest only)
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
@@ -72,8 +72,25 @@ def _query(origin: str, dest: str, date: dt.date, opts: SearchOptions):
     )
 
 
-def search_one_way(origin: str, dest: str, date: dt.date, opts: SearchOptions) -> list[Flight]:
-    """Search one departure date. Returns [] when Google has no flights.
+@dataclass
+class PriceInsight:
+    """Google's "Prices are currently low/typical/high" box (payload[5])."""
+
+    level: str | None  # low | typical | high, from the typical range
+    typical_low: int | None
+    typical_high: int | None
+    google_lowest: int | None  # the cheapest price Google says this search has
+    level_code: int | None = None  # Google's raw code (2 = typical seen; meaning not documented)
+
+
+class SearchResult(list[Flight]):
+    """Flights, cheapest first, plus Google's price insight when present."""
+
+    insight: PriceInsight | None = None
+
+
+def search_one_way(origin: str, dest: str, date: dt.date, opts: SearchOptions) -> SearchResult:
+    """Search one departure date. Returns an empty result when Google has no flights.
 
     Network errors and pages that cannot be parsed (consent wall, block page)
     raise, so the caller can retry.
@@ -82,9 +99,36 @@ def search_one_way(origin: str, dest: str, date: dt.date, opts: SearchOptions) -
     try:
         raw = _parse_page(html)
     except FlightsNotFound:
-        return []
+        return SearchResult()
     flights = [f for f in (_convert(r, opts.currency, date) for r in raw) if f is not None]
-    return sorted(flights, key=lambda f: f.price)
+    result = SearchResult(sorted(flights, key=lambda f: f.price))
+    result.insight = getattr(raw, "insight", None)
+    return result
+
+
+def _price_insight(payload: Any) -> PriceInsight | None:
+    try:
+        box = payload[5]
+    except (IndexError, TypeError):
+        return None
+    if not isinstance(box, list) or len(box) < 6:
+        return None
+
+    def price(i: int) -> int | None:
+        try:
+            v = box[i][1]
+            return int(v) if isinstance(v, int | float) else None
+        except (IndexError, TypeError):
+            return None
+
+    low, high, lowest = price(4), price(5), price(1)
+    level = None
+    if lowest is not None and low is not None and high is not None:
+        level = "low" if lowest < low else "high" if lowest > high else "typical"
+    code = box[0] if isinstance(box[0], int) else None
+    if low is None and high is None and lowest is None:
+        return None
+    return PriceInsight(level, low, high, lowest, code)
 
 
 class PageError(Exception):
@@ -134,8 +178,11 @@ def parse_flight_script(js: str) -> list[Any]:
                 merged.append(item)
         if not isinstance(payload[OTHER_FLIGHTS], list) or not payload[OTHER_FLIGHTS]:
             payload[OTHER_FLIGHTS] = [None]
+        insight = _price_insight(payload)
         payload[OTHER_FLIGHTS][0] = merged or None
-        return parse_js("data:" + json.dumps(payload) + ", sideChannel: {}")
+        result = parse_js("data:" + json.dumps(payload) + ", sideChannel: {}")
+        result.insight = insight
+        return result
     except (IndexError, TypeError, KeyError, ValueError) as e:
         raise PageError(f"cannot parse flight data: {type(e).__name__}: {e}") from e
 

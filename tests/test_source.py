@@ -161,3 +161,25 @@ def test_filters():
     assert [f.price for f in kept] == [4000, 8000]
     kept = filter_flights(flights, max_stops=None, max_duration_h=None, exclude_airlines=[])
     assert [f.price for f in kept] == [4000, 5000, 6000, 7000, 8000]
+
+
+@pytest.mark.parametrize(
+    "fixture, expected",
+    [
+        ("cnx-fuk-2027-01-07-top-flights.ds1.js", ("typical", 5300, 10500, 6530, 2)),
+        ("cnx-fuk-2027-02-14-unpriced.ds1.js", ("high", 5400, 11500, 11830, 5)),
+        ("cnx-fuk-2027-03-12.ds1.js", ("typical", 6300, 14000, 8188, 2)),
+    ],
+)
+def test_price_insight_from_real_pages(monkeypatch, fixture, expected):
+    fake_google(monkeypatch, page((FIXTURES / fixture).read_text("utf-8")))
+    result = search_one_way("CNX", "FUK", DATE, SearchOptions())
+    i = result.insight
+    assert (i.level, i.typical_low, i.typical_high, i.google_lowest, i.level_code) == expected
+    # Google's cheapest equals ours on every real page we keep
+    assert result[0].price == i.google_lowest
+
+
+def test_price_insight_missing_is_none():
+    assert source._price_insight([None] * 5) is None
+    assert source._price_insight([0, 1, 2, 3, 4, []]) is None

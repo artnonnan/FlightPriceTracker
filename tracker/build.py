@@ -51,6 +51,7 @@ def build_route(route: Route, storage: Storage, today: dt.date) -> dict[str, Any
                 "stops": cheapest["stops"] if cheapest else None,
                 "status": entry.get("status"),
                 "checked_at": entry.get("checked_at"),
+                "price_level": (entry.get("insight") or {}).get("level"),
             }
         )
     prices = [c["price"] for c in calendar if c["price"] is not None]

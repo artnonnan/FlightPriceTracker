@@ -67,6 +67,7 @@ def cmd_scrape(args: argparse.Namespace) -> int:
     print(
         f"done: health={report['health']} ok={report['ok']} filtered={report['filtered']} "
         f"empty={report['empty']} error={report['error']} skipped={report['skipped']} "
+        f"mismatch={report['mismatch']} "
         f"rows={rows}"
     )
 

@@ -105,7 +105,8 @@ routes:
 - ใช้ `fast-flights==3.1.0` โหมด `trip="one-way"`, `currency="THB"` (ส่งเป็น `curr=THB` ใน URL จึงได้เงินบาทแม้ runner อยู่ต่างประเทศ), จำนวนผู้โดยสารและชั้นที่นั่งจาก config และส่ง `max_stops` ไปให้ Google กรองด้วย
 - ผลต่อเที่ยวบิน: ราคา (จำนวนเต็ม), สายการบิน, รหัสสายการบิน, เวลาออก/ถึง (เวลาท้องถิ่น), จำนวน stop, สนามบินต่อเครื่อง และรายละเอียดแต่ละ segment
 - ระยะเวลารวม = เวลาบินทุก segment + เวลารอต่อเครื่อง โดยคิดเวลารอจากเวลาท้องถิ่นของสนามบินเดียวกัน จึงไม่ต้องรู้ timezone
-- fast-flights 3.1 ไม่มี price insight ของ Google ให้ `price_level` จึงเป็น null ไปก่อน
+- price insight ของ Google อยู่ใน `payload[5]` แต่ fast-flights 3.1 ไม่ได้อ่าน `source.py` จึงอ่านเอง ได้ช่วงราคาปกติ (`typical_low`–`typical_high`), ราคาถูกสุดที่ Google บอก (`google_lowest`) และรหัสระดับดิบ (`level_code` ซึ่ง Google ไม่ได้บอกความหมาย เห็นแค่ว่า 2 = typical) ส่วน `price_level` (low/typical/high) เราคำนวณเองจากช่วงราคาปกติ
+- ตรวจทุกครั้งที่ค้น: ถ้าราคาถูกสุดที่เรา parse ได้ (ก่อนผ่านตัวกรองของเรา) ไม่เท่ากับ `google_lowest` จะ log เตือนและนับเป็น `mismatch` ในสรุปรอบ และแสดงบน dashboard เพื่อให้เห็นทันทีถ้า parser พลาดเที่ยวบินอีก
 - ฟิลด์ที่ library ไม่มีให้เป็น null ไม่ใช่ error
 - กรองตาม `max_stops`, `max_duration_h`, `exclude_airlines` หลังดึง แล้วเรียงตามราคา
 

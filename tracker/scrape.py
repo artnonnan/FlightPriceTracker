@@ -8,7 +8,7 @@ from collections.abc import Callable, Iterable
 from dataclasses import dataclass, field
 
 from .config import Route
-from .source import Flight, SearchOptions, filter_flights, search_one_way
+from .source import Flight, PriceInsight, SearchOptions, filter_flights, search_one_way
 
 RETRY_WAITS_S = (15, 60)
 MAX_CONSECUTIVE_FAILURES = 5
@@ -26,6 +26,10 @@ class DateResult:
     flights: list[Flight] = field(default_factory=list)  # after filters, cheapest first
     n_raw: int = 0  # flights Google returned before filters
     error: str | None = None
+    insight: PriceInsight | None = None
+    # Google's own cheapest price differs from the cheapest flight we parsed
+    # (before our filters): a sign the parser is missing flights.
+    mismatch: bool = False
 
     @property
     def cheapest(self) -> Flight | None:
@@ -44,6 +48,7 @@ class RouteSummary:
     empty: int = 0
     error: int = 0
     skipped: int = 0
+    mismatch: int = 0
     stopped: bool = False
 
     @property
@@ -60,7 +65,7 @@ class RunSummary:
     def totals(self) -> RouteSummary:
         t = RouteSummary()
         for r in self.routes.values():
-            for name in ("planned", "ok", "filtered", "empty", "error", "skipped"):
+            for name in ("planned", "ok", "filtered", "empty", "error", "skipped", "mismatch"):
                 setattr(t, name, getattr(t, name) + getattr(r, name))
         return t
 
@@ -91,6 +96,7 @@ class RunSummary:
             "empty": t.empty,
             "error": t.error,
             "skipped": t.skipped,
+            "mismatch": t.mismatch,
             "routes": {k: {**vars(v)} for k, v in self.routes.items()},
         }
 
@@ -162,7 +168,27 @@ def search_with_retry(
             exclude_airlines=route.exclude_airlines,
         )
         status = "ok" if kept else ("filtered" if raw else "empty")
-        return DateResult(route.key, date, status, flights=kept, n_raw=len(raw))
+        insight = getattr(raw, "insight", None)
+        mismatch = False
+        if insight and insight.google_lowest is not None and raw:
+            ours = min(f.price for f in raw)
+            mismatch = ours != insight.google_lowest
+            if mismatch:
+                log(
+                    f"  !! {route.key} {date}: Google says cheapest is "
+                    f"{insight.google_lowest:,} but we parsed {ours:,}"
+                )
+        if kept and insight:
+            kept[0].price_level = insight.level
+        return DateResult(
+            route.key,
+            date,
+            status,
+            flights=kept,
+            n_raw=len(raw),
+            insight=insight,
+            mismatch=mismatch,
+        )
     raise AssertionError("unreachable")
 
 
@@ -193,6 +219,7 @@ def run_scrape(
 
         result = search_with_retry(route, date, search, sleep, log)
         setattr(rs, result.status, getattr(rs, result.status) + 1)
+        rs.mismatch += result.mismatch
         cheapest = result.cheapest
         price = f"{cheapest.price:,} {cheapest.currency}" if cheapest else "-"
         log(f"{route.key} {date} {result.status:<8} {price}")

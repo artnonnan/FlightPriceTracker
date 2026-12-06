@@ -59,6 +59,7 @@ function fmtDuration(min) {
 
 const stopsText = (n) => (n == null ? "–" : n === 0 ? "บินตรง" : `${n} stop`);
 const TIER = { cheap: "ถูก", normal: "ปกติ", expensive: "แพง" };
+const GOOGLE_LEVEL = { low: "ต่ำกว่าปกติ", typical: "ปกติ", high: "สูงกว่าปกติ" };
 
 // ---------- data ----------------------------------------------------------
 
@@ -181,7 +182,7 @@ function statusBanner(index) {
   }
   return `<div class="status ${esc(cls)}" role="status">
     <span class="dot" aria-hidden="true"></span><strong>${esc(label)}</strong>
-    <span class="muted small">รอบล่าสุด ${esc(fmtDateTime(run.started_at))} · ค้นสำเร็จ ${run.succeeded}/${run.planned} วัน${run.error ? ` · error ${run.error}` : ""}</span>
+    <span class="muted small">รอบล่าสุด ${esc(fmtDateTime(run.started_at))} · ค้นสำเร็จ ${run.succeeded}/${run.planned} วัน${run.error ? ` · error ${run.error}` : ""}${run.mismatch ? ` · ราคาไม่ตรงกับที่ Google บอก ${run.mismatch} วัน` : ""}</span>
   </div>`;
 }
 
@@ -375,6 +376,9 @@ async function viewDate(key, date) {
         <div class="note">เช็ค ${esc(fmtDateTime(latest?.checked_at))}</div></div>
       <div class="tile"><div class="label">ต่ำสุดที่เคยเจอของวันนี้</div><div class="value">${money(lowest)}</div>
         <div class="note">จาก ${hist.length} ครั้งที่เช็ค</div></div>
+      <div class="tile"><div class="label">Google บอกว่าราคาตอนนี้</div>
+        <div class="value">${esc(GOOGLE_LEVEL[latest?.insight?.level] || "–")}</div>
+        <div class="note">${latest?.insight?.typical_low != null ? `ช่วงปกติ ${money(latest.insight.typical_low)}–${money(latest.insight.typical_high)}` : ""}</div></div>
       <div class="tile" style="display:flex;align-items:center"><a class="button" href="${esc(url)}" target="_blank" rel="noopener">เปิดใน Google Flights ↗</a></div>
     </div>
 

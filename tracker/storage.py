@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import datetime as dt
 import json
+from dataclasses import asdict
 from pathlib import Path
 from typing import Any
 
@@ -116,6 +117,7 @@ class Storage:
             "status": result.status,
             "n_raw": result.n_raw,
             "booking_url": booking_url,
+            "insight": asdict(result.insight) if result.insight else None,
             "flights": [f.to_dict() for f in result.flights[:keep_top_n]],
         }
         data["dates"] = dict(sorted(data["dates"].items()))

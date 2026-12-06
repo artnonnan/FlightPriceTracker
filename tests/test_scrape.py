@@ -181,3 +181,50 @@ def test_storage_writes_spec_format(tmp_path):
         Storage(tmp_path).last_checked("cnx-fuk", dt.date(2027, 1, 1))
         == "2026-12-06T13:20:00+07:00"
     )
+
+
+def test_mismatch_with_google_lowest_is_flagged():
+    from tracker.source import PriceInsight, SearchResult
+
+    r = make_route(days=2)
+    plan = [(r, d) for d in r.depart_dates(dt.date(2026, 12, 6))]
+
+    def search(*a):
+        res = SearchResult([flight(8188), flight(9000)])
+        res.insight = PriceInsight("typical", 5300, 10500, google_lowest=6530)
+        return res
+
+    logs = []
+    summary = run_scrape(
+        plan,
+        started_at=START,
+        on_result=lambda *a: None,
+        now=lambda: START,
+        search=search,
+        sleep=lambda s: None,
+        rng=random.Random(1),
+        log=logs.append,
+    )
+    assert summary.to_dict()["mismatch"] == 2
+    assert any("Google says cheapest is 6,530 but we parsed 8,188" in m for m in logs)
+
+
+def test_price_level_written_to_history(tmp_path):
+    from tracker.source import PriceInsight, SearchResult
+
+    r = make_route(days=1)
+
+    def search(*a):
+        res = SearchResult([flight(6530)])
+        res.insight = PriceInsight("typical", 5300, 10500, google_lowest=6530)
+        return res
+
+    _, [res] = run([(r, dt.date(2027, 1, 1))], search)
+    assert not res.mismatch
+    st = Storage(tmp_path)
+    st.append_history(r.key, START, res, "THB")
+    st.update_latest(r.key, START, res, 10, "u")
+    with (tmp_path / "history" / "cnx-fuk" / "2026-12.csv").open(encoding="utf-8") as fh:
+        assert next(csv.DictReader(fh))["price_level"] == "typical"
+    latest = json.loads((tmp_path / "latest" / "cnx-fuk.json").read_text("utf-8"))
+    assert latest["dates"]["2027-01-01"]["insight"]["typical_low"] == 5300
