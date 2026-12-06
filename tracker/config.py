@@ -128,3 +128,10 @@ def load_config(path: Path) -> Config:
         return Config.model_validate(raw)
     except ValidationError as e:
         raise ConfigError(f"{path} is invalid:\n{e}") from e
+
+
+def json_schema() -> dict[str, Any]:
+    """JSON Schema for editors (config/routes.schema.json)."""
+    schema = Config.model_json_schema(by_alias=True)
+    schema["title"] = "Flight Price Tracker routes"
+    return schema

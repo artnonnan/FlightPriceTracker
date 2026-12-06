@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=./routes.schema.json
 defaults:
   currency: THB
   language: en
@@ -24,7 +25,7 @@ routes:
 
   - key: bkk-kix
     name: "Bangkok → Osaka"
-    enabled: false
+    enabled: true
     from: BKK
     to: KIX
     depart_from: 2027-06-01

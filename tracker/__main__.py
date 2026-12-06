@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import random
 import sys
@@ -12,7 +13,7 @@ from pathlib import Path
 from . import telegram
 from .alerts import evaluate
 from .build import build
-from .config import ConfigError, load_config
+from .config import ConfigError, json_schema, load_config
 from .scrape import DEFAULT_MAX_REQUESTS, options_for, parse_delay, plan_requests, run_scrape
 from .source import google_flights_url
 from .storage import Storage, now_bkk
@@ -139,6 +140,14 @@ def cmd_build(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_schema(args: argparse.Namespace) -> int:
+    path = Path(args.config).with_name("routes.schema.json")
+    text = json.dumps(json_schema(), ensure_ascii=False, indent=2) + "\n"
+    path.write_text(text, encoding="utf-8", newline="\n")
+    print(f"wrote {path}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="tracker")
     parser.add_argument("--config", default=str(ROOT / "config" / "routes.yaml"))
@@ -160,6 +169,9 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("build", help="summarise data/ into site/data/ for the dashboard")
     p.add_argument("--out", default=str(ROOT / "site" / "data"))
     p.set_defaults(func=cmd_build)
+
+    p = sub.add_parser("schema", help="regenerate config/routes.schema.json for editors")
+    p.set_defaults(func=cmd_schema)
 
     args = parser.parse_args(argv)
     try:

@@ -164,7 +164,7 @@ permissions: { contents: write, pages: write, id-token: write }
 
 Job `test`: `ruff check` + `pytest` (ไม่เรียก Google จริง)
 
-Job `scrape` (`needs: test`, ข้ามเมื่อ trigger เป็น `push`), `timeout-minutes: 45`:
+Job `scrape` (`needs: test`, ข้ามเมื่อ trigger เป็น `push`), `timeout-minutes: 60` (200 request × ราว 9 วินาที ≈ 30 นาที บวกเวลา retry):
 
 1. checkout → setup uv → `uv sync --frozen`
 2. `uv run python -m tracker scrape [--route X] [--dry-run]` (`--dry-run` = ค้นจริงแต่ไม่เขียนไฟล์) ถ้าสถานะรอบเป็น `down` คำสั่งจะจบด้วย exit code 1 ทำให้ job เป็นสีแดง

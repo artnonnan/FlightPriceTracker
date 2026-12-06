@@ -1,0 +1,251 @@
+{
+  "$defs": {
+    "AlertConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "target_price": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target Price"
+        },
+        "notify_new_low": {
+          "default": true,
+          "title": "Notify New Low",
+          "type": "boolean"
+        },
+        "min_drop_pct": {
+          "default": 0,
+          "exclusiveMaximum": 100,
+          "minimum": 0,
+          "title": "Min Drop Pct",
+          "type": "number"
+        }
+      },
+      "title": "AlertConfig",
+      "type": "object"
+    },
+    "Route": {
+      "additionalProperties": false,
+      "properties": {
+        "currency": {
+          "default": "THB",
+          "pattern": "^[A-Z]{3}$",
+          "title": "Currency",
+          "type": "string"
+        },
+        "language": {
+          "default": "en",
+          "title": "Language",
+          "type": "string"
+        },
+        "adults": {
+          "default": 1,
+          "maximum": 9,
+          "minimum": 1,
+          "title": "Adults",
+          "type": "integer"
+        },
+        "seat": {
+          "default": "economy",
+          "enum": [
+            "economy",
+            "premium-economy",
+            "business",
+            "first"
+          ],
+          "title": "Seat",
+          "type": "string"
+        },
+        "max_stops": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Max Stops"
+        },
+        "max_duration_h": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Max Duration H"
+        },
+        "keep_top_n": {
+          "default": 10,
+          "maximum": 50,
+          "minimum": 1,
+          "title": "Keep Top N",
+          "type": "integer"
+        },
+        "key": {
+          "pattern": "^[a-z0-9][a-z0-9_-]*$",
+          "title": "Key",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "enabled": {
+          "default": true,
+          "title": "Enabled",
+          "type": "boolean"
+        },
+        "from": {
+          "pattern": "^[A-Z]{3}$",
+          "title": "From",
+          "type": "string"
+        },
+        "to": {
+          "pattern": "^[A-Z]{3}$",
+          "title": "To",
+          "type": "string"
+        },
+        "depart_from": {
+          "format": "date",
+          "title": "Depart From",
+          "type": "string"
+        },
+        "depart_to": {
+          "format": "date",
+          "title": "Depart To",
+          "type": "string"
+        },
+        "weekdays": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Weekdays",
+          "type": "array"
+        },
+        "exclude_airlines": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Exclude Airlines",
+          "type": "array"
+        },
+        "alert": {
+          "$ref": "#/$defs/AlertConfig"
+        }
+      },
+      "required": [
+        "key",
+        "name",
+        "from",
+        "to",
+        "depart_from",
+        "depart_to"
+      ],
+      "title": "Route",
+      "type": "object"
+    },
+    "SearchDefaults": {
+      "additionalProperties": false,
+      "properties": {
+        "currency": {
+          "default": "THB",
+          "pattern": "^[A-Z]{3}$",
+          "title": "Currency",
+          "type": "string"
+        },
+        "language": {
+          "default": "en",
+          "title": "Language",
+          "type": "string"
+        },
+        "adults": {
+          "default": 1,
+          "maximum": 9,
+          "minimum": 1,
+          "title": "Adults",
+          "type": "integer"
+        },
+        "seat": {
+          "default": "economy",
+          "enum": [
+            "economy",
+            "premium-economy",
+            "business",
+            "first"
+          ],
+          "title": "Seat",
+          "type": "string"
+        },
+        "max_stops": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Max Stops"
+        },
+        "max_duration_h": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Max Duration H"
+        },
+        "keep_top_n": {
+          "default": 10,
+          "maximum": 50,
+          "minimum": 1,
+          "title": "Keep Top N",
+          "type": "integer"
+        }
+      },
+      "title": "SearchDefaults",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "defaults": {
+      "$ref": "#/$defs/SearchDefaults"
+    },
+    "routes": {
+      "items": {
+        "$ref": "#/$defs/Route"
+      },
+      "title": "Routes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "routes"
+  ],
+  "title": "Flight Price Tracker routes",
+  "type": "object"
+}

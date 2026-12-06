@@ -75,3 +75,12 @@ def test_duplicate_keys(tmp_path):
 def test_bad_weekday(tmp_path):
     with pytest.raises(ConfigError, match="weekday"):
         load_config(write(tmp_path, BASE + "    weekdays: [FRIDAY]\n"))
+
+
+def test_schema_file_is_current():
+    import json
+
+    from tracker.config import json_schema
+
+    on_disk = json.loads((ROOT / "config" / "routes.schema.json").read_text("utf-8"))
+    assert on_disk == json_schema(), "run: uv run python -m tracker schema"
