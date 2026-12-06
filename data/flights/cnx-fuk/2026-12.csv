@@ -1,0 +1,1038 @@
+observed_at,depart_date,rank,price,currency,airlines,airline_code,from_airport,to_airport,stops,layovers,dep_time,arr_time,arr_day_offset,duration_min,search,quality
+2026-12-06T15:27:02+07:00,2027-01-01,1,14193,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-01,2,14628,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-01,3,21006,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-01,4,25790,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-01,5,33250,THB,Jin Air+Korean Air,,CNX,FUK,1,ICN,21:40,07:35,1,475,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-02,1,13290,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-02,2,14300,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-02,3,17476,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-02,4,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-02,5,23050,THB,Korean Air,KE,CNX,FUK,1,ICN,00:20,12:30,0,610,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-03,1,13040,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-03,2,15889,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-03,3,17110,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-03,4,19392,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-03,5,25790,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-04,1,11435,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-04,2,14560,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-04,3,14619,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-04,4,15791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-04,5,33250,THB,Jin Air+Korean Air,,CNX,FUK,1,ICN,21:40,07:35,1,475,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-05,1,9455,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-05,2,9755,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,19:30,1,1190,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-05,3,9913,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,11:55,1,1400,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-05,4,9999,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-05,5,10800,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-06,1,9655,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,19:30,1,1190,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-06,2,10333,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-06,3,11390,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-06,4,12715,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-06,5,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-07,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-07,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-07,3,10790,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-07,4,11010,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,18:50,1,1150,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-07,5,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-08,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-08,2,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-08,3,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-08,4,33250,THB,Jin Air+Korean Air,,CNX,FUK,1,ICN,21:40,07:35,1,475,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-09,1,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,13:30,1,830,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-09,2,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-09,3,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-09,4,33250,THB,Jin Air+Korean Air,,CNX,FUK,1,ICN,21:40,07:35,1,475,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-10,1,10825,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-10,2,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-10,3,12885,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-10,4,13565,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-10,5,15135,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-11,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-11,2,10005,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,07:55,1,1760,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-11,3,10419,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-11,4,11015,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-11,5,11060,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-12,1,10455,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-12,2,11530,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-12,3,14240,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-12,4,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-12,5,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-13,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-13,2,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,17:05,1,1045,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-13,3,11655,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-13,4,12055,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-13,5,14510,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-14,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-14,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-14,3,11190,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-14,4,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-14,5,12935,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-15,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-15,2,9579,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-15,3,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-15,4,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,15:15,1,1600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-15,5,16350,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-16,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-16,2,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-16,3,16275,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-16,4,19910,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-16,5,33250,THB,Jin Air+Korean Air,,CNX,FUK,1,ICN,21:40,07:35,1,475,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-17,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-17,2,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,13:00,1,1465,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-17,3,14340,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,08:20,1,535,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-17,4,17355,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,19:30,1,1190,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-17,5,18420,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-18,1,9999,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-18,2,10730,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-18,3,10991,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,12:35,07:55,1,1040,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-18,4,11791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-18,5,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:25,07:05,1,1000,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-19,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,15:10,1,1595,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-19,2,9579,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-19,3,11253,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-19,4,11530,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-19,5,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-20,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-20,2,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,17:05,1,1045,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-20,3,11530,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-20,4,18910,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-20,5,33250,THB,Jin Air+Korean Air,,CNX,FUK,1,ICN,21:40,07:35,1,475,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-21,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-21,2,9948,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-21,3,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,18:50,1,1150,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-21,4,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-21,5,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-22,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-22,2,9948,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-22,3,10991,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-22,4,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,13:00,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-22,5,22010,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-23,1,10333,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-23,2,12006,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-23,3,13750,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:45,07:05,1,860,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-23,4,20360,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-23,5,25165,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-24,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-24,2,13750,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:25,07:05,1,1000,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-24,3,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,13:00,1,1465,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-24,4,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-24,5,19460,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-25,1,9579,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-25,2,10991,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,12:35,07:55,1,1040,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-25,3,11791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-25,4,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:25,07:05,1,1000,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-25,5,18555,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-26,1,9948,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-26,2,11530,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-26,3,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,13:00,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-26,4,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-26,5,15755,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-27,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-27,2,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,17:05,1,1045,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-27,3,14790,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-27,4,16110,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-27,5,33250,THB,Jin Air+Korean Air,,CNX,FUK,1,ICN,21:40,07:35,1,475,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-28,1,8514,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-28,2,8600,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-28,3,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,13:00,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-28,4,13750,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:45,07:05,1,860,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-28,5,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-29,1,10904,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-29,2,10991,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-29,3,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-29,4,14335,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-29,5,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-30,1,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,18:55,1,1275,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-30,2,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-30,3,15135,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-30,4,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-30,5,20910,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-31,1,12021,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,11:55,1,1400,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-31,2,12629,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-31,3,13788,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-31,4,19500,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-01-31,5,19910,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-01,1,12296,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-01,2,13166,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-01,3,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-01,4,20460,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-01,5,33250,THB,Jin Air+Korean Air,,CNX,FUK,1,ICN,21:40,07:35,1,475,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-02,1,11530,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-02,2,11685,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-02,3,13765,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-02,4,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-02,5,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-03,1,11685,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-03,2,11830,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-03,3,13765,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-03,4,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-03,5,15660,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-04,1,12590,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-04,2,14895,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-04,3,16338,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,20:00,1,1340,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-04,4,16425,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-04,5,18077,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-05,1,14335,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-05,2,15540,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-05,3,15950,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-05,4,16338,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-05,5,17643,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-06,1,10991,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-06,2,13740,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,07:55,1,1760,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-06,3,15610,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-06,4,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-06,5,33250,THB,Jin Air+Korean Air,,CNX,FUK,1,ICN,21:40,07:35,1,475,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-07,1,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,18:50,1,1150,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-07,2,11390,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-07,3,12730,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-07,4,14340,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-07,5,14903,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-08,1,11065,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,07:55,1,1760,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-08,2,11655,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-08,3,13499,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,11:55,1,1400,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-08,4,13735,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-08,5,14368,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-09,1,16206,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:05,1,1110,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-09,2,17563,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:05,1,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-09,3,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,19:45,08:10,1,625,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-09,4,20665,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-09,5,21955,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-10,1,13585,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-10,2,15305,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-10,3,17476,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-10,4,18560,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-10,5,33250,THB,Jin Air+Korean Air,,CNX,FUK,1,ICN,21:40,07:35,1,475,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-11,1,9985,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-11,2,11390,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-11,3,13610,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,18:50,1,1150,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-11,4,31505,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-11,5,33250,THB,Jin Air+Korean Air,,CNX,FUK,1,ICN,21:40,07:35,1,475,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-12,1,11465,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-12,2,13315,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-12,3,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-12,4,17476,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-12,5,17560,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-13,1,13591,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-13,2,14765,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-13,3,15694,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-13,4,17374,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-13,5,18420,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-14,1,12855,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,07:55,1,1760,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-14,2,13273,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-14,3,15035,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-14,4,15385,THB,THAI,TG,CNX,FUK,1,BKK,17:10,08:10,1,780,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-14,5,15889,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-15,1,11530,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-15,2,13250,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,18:50,1,1150,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-15,3,14223,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,21:20,08:55,1,575,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-15,4,14460,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-15,5,14533,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-16,1,11685,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-16,2,13405,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-16,3,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-16,4,18560,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-16,5,25165,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-17,1,9913,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-17,2,11055,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-17,3,12105,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-17,4,13123,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-17,5,14560,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-18,1,14060,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,18:50,1,1150,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-18,2,14223,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-18,3,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-18,4,16000,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-18,5,33250,THB,Jin Air+Korean Air,,CNX,FUK,1,ICN,21:40,07:35,1,475,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-19,1,9913,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-19,2,11673,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-19,3,12108,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-19,4,13325,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-19,5,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-20,1,10991,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-20,2,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-20,3,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-20,4,18420,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-21,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-21,2,14000,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-21,3,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,13:00,1,1465,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-21,4,14650,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-21,5,19495,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-22,1,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:50,11:15,1,1285,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-22,2,13405,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-22,3,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-22,4,14415,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-22,5,14691,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-23,1,12055,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,07:55,1,1760,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-23,2,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,13:00,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-23,3,12390,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-23,4,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-23,5,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-24,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-24,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-24,3,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-24,4,12055,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-24,5,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-25,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-25,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-25,3,12390,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-25,4,13715,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-25,5,13750,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:45,07:05,1,860,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-26,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-26,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-26,3,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-26,4,13915,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-26,5,15540,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-27,1,10991,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-27,2,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-27,3,13750,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:45,07:05,1,860,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-27,4,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-27,5,15035,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-28,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-28,2,11530,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-28,3,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,15:15,1,1600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-28,4,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:25,07:05,1,1000,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-02-28,5,15350,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-01,1,9579,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-01,2,11530,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-01,3,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,15:15,1,1600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-01,4,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-01,5,15450,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:25,07:05,1,1000,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-02,1,15048,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,21:20,08:55,1,575,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-02,2,15950,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-02,3,16000,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-02,4,18055,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-03,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-03,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-03,3,11848,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,21:20,08:55,1,575,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-03,4,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-03,5,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-04,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-04,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-04,3,10920,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-04,4,11465,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-04,5,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-05,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-05,2,9579,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-05,3,11791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-05,4,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-05,5,12590,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-06,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-06,2,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-06,3,18420,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-07,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,11:55,1,1400,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-07,2,9579,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-07,3,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-07,4,10148,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,18:10,08:55,1,765,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-07,5,10910,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,21:20,08:55,1,575,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-08,1,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-08,2,9948,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-08,3,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-08,4,12165,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-08,5,12755,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-09,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,11:55,1,1400,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-09,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-09,3,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:05,1,1110,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-09,4,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-09,5,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:50,19:55,1,1805,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-10,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-10,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-10,3,9948,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-10,4,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-10,5,12691,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-11,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-11,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:50,16:55,1,1625,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-11,3,13890,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-11,4,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-12,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-12,2,9948,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-12,3,10991,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-12,4,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-12,5,13640,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-13,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-13,2,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-13,3,10148,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,21:20,08:55,1,575,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-13,4,10991,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-13,5,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-14,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,11:55,1,1400,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-14,2,9579,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-14,3,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-14,4,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-14,5,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,15:15,1,1600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-15,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,15:15,1,1600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-15,2,12165,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-15,3,12355,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-15,4,12755,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-15,5,12848,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,21:20,08:55,1,575,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-16,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-16,2,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-16,3,18625,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-16,4,24250,THB,Korean Air,KE,CNX,FUK,1,ICN,00:20,12:30,0,610,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-17,1,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-17,2,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-17,3,12691,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-17,4,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-17,5,21250,THB,Korean Air,KE,CNX,FUK,1,ICN,00:20,12:30,0,610,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-18,1,12643,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-18,2,12665,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,07:55,1,1760,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-18,3,12755,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-18,4,13405,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-18,5,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-19,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,20:00,1,1340,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-19,2,12691,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-19,3,13325,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-19,4,13730,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-19,5,14000,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-20,1,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-20,2,14816,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-20,3,16000,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-21,1,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-21,2,13730,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-21,3,13781,THB,EVA Air,BR,CNX,FUK,1,TPE,11:50,11:15,1,1285,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-21,4,16140,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-21,5,22450,THB,Korean Air,KE,CNX,FUK,1,ICN,00:20,12:30,0,610,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-22,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,20:00,1,1340,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-22,2,12691,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-22,3,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-22,4,13730,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-22,5,13817,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-23,1,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-23,2,18077,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:05,1,1110,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-23,3,18164,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:05,1,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-23,4,21250,THB,Korean Air,KE,CNX,FUK,1,ICN,00:20,12:30,0,610,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-24,1,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-24,2,14816,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-24,3,16000,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-24,4,18077,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-24,5,21250,THB,Korean Air,KE,CNX,FUK,1,ICN,00:20,12:30,0,610,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-25,1,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-25,2,12755,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-25,3,14100,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-25,4,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-25,5,22423,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-26,1,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-26,2,13022,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,21:20,08:55,1,575,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-26,3,13790,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-26,4,15450,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-26,5,16000,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-27,1,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,09:55,1,1230,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-27,2,12643,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,19:40,1,1320,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-27,3,14816,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:20,1,1060,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-27,4,21155,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,19:45,08:00,1,615,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-27,5,21250,THB,Korean Air,KE,CNX,FUK,1,ICN,00:20,12:30,0,610,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-28,1,13781,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-28,2,14006,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,19:40,1,1335,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-28,3,14875,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-28,4,17048,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-28,5,17650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-29,1,12861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,17:00,1,1710,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-29,2,13469,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-29,3,18606,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-29,4,19850,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-29,5,20025,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-30,1,11991,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,17:00,1,1710,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-30,2,12426,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-30,3,13758,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-30,4,14193,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-30,5,16736,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,11:20,1,1305,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-31,1,11571,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,19:40,1,1335,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-31,2,12441,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-31,3,16736,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-31,4,19070,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,2,2430,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-03-31,5,20025,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-01,1,14339,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-01,2,14426,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-01,3,15950,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,18:05,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-01,4,17650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:40,07:05,1,865,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-02,1,13469,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,19:40,1,1335,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-02,2,14336,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,15:05,07:05,1,840,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-02,3,15295,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,15:20,1,1075,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-02,4,16382,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-02,5,17170,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,18:05,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-03,1,14339,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-03,2,18625,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-03,3,20025,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-03,4,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-03,5,22150,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:40,07:05,1,865,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-04,1,12528,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,15:20,1,1075,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-04,2,13136,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-04,3,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-04,4,22150,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-05,1,10753,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-05,2,13670,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,2,2430,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-05,3,17800,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,10:10,08:00,1,1190,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-05,4,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-05,5,21155,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-06,1,10753,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-06,2,10839,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-06,3,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:40,07:05,1,865,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-06,4,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:15,08:00,1,525,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-06,5,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,11:55,08:00,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-07,1,10753,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-07,2,13749,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,16:30,07:05,1,755,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-07,3,14870,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,2,2430,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-07,4,18625,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-07,5,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-08,1,11593,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,17:00,1,1710,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-08,2,11679,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,15:20,1,1610,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-08,3,12519,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,15:20,1,1075,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-08,4,13022,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,12:00,07:05,1,1025,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-08,5,13236,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,15:35,07:05,1,810,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-09,1,11593,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,17:00,1,1710,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-09,2,11679,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-09,3,12433,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-09,4,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-09,5,18082,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,15:05,07:05,1,840,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-10,1,13266,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-10,2,16736,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,11:20,1,1305,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-10,3,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-10,4,21365,THB,THAI,TG,CNX,FUK,1,BKK,21:15,08:00,1,525,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-10,5,22127,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-11,1,17397,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-11,2,17650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-11,3,18625,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-11,4,19495,THB,THAI,TG,CNX,FUK,1,BKK,21:15,08:00,1,525,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-12,1,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-12,2,13670,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,2,2430,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-12,3,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-12,4,17244,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-12,5,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-13,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-13,2,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-13,3,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-13,4,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-13,5,17244,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-14,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-14,2,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-14,3,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-14,4,12885,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,15:05,07:05,1,840,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-14,5,13750,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-15,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,17:00,1,1710,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-15,2,9913,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-15,3,12247,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,15:05,07:05,1,840,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-15,4,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-15,5,14870,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:40,07:05,2,2305,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-16,1,9948,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-16,2,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-16,3,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-16,4,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-16,5,21155,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-17,1,13151,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,12:00,07:05,1,1025,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-17,2,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-17,3,21155,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-18,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,15:20,1,1610,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-18,2,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-18,3,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-18,4,14406,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,12:00,07:05,1,1025,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-18,5,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-19,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-19,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-19,3,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-19,4,21155,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-20,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-20,2,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-20,3,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-20,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-21,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,17:45,1,1220,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-21,2,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-21,3,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-21,4,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-22,1,13670,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:40,07:05,2,2305,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-22,2,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-22,3,20610,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-23,1,16736,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,11:20,1,1305,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-23,2,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-23,3,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-24,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-24,2,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-24,3,13750,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:40,07:05,1,865,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-24,4,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:15,08:00,1,525,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-24,5,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-25,1,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-25,2,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-25,3,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-25,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-26,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-26,2,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-26,3,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-26,4,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-26,5,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-27,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-27,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-27,3,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-27,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-28,1,9426,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,19:40,1,1335,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-28,2,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-28,3,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-28,4,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-29,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-29,2,12643,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-29,3,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,18:05,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-29,4,13781,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-29,5,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-30,1,12643,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,19:40,1,1335,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-30,2,13730,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-30,3,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-04-30,4,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-01,1,10296,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-01,2,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,18:05,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-01,3,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:15,08:00,1,525,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-01,4,15450,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:40,07:05,1,865,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-01,5,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-02,1,9426,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,17:00,1,1710,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-02,2,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-02,3,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-02,4,13750,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-02,5,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-03,1,10904,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,17:00,1,1710,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-03,2,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-03,3,17650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-03,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-03,5,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-04,1,14788,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-04,2,14870,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:40,07:05,2,2305,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-04,3,14975,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,15:05,07:05,1,840,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-04,4,15295,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-04,5,18625,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-05,1,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-05,2,13469,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-05,3,14426,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-05,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-05,5,18625,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-06,1,10333,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-06,2,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-06,3,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-06,4,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-06,5,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-07,1,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-07,2,15450,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-07,3,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-07,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-07,5,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-08,1,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-08,2,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-08,3,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-09,1,10333,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-09,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-09,3,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-09,4,18625,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-10,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-10,2,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-10,3,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-10,4,13750,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-10,5,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-11,1,11774,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-11,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-11,3,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-11,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-11,5,18625,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-12,1,10904,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,19:40,1,1335,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-12,2,11774,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-12,3,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,17:45,1,1220,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-12,4,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-12,5,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-13,1,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-13,2,13079,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-13,3,14035,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-13,4,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-13,5,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-14,1,12209,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,19:40,1,1335,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-14,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-14,3,13079,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-14,4,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-14,5,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-15,1,11166,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-15,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-15,3,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-16,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-16,2,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-16,3,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-16,4,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-16,5,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:15,08:00,1,525,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-17,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-17,2,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-17,3,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-17,4,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-17,5,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-18,1,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-18,2,13670,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:40,07:05,2,2305,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-18,3,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-18,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-19,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-19,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-19,3,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-19,4,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-19,5,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-20,1,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-20,2,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-20,3,13670,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:40,07:05,2,2305,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-20,4,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-20,5,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-21,1,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-21,2,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-21,3,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-21,4,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-22,1,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-22,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-22,3,15450,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:40,07:05,1,865,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-22,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-22,5,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-23,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,15:20,1,1610,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-23,2,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-23,3,9948,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-23,4,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-23,5,13750,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-24,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-24,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-24,3,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-24,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-24,5,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-25,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-25,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-25,3,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-25,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-26,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,17:45,1,1220,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-26,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-26,3,17025,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-26,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-26,5,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-27,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-27,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-27,3,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-27,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-28,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,17:00,1,1710,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-28,2,10753,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-28,3,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-28,4,13645,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,11:20,1,1305,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-28,5,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-29,1,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-29,2,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-29,3,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-30,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-30,2,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-30,3,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-30,4,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:15,08:00,1,525,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-30,5,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-31,1,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-31,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-31,3,15460,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-31,4,17670,THB,Bangkok Airways+THAI,,CNX,FUK,1,BKK,20:00,08:00,1,600,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:27:02+07:00,2027-05-31,5,20191,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,invalid:missed-top-flights
+2026-12-06T15:59:10+07:00,2027-01-02,1,13290,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-02,2,14300,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-02,3,14340,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-02,4,15465,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-02,5,17476,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-03,1,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,11:50,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-03,2,13040,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-03,3,14165,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-03,4,15889,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-03,5,16320,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-04,1,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,09:55,1,615,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-04,2,11435,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-04,3,11720,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,07:55,1,1760,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-04,4,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-04,5,12495,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,10:30,0,475,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-06,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-06,2,9297,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-06,3,9655,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,19:30,1,1190,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-06,4,9791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-06,5,10105,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,17:05,1,1045,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-07,1,6530,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-07,2,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-07,3,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-07,4,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-07,5,10790,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-08,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-08,2,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-08,3,9745,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-08,4,10991,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-08,5,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-10,1,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,18:50,1,1150,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-10,2,10825,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-10,3,11253,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-10,4,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-10,5,12885,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-11,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-11,2,9791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-11,3,10005,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,07:55,1,1760,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-11,4,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-11,5,10419,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-17,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-17,2,10419,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-17,3,11669,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-17,4,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-17,5,14180,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,13:00,1,1465,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-19,1,6530,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-19,2,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,15:10,1,1595,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-19,3,9579,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-19,4,11253,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-19,5,11530,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-20,1,6530,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-20,2,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-20,3,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-20,4,9791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-20,5,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,17:05,1,1045,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-22,1,6530,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-22,2,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-22,3,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-22,4,9948,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-22,5,10341,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-30,1,6530,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-30,2,9791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-30,3,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,18:55,1,1275,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-30,4,11774,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-01-30,5,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,08:20,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-02,1,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,10:20,1,640,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-02,2,11530,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-02,3,11685,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-02,4,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-02,5,12924,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-03,1,10991,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-03,2,11054,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-03,3,11685,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-03,4,11830,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-03,5,13499,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-04,1,10229,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-04,2,12590,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-04,3,13915,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-04,4,14895,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-04,5,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-05,1,9791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-05,2,10216,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-05,3,14335,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-05,4,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-05,5,15540,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-06,1,10216,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-06,2,10341,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,19:35,07:55,1,620,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-06,3,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,18:50,1,1150,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-06,4,10991,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-06,5,13740,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,07:55,1,1760,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-07,1,10229,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-07,2,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,18:50,1,1150,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-07,3,11390,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-07,4,12730,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-07,5,13205,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-08,1,10216,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-08,2,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,08:15,1,515,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-08,3,11065,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,07:55,1,1760,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-08,4,11791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-08,5,13499,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,11:55,1,1400,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-09,1,11934,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-09,2,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-09,3,16130,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-09,4,16206,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:05,1,1110,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-09,5,17563,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:05,1,565,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-14,1,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-14,2,12855,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,07:55,1,1760,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-14,3,13273,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-14,4,15035,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,12:00,0,565,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-14,5,15323,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-18,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-18,2,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-18,3,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:45,07:05,1,860,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-18,4,14060,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,18:50,1,1150,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-18,5,14223,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-19,1,9791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-19,2,9913,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-19,3,9913,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-19,4,11673,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-19,5,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-20,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-20,2,9791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,19:35,07:55,1,620,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-20,3,10991,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-20,4,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-20,5,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-21,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-21,2,9999,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-21,3,10229,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-21,4,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-21,5,14000,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-23,1,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:05,1,565,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-23,2,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-23,3,11934,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-23,4,12055,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,07:55,1,1760,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-23,5,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,13:00,1,920,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-25,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-25,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-25,3,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-25,4,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-25,5,12390,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,17:55,0,920,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-26,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-26,2,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-26,3,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-26,4,9791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-02-26,5,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-04,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-04,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-04,3,8930,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-04,4,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-04,5,10920,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-10,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-10,2,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-10,3,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,15:10,1,1050,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-10,4,8930,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-10,5,9948,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-15,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-15,2,8930,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-15,3,9579,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-15,4,10991,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-15,5,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,15:15,1,1600,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-18,1,8930,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-18,2,9795,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,21:20,08:55,1,575,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-18,3,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-18,4,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:40,15:15,1,1055,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-18,5,12643,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:10,1,570,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-25,1,8930,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-25,2,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-25,3,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-25,4,12755,THB,Jeju Air,7C,CNX,FUK,1,ICN,00:35,16:50,0,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-25,5,13749,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,21:20,08:55,1,575,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-26,1,8930,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-26,2,11830,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-26,3,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:25,10:00,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-26,4,12649,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:30,08:55,1,625,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-26,5,12691,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-28,1,11659,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,16:30,07:05,1,755,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-28,2,12032,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-28,3,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-28,4,13781,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-28,5,14006,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,19:40,1,1335,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-29,1,10779,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-29,2,11791,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,21:05,07:55,1,530,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-29,3,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-29,4,12861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,17:00,1,1710,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-03-29,5,13469,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-02,1,13469,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,19:40,1,1335,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-02,2,14336,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,15:05,07:05,1,840,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-02,3,14339,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-02,4,14977,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-02,5,15295,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,15:20,1,1075,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-03,1,12649,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-03,2,12861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-03,3,14339,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-03,4,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:15,08:00,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-03,5,18625,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-04,1,11658,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-04,2,12528,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,15:20,1,1075,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-04,3,13136,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-04,4,14141,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-04,5,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:15,08:00,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-08,1,11593,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,17:00,1,1710,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-08,2,11679,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,15:20,1,1610,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-08,3,12433,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-08,4,12519,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,15:20,1,1075,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-08,5,13022,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,12:00,07:05,1,1025,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-11,1,10839,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-11,2,17397,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-11,3,17650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-11,4,18625,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-11,5,19495,THB,THAI,TG,CNX,FUK,1,BKK,21:15,08:00,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-13,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-13,2,9579,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-13,3,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-13,4,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:40,07:05,1,865,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-13,5,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-15,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,17:00,1,1710,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-15,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-15,3,9913,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-15,4,9999,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-15,5,12247,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,15:05,07:05,1,840,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-16,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-16,2,9948,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-16,3,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-16,4,13151,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-16,5,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-17,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-17,2,13151,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,12:00,07:05,1,1025,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-17,3,13416,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-17,4,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-17,5,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:15,08:00,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-22,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-22,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-22,3,9795,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-22,4,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-22,5,13670,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,14:40,07:05,2,2305,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-25,1,6530,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-25,2,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-25,3,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-25,4,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-04-25,5,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-05,1,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-05,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-05,3,13469,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-05,4,13750,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-05,5,14426,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-06,1,9795,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-06,2,10333,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-06,3,10419,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-06,4,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-06,5,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-12,1,10904,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,19:40,1,1335,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-12,2,11774,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-12,3,11861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-12,4,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,17:45,1,1220,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-12,5,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-13,1,10148,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-13,2,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-13,3,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-13,4,13079,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-13,5,14035,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-14,1,12209,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,19:40,1,1335,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-14,2,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-14,3,13079,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-14,4,13166,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-14,5,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-15,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,15:20,1,1075,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-15,2,9795,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-15,3,11166,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-15,4,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-15,5,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-20,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-20,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-20,3,10779,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-20,4,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-20,5,13505,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-24,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-24,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-24,3,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-24,4,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-24,5,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-26,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-26,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-26,3,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,17:45,1,1220,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-26,4,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-26,5,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-30,1,6530,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-30,2,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-30,3,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-30,4,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,12:45,1,920,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-30,5,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-31,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:30,12:00,1,1410,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-31,2,8274,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-31,3,12155,THB,Hong Kong Express+Cathay Pacific,,CNX,FUK,1,HKG,19:25,15:30,1,1085,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-31,4,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T15:59:10+07:00,2027-05-31,5,12650,THB,Malaysia Airlines,MH,CNX,FUK,1,KUL,12:35,07:05,1,990,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-01-03,1,10350,THB,Jin Air,LJ,CNX,FUK,1,ICN,21:40,11:50,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-01-03,2,12535,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,19:20,1,1195,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-01-03,3,13040,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,16:20,1,1015,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-01-03,4,14165,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-01-03,5,15889,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-01-15,1,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,20:00,0,445,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-01-15,2,9493,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,17:00,1,1160,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-01-15,3,9579,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-01-15,4,10423,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-01-15,5,10991,THB,Thai Vietjet Air,VZ,CNX,FUK,1,BKK,20:50,07:55,1,545,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-02-09,1,11934,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,22:10,08:55,1,525,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-02-09,2,15385,THB,THAI,TG,CNX,FUK,1,BKK,21:10,08:10,1,540,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-02-09,3,16130,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-02-09,4,16206,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:05,1,1110,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-02-09,5,17563,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,07:05,1,565,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-03-07,1,8188,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,11:55,1,1400,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-03-07,2,8930,THB,Trinity Airways,TW,CNX,FUK,1,ICN,21:25,11:35,1,730,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-03-07,3,9579,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:40,11:55,1,855,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-03-07,4,9861,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,10:35,07:10,1,1115,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-03-07,5,10148,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,18:10,08:55,1,765,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-05-13,1,10148,THB,Thai AirAsia,FD,CNX,FUK,1,DMK,20:10,07:05,1,535,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-05-13,2,12590,THB,China Airlines,CI,CNX,FUK,1,TPE,11:20,09:55,1,1235,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-05-13,3,12797,THB,EVA Air,BR,CNX,FUK,1,TPE,11:35,18:20,1,1725,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-05-13,4,13079,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,17:00,1,1175,CNX>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:09+07:00,2027-05-13,5,14035,THB,Hong Kong Express,UO,CNX,FUK,1,HKG,19:25,12:00,1,875,CNX>FUK|stops:1|economy|adults:1|THB,

@@ -51,7 +51,8 @@
    "low": {
     "price": 6623,
     "depart_date": "2027-06-07",
-    "observed_at": "2026-12-06T18:40:26+07:00"
+    "observed_at": "2026-12-06T18:40:26+07:00",
+    "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
    }
   },
   "bkk-fuk-h1": {

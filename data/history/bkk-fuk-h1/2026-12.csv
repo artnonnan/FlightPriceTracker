@@ -1,152 +1,303 @@
-observed_at,depart_date,min_price,currency,airline,stops,duration_min,dep_time,arr_time,n_results,price_level,status
-2026-12-06T18:44:31+07:00,2027-05-13,7610,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-03-13,7610,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-17,9121,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-06,7257,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-03-23,8241,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-29,8241,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-21,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-10,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-21,8241,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-20,8354,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-08,7120,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-12,9310,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-22,8241,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-07,8410,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-07,6672,THB,Thai AirAsia,0,305,01:50,08:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-18,9121,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-27,8354,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-15,12510,THB,Thai AirAsia,0,305,01:50,08:55,2,high,ok
-2026-12-06T18:44:31+07:00,2027-04-22,7257,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-03,10111,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-25,9121,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-01,8241,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-15,8241,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-10,18361,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-15,8410,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-31,8241,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-10,9121,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-29,6584,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-03-27,10111,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-04,11211,THB,Thai AirAsia,0,320,23:45,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-08,8241,THB,Thai AirAsia,0,320,23:45,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-11,7257,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-02-01,7610,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-27,6584,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-28,6953,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-11,13631,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-16,9121,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-30,8241,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-03,12510,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-14,10274,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-28,7904,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-05,11410,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-25,6247,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-20,8241,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-24,6584,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-23,6584,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-03-16,9514,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-24,9121,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-02,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-04-18,10111,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-31,9145,THB,THAI,0,320,00:40,08:00,1,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-26,9145,THB,THAI,0,320,00:40,08:00,1,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-20,8410,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-22,7416,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-26,11211,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-22,7610,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-16,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-04-04,10111,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-12,7214,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-04,8884,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-19,6953,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-14,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-19,9121,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-09,6953,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-19,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-03,18754,THB,Thai Vietjet Air,0,305,00:50,07:55,3,high,ok
-2026-12-06T18:44:31+07:00,2027-01-06,7416,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-28,6584,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-27,6672,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-29,6672,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-05,7416,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-25,7610,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-17,10310,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-16,11164,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-17,10310,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-18,8410,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-07,7214,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-30,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-07,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-15,7257,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-01-31,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-30,9121,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-02,7214,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-20,7610,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-01,11410,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-27,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-05-24,9145,THB,THAI,0,320,00:40,08:00,1,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-23,7904,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-12,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-25,7904,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-22,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-04-03,10111,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-13,7904,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-24,10111,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-09,7403,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-09,15171,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-08,7610,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-15,7403,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-21,7534,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-24,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-11,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-11,8410,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-21,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-08,7416,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-23,7257,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-18,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-01-10,7416,THB,Thai AirAsia,0,305,01:50,08:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-30,6584,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-03-28,9121,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-26,6584,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-04,8241,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-17,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-13,7416,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-13,13631,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-05,16445,THB,THAI,0,320,00:40,08:00,1,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-17,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-21,8410,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-07,11211,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-14,7610,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-11,12510,THB,Thai AirAsia,0,305,01:50,08:55,2,high,ok
-2026-12-06T18:44:31+07:00,2027-03-06,8410,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-02,16554,THB,Thai Vietjet Air,0,305,00:50,07:55,3,high,ok
-2026-12-06T18:44:31+07:00,2027-01-04,13631,THB,Thai AirAsia,0,305,01:50,08:55,2,high,ok
-2026-12-06T18:44:31+07:00,2027-02-12,8410,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-09,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-05-01,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-05-03,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-06,7403,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-28,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-14,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-08,10111,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-05,8884,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-05,11211,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-01,8410,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-12,13631,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-10,7610,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-23,11211,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-19,7257,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-05-25,6584,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok
-2026-12-06T18:44:31+07:00,2027-05-20,8241,THB,Thai AirAsia,0,320,23:45,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-02,8410,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-06,8241,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-26,10310,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-19,11410,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-02-18,8884,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-14,9121,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-29,6584,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-16,7214,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
-2026-12-06T18:44:31+07:00,2027-04-02,11211,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok
-2026-12-06T18:44:31+07:00,2027-03-09,7257,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok
-2026-12-06T18:44:31+07:00,2027-01-26,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok
+observed_at,depart_date,min_price,currency,airline,stops,duration_min,dep_time,arr_time,n_results,price_level,status,tab_price,search,quality
+2026-12-06T16:28:10+07:00,2027-01-01,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-02,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-03,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-04,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-05,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-06,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-07,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-08,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-09,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-10,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-11,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-12,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-13,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-14,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-15,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-16,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-17,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-18,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-19,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-20,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-21,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-22,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-23,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-24,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-25,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-26,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-27,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-28,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-29,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-30,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-01-31,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-01,7610,THB,Thai AirAsia,0,305,01:50,08:55,11,typical,ok,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:10+07:00,2027-02-02,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-03,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-04,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-05,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-06,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-07,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-08,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-09,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-10,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-11,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-12,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-13,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-14,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-15,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-16,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-17,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-18,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-19,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-20,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-21,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-22,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-23,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-24,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-25,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-26,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-27,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-02-28,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-01,7092,THB,Cebu Pacific,1,1080,23:00,19:00+1,9,typical,ok,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:10+07:00,2027-03-02,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-03,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-04,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-05,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-06,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-07,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-08,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-09,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-10,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-11,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-12,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-13,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-14,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-15,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-16,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-17,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-18,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-19,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-20,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-21,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-22,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-23,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-24,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-25,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-26,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-27,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-28,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-29,8241,THB,Thai AirAsia,0,310,23:55,07:05+1,8,typical,ok,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:10+07:00,2027-03-30,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-03-31,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-01,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-02,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-03,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-04,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-05,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-06,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-07,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-08,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-09,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-10,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-11,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-12,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-13,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-14,7793,THB,Hong Kong Express,1,1160,19:40,17:00+1,10,typical,ok,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,
+2026-12-06T16:28:10+07:00,2027-04-15,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-16,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-17,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-18,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-19,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-20,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-21,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-22,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-23,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-24,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-25,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-26,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-27,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-28,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-29,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-04-30,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-01,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-02,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-03,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-04,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-05,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-06,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-07,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-08,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-09,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-10,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-11,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-12,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-13,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-14,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-15,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-16,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-17,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-18,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-19,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-20,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-21,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-22,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-23,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-24,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-25,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-26,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-27,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-28,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-29,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-30,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T16:28:10+07:00,2027-05-31,,THB,,,,,,0,,empty,,BKK/DMK>FUK|stops:1|economy|adults:1|THB,invalid:google-error-13
+2026-12-06T18:44:31+07:00,2027-01-01,8241,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-02,16554,THB,Thai Vietjet Air,0,305,00:50,07:55,3,high,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-03,18754,THB,Thai Vietjet Air,0,305,00:50,07:55,3,high,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-04,13631,THB,Thai AirAsia,0,305,01:50,08:55,2,high,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-05,8884,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-06,7416,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-07,6672,THB,Thai AirAsia,0,305,01:50,08:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-08,7120,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-09,6953,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-10,7416,THB,Thai AirAsia,0,305,01:50,08:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-11,12510,THB,Thai AirAsia,0,305,01:50,08:55,2,high,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-12,7214,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-13,7416,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-14,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-15,7403,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-16,7214,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-17,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-18,8410,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-19,6953,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-20,7610,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-21,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-22,7610,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-23,7904,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-24,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-25,7610,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-26,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-27,6672,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-28,6953,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-29,6672,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-30,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-01-31,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-01,7610,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-02,7214,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-03,10111,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-04,8241,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-05,7416,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-06,7403,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-07,7214,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-08,7416,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-09,7403,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-10,9121,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-11,6353,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-12,8410,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-13,7904,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-14,10274,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-15,12510,THB,Thai AirAsia,0,305,01:50,08:55,2,high,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-16,11164,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-17,10310,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-18,8884,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-19,11410,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-20,8354,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-21,7534,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-22,7416,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-23,11211,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-24,9121,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-25,7904,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-26,10310,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-27,8354,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-02-28,7904,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-01,8410,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-02,8410,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-03,12510,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-04,8884,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-05,11410,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-06,8410,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-07,8410,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-08,7610,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-09,7257,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-10,7610,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-11,8410,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-12,9310,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-13,7610,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-14,7610,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-15,8410,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-16,9514,THB,Thai Vietjet Air,0,305,00:50,07:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-17,10310,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-18,9121,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-19,7257,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-20,8241,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-21,8241,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-22,8241,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-23,8241,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-24,10111,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-25,9121,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-26,11211,THB,Thai AirAsia,0,305,01:50,08:55,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-27,10111,THB,Thai AirAsia,0,305,01:50,08:55,4,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-28,9121,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-29,8241,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-30,9121,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-03-31,8241,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-01,11410,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-02,11211,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-03,10111,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-04,10111,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-05,11211,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-06,8241,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-07,11211,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-08,10111,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-09,15171,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-10,18361,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-11,13631,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-12,13631,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-13,13631,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-14,9121,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-15,8241,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-16,9121,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-17,9121,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-18,10111,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-19,9121,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-20,8410,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-21,8410,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-22,7257,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-23,7257,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-24,6584,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-25,6247,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-26,6584,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-27,6584,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-28,6584,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-29,6584,THB,Thai AirAsia,0,310,23:55,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-04-30,8241,THB,Thai AirAsia,0,310,23:55,07:05+1,2,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-01,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-02,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-03,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-04,11211,THB,Thai AirAsia,0,320,23:45,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-05,16445,THB,THAI,0,320,00:40,08:00,1,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-06,7257,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-07,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-08,8241,THB,Thai AirAsia,0,320,23:45,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-09,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-10,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-11,7257,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-12,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-13,7610,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-14,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-15,7257,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-16,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-17,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-18,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-19,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-20,8241,THB,Thai AirAsia,0,320,23:45,07:05+1,3,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-21,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-22,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-23,6584,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-24,9145,THB,THAI,0,320,00:40,08:00,1,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-25,6584,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-26,9145,THB,THAI,0,320,00:40,08:00,1,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-27,7032,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-28,12805,THB,THAI,0,320,00:40,08:00,1,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-29,6584,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-30,6584,THB,Thai AirAsia,0,320,23:45,07:05+1,3,low,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
+2026-12-06T18:44:31+07:00,2027-05-31,9145,THB,THAI,0,320,00:40,08:00,1,typical,ok,,BKK/DMK>FUK|stops:0|economy|adults:1|THB,
