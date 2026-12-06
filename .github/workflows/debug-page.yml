@@ -1,0 +1,43 @@
+name: debug-page
+# Temporary: save the raw pages Google returns to a GitHub runner, to see why
+# searches that work locally come back empty there.
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen
+      - run: curl -s https://ipinfo.io/json | grep -E '"(ip|city|country|org)"' || true
+      - name: Fetch pages
+        run: |
+          mkdir -p pages
+          uv run python - <<'PY'
+          import datetime as dt, time, re, json
+          from fast_flights import fetch_flights_html
+          from tracker.source import _query, _parse_page, SearchOptions, _page_kind
+          for o, d in [("CNX","2027-01-07"),("CNX","2027-01-30"),("BKK/DMK","2027-06-15"),("CNX","2027-03-12"),("BKK/DMK","2027-07-20"),("CNX","2027-02-14")]:
+              q = _query(o, "FUK" if o == "CNX" else "KIX", dt.date.fromisoformat(d), SearchOptions(max_stops=1))
+              html = fetch_flights_html(q)
+              name = f"pages/{o.replace('/','-')}-{d}.html"
+              open(name, "w", encoding="utf-8").write(html)
+              try:
+                  raw = _parse_page(html)
+                  info = f"flights={len(raw)}"
+              except Exception as e:
+                  info = f"{type(e).__name__}: {e}"
+              m = re.search(r"<title>(.*?)</title>", html)
+              ds1 = re.search(r'class="ds:1"[^>]*>(.{0,300})', html, re.S)
+              print(o, d, len(html), m.group(1) if m else None, info)
+              if ds1: print("   ds1 head:", ds1.group(1)[:300].replace("\n"," "))
+              time.sleep(5)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pages
+          path: pages/
+          retention-days: 3
