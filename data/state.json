@@ -55,6 +55,18 @@
   },
   "rows": 380
  },
- "routes": {},
- "alerts": {}
+ "routes": {
+  "bkk-kix": {
+   "target_sent": {}
+  },
+  "bkk-fuk-h1": {
+   "target_sent": {}
+  },
+  "bkk-fuk-q4": {
+   "target_sent": {}
+  }
+ },
+ "alerts": {
+  "scraper_down_date": "2026-12-06"
+ }
 }
