@@ -1,4 +1,4 @@
-"""CLI: python -m tracker scrape [--route KEY] [--dry-run] [--limit N] | build"""
+"""CLI: python -m tracker scrape [--route KEY] [--dry-run] [--limit N] | alert | build"""
 
 from __future__ import annotations
 
@@ -9,6 +9,8 @@ import sys
 import time
 from pathlib import Path
 
+from . import telegram
+from .alerts import evaluate
 from .build import build
 from .config import ConfigError, load_config
 from .scrape import DEFAULT_MAX_REQUESTS, options_for, parse_delay, plan_requests, run_scrape
@@ -81,6 +83,54 @@ def cmd_scrape(args: argparse.Namespace) -> int:
     return 0
 
 
+def dashboard_url() -> str | None:
+    if url := os.environ.get("DASHBOARD_URL"):
+        return url
+    repo = os.environ.get("GITHUB_REPOSITORY")  # "owner/name" inside Actions
+    if repo and "/" in repo:
+        owner, name = repo.split("/", 1)
+        return f"https://{owner.lower()}.github.io/{name}/"
+    return None
+
+
+def cmd_alert(args: argparse.Namespace) -> int:
+    cfg = load_config(Path(args.config))
+    storage = Storage(Path(args.data))
+    state = storage.load_state()
+    latest = {r.key: storage.load_latest(r.key) for r in cfg.routes if r.enabled}
+    result = evaluate(
+        cfg,
+        latest,
+        state,
+        now=now_bkk(),
+        dashboard_url=dashboard_url(),
+        scrape_failed=args.scrape_failed,
+        run_url=args.run_url,
+    )
+    if not result.messages:
+        print("no alerts")
+        if not args.dry_run:
+            storage.save_state(result.state)  # keeps baselines and pruning current
+        return 0
+    print(result.text)
+    if args.dry_run:
+        print("(dry run: not sent, state unchanged)")
+        return 0
+    creds = telegram.credentials()
+    if creds is None:
+        print("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set: skipping send")
+        storage.save_state(result.state)
+        return 0
+    try:
+        telegram.send(result.text, *creds)
+    except telegram.TelegramError as e:
+        print(f"send failed, will retry next run: {e}", file=sys.stderr)
+        return 1
+    storage.save_state(result.state)
+    print(f"sent {len(result.messages)} alert(s)")
+    return 0
+
+
 def cmd_build(args: argparse.Namespace) -> int:
     cfg = load_config(Path(args.config))
     now = now_bkk()
@@ -100,6 +150,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--dry-run", action="store_true", help="search but write nothing")
     p.add_argument("--limit", type=int, help="search at most N dates (for testing)")
     p.set_defaults(func=cmd_scrape)
+
+    p = sub.add_parser("alert", help="check alert rules and send them to Telegram")
+    p.add_argument("--dry-run", action="store_true", help="print, do not send or save state")
+    p.add_argument("--scrape-failed", action="store_true", help="the scrape step did not finish")
+    p.add_argument("--run-url", help="link to the workflow run, added to failure alerts")
+    p.set_defaults(func=cmd_alert)
 
     p = sub.add_parser("build", help="summarise data/ into site/data/ for the dashboard")
     p.add_argument("--out", default=str(ROOT / "site" / "data"))

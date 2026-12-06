@@ -66,6 +66,7 @@ jobs:
       - run: uv sync --frozen
 
       - name: Scrape
+        id: scrape
         env:
           ROUTE: ${{ inputs.route }}
           DRY_RUN: ${{ inputs.dry_run }}
@@ -75,6 +76,19 @@ jobs:
           if [ -n "$ROUTE" ]; then args+=(--route "$ROUTE"); fi
           if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
           uv run python -m tracker scrape "${args[@]}"
+
+      # Runs even if Scrape failed: also reports a failed or down scraper (once a day).
+      - name: Alert
+        if: ${{ !cancelled() && !inputs.dry_run }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SCRAPE_OUTCOME: ${{ steps.scrape.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          args=(--run-url "$RUN_URL")
+          if [ "$SCRAPE_OUTCOME" = "failure" ]; then args+=(--scrape-failed); fi
+          uv run python -m tracker alert "${args[@]}"
 
       # Runs even if Scrape failed or timed out: rows are written one date at a time.
       - name: Commit data
@@ -94,21 +108,6 @@ jobs:
             sleep $((attempt * 10))
           done
           exit 1
-
-      - name: Notify failure on Telegram
-        if: failure()
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: |
-          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
-            echo "Telegram secrets not set; skipping"
-            exit 0
-          fi
-          curl -sS -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
-            --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
-            --form-string "text=⚠️ Flight tracker: scrape failed ${RUN_URL}"
 
   # Runs after scrape (even if it failed or was skipped on push), never if tests failed.
   deploy:

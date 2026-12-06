@@ -226,6 +226,15 @@ commit ที่ bot push ด้วย `GITHUB_TOKEN` จะไม่ trigger wo
 
 กันส่งซ้ำ: `target_price` ของวันออกเดินทางเดิมแจ้งซ้ำเมื่อราคาลดลงอีกเท่านั้น, `scraper_down` แจ้งได้วันละครั้ง (บันทึกใน `data/state.json`) ทุกข้อความแนบลิงก์หน้าวันนั้นใน dashboard และลิงก์ Google Flights
 
+การทำงานจริง (`tracker/alerts.py` + `tracker/telegram.py`):
+
+- ขั้น `alert` ใน workflow รันหลัง scrape ทุกครั้ง แม้ scrape จะล้ม และรันก่อนขั้น commit เพื่อให้ state กันส่งซ้ำถูก commit ไปด้วย ถ้า scrape ล้มจะส่ง `--scrape-failed` เข้ามา จึงไม่ต้องมีขั้น curl แยก
+- `data/state.json` เก็บ `routes.{key}.low` (ราคาต่ำสุดที่ใช้เทียบ), `routes.{key}.target_sent` (ราคาที่แจ้งไปแล้วต่อวันออกเดินทาง) และ `alerts.scraper_down_date`
+- ถ้าวันออกเดินทางของราคาต่ำสุดเดิมผ่านไปแล้ว ระบบจะตั้งค่าเทียบใหม่จากราคาปัจจุบันโดยไม่แจ้ง
+- ถ้าส่ง Telegram ไม่สำเร็จจะไม่บันทึก state รอบถัดไปจึงส่งใหม่ ถ้ายังไม่ได้ตั้ง secrets จะพิมพ์ข้อความลง log แล้วบันทึก state ตามปกติ
+- ลิงก์ dashboard สร้างจาก `GITHUB_REPOSITORY` หรือกำหนดเองผ่าน `DASHBOARD_URL`
+- สั่งดูข้อความโดยไม่ส่งได้ด้วย `uv run python -m tracker alert --dry-run`
+
 ## โครงสร้างโปรเจกต์และ testing
 
 ```
