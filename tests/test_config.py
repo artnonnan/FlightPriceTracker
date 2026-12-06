@@ -28,7 +28,7 @@ routes:
 
 def test_repo_config_is_valid():
     cfg = load_config(ROOT / "config" / "routes.yaml")
-    assert cfg.route("cnx-fuk").enabled
+    assert any(r.enabled for r in cfg.routes)
 
 
 def test_defaults_merge_and_route_override(tmp_path):

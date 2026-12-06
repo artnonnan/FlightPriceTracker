@@ -1,3 +1,0 @@
-observed_at,depart_date,min_price,currency,airline,stops,duration_min,dep_time,arr_time,n_results,price_level,status
-2026-12-06T16:28:10+07:00,2027-10-14,6584,THB,Thai AirAsia,0,320,23:45,07:05+1,3,typical,ok
-2026-12-06T16:28:10+07:00,2027-10-24,6584,THB,Thai AirAsia,0,320,23:45,07:05+1,2,typical,ok

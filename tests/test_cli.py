@@ -42,7 +42,7 @@ def test_merge_reports_down_when_no_route_has_prices():
 def test_routes_command_lists_enabled(capsys):
     assert cli.main(["routes"]) == 0
     keys = json.loads(capsys.readouterr().out)
-    assert "cnx-fuk" in keys and "kix-fuk" not in keys
+    assert "bkk-kix" in keys and "cnx-fuk" not in keys  # cnx-fuk is disabled
     assert cli.main(["routes", "--route", "cnx-fuk"]) == 0
     assert json.loads(capsys.readouterr().out) == ["cnx-fuk"]
 

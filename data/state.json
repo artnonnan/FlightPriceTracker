@@ -55,39 +55,6 @@
   },
   "rows": 380
  },
- "routes": {
-  "cnx-fuk": {
-   "target_sent": {},
-   "low": {
-    "price": 6530,
-    "depart_date": "2027-01-07",
-    "observed_at": "2026-12-06T16:25:20+07:00"
-   }
-  },
-  "bkk-kix": {
-   "target_sent": {},
-   "low": {
-    "price": 6623,
-    "depart_date": "2027-06-07",
-    "observed_at": "2026-12-06T16:25:20+07:00"
-   }
-  },
-  "bkk-fuk-h1": {
-   "target_sent": {},
-   "low": {
-    "price": 7092,
-    "depart_date": "2027-03-01",
-    "observed_at": "2026-12-06T16:48:30+07:00"
-   }
-  },
-  "bkk-fuk-q4": {
-   "target_sent": {},
-   "low": {
-    "price": 6584,
-    "depart_date": "2027-10-14",
-    "observed_at": "2026-12-06T16:48:30+07:00"
-   }
-  }
- },
+ "routes": {},
  "alerts": {}
 }
