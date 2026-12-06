@@ -34,7 +34,14 @@ def cmd_scrape(args: argparse.Namespace) -> int:
     max_requests = int(os.environ.get("MAX_REQUESTS_PER_RUN", DEFAULT_MAX_REQUESTS))
     if args.limit:
         max_requests = min(max_requests, args.limit)
-    plan = plan_requests(routes, started.date(), storage.last_checked, max_requests, rng)
+    plan = plan_requests(
+        routes,
+        started.date(),
+        storage.last_checked,
+        max_requests,
+        rng,
+        recently_empty=lambda key, date: storage.recently_empty(key, date, started),
+    )
     print(
         f"run {started.isoformat()} · {len(plan)} searches · routes "
         f"{[r.key for r in routes]}{' · DRY RUN' if args.dry_run else ''}"

@@ -100,6 +100,16 @@ class Storage:
         entry = self.load_latest(route_key)["dates"].get(date.isoformat())
         return entry.get("checked_at") if entry else None
 
+    def recently_empty(
+        self, route_key: str, date: dt.date, now: dt.datetime, hours: float = 24
+    ) -> bool:
+        """True if the last search for this date found no flights less than `hours` ago."""
+        entry = self.load_latest(route_key)["dates"].get(date.isoformat())
+        if not entry or entry.get("status") != "empty" or not entry.get("checked_at"):
+            return False
+        checked = dt.datetime.fromisoformat(entry["checked_at"])
+        return now - checked < dt.timedelta(hours=hours)
+
     def update_latest(
         self,
         route_key: str,

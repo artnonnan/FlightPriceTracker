@@ -118,12 +118,15 @@ def plan_requests(
     last_checked: Callable[[str, dt.date], str | None],
     max_requests: int,
     rng: random.Random,
+    recently_empty: Callable[[str, dt.date], bool] = lambda key, date: False,
 ) -> list[tuple[Route, dt.date]]:
     """All (route, date) pairs in random order, capped at max_requests.
 
-    Over the cap, dates never checked come first, then the ones checked longest ago.
+    Dates whose last search found no flights at all (schedule not open yet)
+    are skipped until that result is a day old. Over the cap, dates never
+    checked come first, then the ones checked longest ago.
     """
-    items = [(r, d) for r in routes for d in r.depart_dates(today)]
+    items = [(r, d) for r in routes for d in r.depart_dates(today) if not recently_empty(r.key, d)]
     rng.shuffle(items)
     if len(items) > max_requests:
         items.sort(key=lambda it: last_checked(it[0].key, it[1]) or "")

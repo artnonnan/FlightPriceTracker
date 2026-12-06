@@ -228,3 +228,31 @@ def test_price_level_written_to_history(tmp_path):
         assert next(csv.DictReader(fh))["price_level"] == "typical"
     latest = json.loads((tmp_path / "latest" / "cnx-fuk.json").read_text("utf-8"))
     assert latest["dates"]["2027-01-01"]["insight"]["typical_low"] == 5300
+
+
+def test_recently_empty_dates_wait_a_day(tmp_path):
+    from tracker.scrape import DateResult
+
+    r = make_route(days=3)
+    st = Storage(tmp_path)
+    empty = DateResult(r.key, dt.date(2027, 1, 2), "empty")
+    st.update_latest(r.key, START, empty, 10, "u")
+    st.update_latest(
+        r.key, START, DateResult(r.key, dt.date(2027, 1, 3), "ok", [flight(1)]), 10, "u"
+    )
+
+    def plan_at(now):
+        return sorted(
+            d
+            for _, d in plan_requests(
+                [r],
+                dt.date(2026, 12, 6),
+                st.last_checked,
+                200,
+                random.Random(1),
+                recently_empty=lambda k, d: st.recently_empty(k, d, now),
+            )
+        )
+
+    assert plan_at(START + dt.timedelta(hours=8)) == [dt.date(2027, 1, 1), dt.date(2027, 1, 3)]
+    assert dt.date(2027, 1, 2) in plan_at(START + dt.timedelta(hours=25))
