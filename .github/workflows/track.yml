@@ -27,10 +27,6 @@ on:
       - "data/**"   # manual data pushes redeploy; bot pushes with GITHUB_TOKEN never trigger runs
       - ".github/workflows/track.yml"
 
-concurrency:
-  group: track
-  cancel-in-progress: false
-
 permissions:
   contents: write
 
@@ -56,6 +52,10 @@ jobs:
   scrape:
     needs: test
     if: github.event_name != 'push'
+    # one scrape at a time: two would race on data/ and state.json
+    concurrency:
+      group: scrape
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 60   # 200 searches x ~9 s ≈ 30 min, plus retries
     steps:
@@ -113,6 +113,11 @@ jobs:
   deploy:
     needs: [test, scrape]
     if: ${{ !cancelled() && needs.test.result == 'success' && !inputs.dry_run }}
+    # deploys queue separately, so a code push never waits for a running scrape;
+    # each deploy checks out the latest main, so the newest one wins
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
