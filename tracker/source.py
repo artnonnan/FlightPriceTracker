@@ -98,22 +98,62 @@ def _parse_page(html: str) -> list[Any]:
     return parse_flight_script(script.text())
 
 
-def parse_flight_script(js: str) -> list[Any]:
-    """Parse Google's `ds:1` script with fast-flights.
+TOP_FLIGHTS, OTHER_FLIGHTS = 2, 3  # list positions in Google's ds:1 payload
 
-    fast-flights 3.1 fails on the whole page when one itinerary has no price
-    (`IndexError` at `k[1][0][1]`). Drop unpriced itineraries and parse again.
+
+def parse_flight_script(js: str) -> list[Any]:
+    """Parse Google's `ds:1` script with fast-flights, fixing two 3.1 bugs.
+
+    1. fast-flights reads only payload[3] ("Other flights") and ignores
+       payload[2] ("Top flights"), which often holds the cheapest fare
+       (e.g. Thai AirAsia ฿6,530 vs Hong Kong Express ฿8,188 on CNX-FUK).
+    2. It fails on the whole page when one itinerary has no price
+       (`IndexError` at `k[1][0][1]`).
+
+    We merge both lists into payload[3], drop unpriced and duplicate
+    itineraries, then let the library's own parser do the rest.
     """
     try:
-        return parse_js(js)
-    except (IndexError, TypeError, KeyError):
-        pass
+        data = js.split("data:", 1)[1].rsplit(",", 1)[0]
+    except IndexError as e:
+        raise PageError("flight script has no data") from e
+    if data.endswith("errorHasStatus: true"):
+        raise FlightsNotFound("no flights found; received error")
     try:
-        payload = json.loads(js.split("data:", 1)[1].rsplit(",", 1)[0])
-        payload[3][0] = [k for k in payload[3][0] or [] if _has_price(k)] or None
+        payload = json.loads(data)
+        merged: list[Any] = []
+        seen: set[str] = set()
+        for idx in (TOP_FLIGHTS, OTHER_FLIGHTS):
+            for item in _flight_list(payload, idx):
+                if not _has_price(item):
+                    continue
+                sig = _signature(item)
+                if sig in seen:
+                    continue
+                seen.add(sig)
+                merged.append(item)
+        if not isinstance(payload[OTHER_FLIGHTS], list) or not payload[OTHER_FLIGHTS]:
+            payload[OTHER_FLIGHTS] = [None]
+        payload[OTHER_FLIGHTS][0] = merged or None
         return parse_js("data:" + json.dumps(payload) + ", sideChannel: {}")
     except (IndexError, TypeError, KeyError, ValueError) as e:
         raise PageError(f"cannot parse flight data: {type(e).__name__}: {e}") from e
+
+
+def _flight_list(payload: Any, idx: int) -> list[Any]:
+    try:
+        return payload[idx][0] or []
+    except (IndexError, TypeError):
+        return []
+
+
+def _signature(item: Any) -> str:
+    """Same price and same segments (route, date, time) = same itinerary."""
+    try:
+        segs = [[s[3], s[6], s[20], s[8]] for s in item[0][2]]
+    except (IndexError, TypeError):
+        segs = item[0]
+    return json.dumps([item[1][0][1], segs])
 
 
 def _has_price(item: Any) -> bool:

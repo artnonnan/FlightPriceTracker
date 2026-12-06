@@ -12,6 +12,7 @@ from tracker.source import Flight, SearchOptions, filter_flights, search_one_way
 FIXTURES = Path(__file__).parent / "fixtures"
 FIXTURE = FIXTURES / "cnx-fuk-2027-03-12.ds1.js"
 UNPRICED = FIXTURES / "cnx-fuk-2027-02-14-unpriced.ds1.js"
+TOP_FLIGHTS = FIXTURES / "cnx-fuk-2027-01-07-top-flights.ds1.js"
 DATE = dt.date(2027, 3, 12)
 
 
@@ -57,8 +58,32 @@ def test_unpriced_itinerary_does_not_break_the_page(monkeypatch):
         parse_js(js)
     fake_google(monkeypatch, page(js))
     flights = search_one_way("CNX", "FUK", dt.date(2027, 2, 14), SearchOptions())
-    assert len(flights) == 8
-    assert flights[0].price == 12855
+    assert len(flights) == 11  # 3 top + 8 priced others
+    assert flights[0].price == 11830
+
+
+def test_top_flights_are_included(monkeypatch):
+    # fast-flights 3.1 reads only "Other flights"; Google put the cheapest
+    # fare (Thai AirAsia 6,530) in "Top flights" on this real page.
+    js = TOP_FLIGHTS.read_text("utf-8")
+    assert min(f.price for f in parse_js(js)) == 8188
+    fake_google(monkeypatch, page(js))
+    flights = search_one_way("CNX", "FUK", dt.date(2027, 1, 7), SearchOptions())
+    assert (flights[0].price, flights[0].airlines) == (6530, ["Thai AirAsia"])
+    assert flights[0].layovers == ["DMK"]
+    assert len(flights) == 12
+
+
+def test_duplicate_itinerary_in_both_lists_counted_once():
+    import json
+
+    js = TOP_FLIGHTS.read_text("utf-8")
+    head, rest = js.split("data:", 1)
+    data, tail = rest.rsplit(",", 1)
+    payload = json.loads(data)
+    payload[3][0].append(payload[2][0][0])  # same AirAsia itinerary in both lists
+    dup = head + "data:" + json.dumps(payload) + "," + tail
+    assert len(source.parse_flight_script(dup)) == 12
 
 
 def test_layover_counts_in_total_duration(monkeypatch):
