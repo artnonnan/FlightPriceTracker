@@ -123,9 +123,25 @@ def test_no_flights_is_empty_not_error(monkeypatch):
     assert search_one_way("CNX", "FUK", DATE, SearchOptions()) == []
 
 
-def test_page_without_flight_data_raises(monkeypatch):
-    fake_google(monkeypatch, "<html><body>Before you continue to Google</body></html>")
-    with pytest.raises(source.PageError, match="consent"):
+@pytest.mark.parametrize(
+    "html, kind",
+    [
+        ("<html><body>Before you continue to Google</body></html>", "consent page"),
+        (
+            "<html><head><title>Verifying...</title></head><body>Verifying your request..."
+            "<script>location.replace('https://www.google.com/sgsync?url=x')</script></body></html>",
+            "verify page \(sgsync\)",
+        ),
+        (
+            "<html><body>Our systems have detected unusual traffic</body></html>",
+            "BLOCKED",
+        ),
+        ("<html><body>something else</body></html>", "unknown page"),
+    ],
+)
+def test_page_without_flight_data_raises(monkeypatch, html, kind):
+    fake_google(monkeypatch, html)
+    with pytest.raises(source.PageError, match=kind):
         search_one_way("CNX", "FUK", DATE, SearchOptions())
 
 

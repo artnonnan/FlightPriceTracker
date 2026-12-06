@@ -194,10 +194,23 @@ class PageError(Exception):
     """Google returned a page without flight data (blocked, consent wall, layout change)."""
 
 
+def _page_kind(html: str) -> str:
+    """Name the page Google sent instead of results, for the log."""
+    low = html[:200_000].lower()
+    if "sgsync" in low or "<title>verifying" in low:
+        # JS session check for cookie-less visitors; a fresh retry gets results
+        return "Google verify page (sgsync)"
+    if "unusual traffic" in low or "/sorry/" in low or "captcha" in low:
+        return "BLOCKED by Google (captcha / unusual traffic)"
+    if "consent.google" in low or "before you continue" in low:
+        return "Google consent page"
+    return "unknown page"
+
+
 def _parse_page(html: str) -> list[Any]:
     script = LexborHTMLParser(html).css_first(r"script.ds\:1")
     if script is None:
-        raise PageError(f"no flight data in page ({len(html)} bytes); blocked or consent page?")
+        raise PageError(f"{_page_kind(html)}: no flight data ({len(html)} bytes)")
     return parse_flight_script(script.text())
 
 
