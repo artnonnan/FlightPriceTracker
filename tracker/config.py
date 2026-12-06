@@ -1,0 +1,130 @@
+"""Pydantic schema for config/routes.yaml."""
+
+from __future__ import annotations
+
+import datetime as dt
+from pathlib import Path
+from typing import Any, Literal
+
+import yaml
+from pydantic import BaseModel, ConfigDict, Field, ValidationError, field_validator, model_validator
+
+WEEKDAYS = ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"]
+IATA_PATTERN = r"^[A-Z]{3}$"
+KEY_PATTERN = r"^[a-z0-9][a-z0-9_-]*$"
+
+Seat = Literal["economy", "premium-economy", "business", "first"]
+
+
+class ConfigError(Exception):
+    """routes.yaml is missing or invalid."""
+
+
+class SearchDefaults(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    currency: str = Field(default="THB", pattern=r"^[A-Z]{3}$")
+    language: str = "en"
+    adults: int = Field(default=1, ge=1, le=9)
+    seat: Seat = "economy"
+    max_stops: int | None = Field(default=None, ge=0)
+    max_duration_h: float | None = Field(default=None, gt=0)
+    keep_top_n: int = Field(default=10, ge=1, le=50)
+
+
+class AlertConfig(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    target_price: int | None = Field(default=None, gt=0)
+    notify_new_low: bool = True
+    min_drop_pct: float = Field(default=0, ge=0, lt=100)
+
+
+class Route(SearchDefaults):
+    model_config = ConfigDict(extra="forbid", populate_by_name=True)
+
+    key: str = Field(pattern=KEY_PATTERN)
+    name: str
+    enabled: bool = True
+    origin: str = Field(alias="from", pattern=IATA_PATTERN)
+    destination: str = Field(alias="to", pattern=IATA_PATTERN)
+    depart_from: dt.date
+    depart_to: dt.date
+    weekdays: list[str] = Field(default_factory=list)
+    exclude_airlines: list[str] = Field(default_factory=list)
+    alert: AlertConfig = Field(default_factory=AlertConfig)
+
+    @field_validator("weekdays")
+    @classmethod
+    def _check_weekdays(cls, value: list[str]) -> list[str]:
+        upper = [d.upper() for d in value]
+        bad = [d for d in upper if d not in WEEKDAYS]
+        if bad:
+            raise ValueError(f"unknown weekday(s) {bad}; use {WEEKDAYS}")
+        return upper
+
+    @model_validator(mode="after")
+    def _check_range(self) -> Route:
+        if self.depart_to < self.depart_from:
+            raise ValueError(f"depart_to {self.depart_to} is before depart_from {self.depart_from}")
+        return self
+
+    def depart_dates(self, today: dt.date) -> list[dt.date]:
+        """Departure dates still worth searching: from today on, matching weekdays."""
+        start = max(self.depart_from, today)
+        allowed = {WEEKDAYS.index(d) for d in self.weekdays}
+        dates = []
+        day = start
+        while day <= self.depart_to:
+            if not allowed or day.weekday() in allowed:
+                dates.append(day)
+            day += dt.timedelta(days=1)
+        return dates
+
+
+class Config(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    defaults: SearchDefaults = Field(default_factory=SearchDefaults)
+    routes: list[Route]
+
+    @model_validator(mode="before")
+    @classmethod
+    def _apply_defaults(cls, data: Any) -> Any:
+        """Each route inherits `defaults`; values set on the route win."""
+        if not isinstance(data, dict):
+            return data
+        defaults = data.get("defaults") or {}
+        routes = data.get("routes") or []
+        if not isinstance(defaults, dict) or not isinstance(routes, list):
+            return data
+        merged = [{**defaults, **r} if isinstance(r, dict) else r for r in routes]
+        return {**data, "routes": merged}
+
+    @model_validator(mode="after")
+    def _unique_keys(self) -> Config:
+        seen: set[str] = set()
+        for route in self.routes:
+            if route.key in seen:
+                raise ValueError(f"duplicate route key {route.key!r}")
+            seen.add(route.key)
+        return self
+
+    def route(self, key: str) -> Route:
+        for r in self.routes:
+            if r.key == key:
+                return r
+        raise ConfigError(f"route {key!r} not found; known: {[r.key for r in self.routes]}")
+
+
+def load_config(path: Path) -> Config:
+    try:
+        raw = yaml.safe_load(path.read_text(encoding="utf-8"))
+    except FileNotFoundError as e:
+        raise ConfigError(f"config file not found: {path}") from e
+    except yaml.YAMLError as e:
+        raise ConfigError(f"{path} is not valid YAML: {e}") from e
+    try:
+        return Config.model_validate(raw)
+    except ValidationError as e:
+        raise ConfigError(f"{path} is invalid:\n{e}") from e

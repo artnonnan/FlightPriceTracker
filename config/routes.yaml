@@ -1,0 +1,32 @@
+defaults:
+  currency: THB
+  language: en
+  adults: 1
+  seat: economy          # economy | premium-economy | business | first
+  max_stops: 1           # filtered after fetching (null = no filter)
+  max_duration_h: null   # total travel time incl. layovers (null = no filter)
+  keep_top_n: 10         # cheapest flights per date kept in data/latest
+
+routes:
+  - key: cnx-fuk
+    name: "Chiang Mai → Fukuoka"
+    enabled: true
+    from: CNX
+    to: FUK
+    depart_from: 2027-01-01
+    depart_to:   2027-05-31
+    weekdays: []           # empty = every day, or e.g. [THU, FRI, SAT]
+    exclude_airlines: []   # airline names or codes
+    alert:
+      target_price: null   # THB for 1 adult; null = only alert on new lows
+      notify_new_low: true
+      min_drop_pct: 0
+
+  - key: bkk-kix
+    name: "Bangkok → Osaka"
+    enabled: false
+    from: BKK
+    to: KIX
+    depart_from: 2027-06-01
+    depart_to:   2027-08-31
+    alert: { target_price: null, notify_new_low: true }

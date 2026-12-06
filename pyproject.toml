@@ -1,0 +1,31 @@
+[project]
+name = "flight-price-tracker"
+version = "0.1.0"
+description = "Tracks one-way Google Flights prices with fast-flights and GitHub Actions"
+requires-python = ">=3.12"
+dependencies = [
+    "fast-flights==3.1.0",
+    "httpx>=0.29.0",
+    "pydantic>=2",
+    "pyyaml>=6.0.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

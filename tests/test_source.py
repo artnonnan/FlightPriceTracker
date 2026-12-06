@@ -1,0 +1,138 @@
+import datetime as dt
+from pathlib import Path
+from types import SimpleNamespace as NS
+
+import pytest
+from fast_flights import FlightsNotFound
+from fast_flights.parser import parse_js
+
+from tracker import source
+from tracker.source import Flight, SearchOptions, filter_flights, search_one_way
+
+FIXTURES = Path(__file__).parent / "fixtures"
+FIXTURE = FIXTURES / "cnx-fuk-2027-03-12.ds1.js"
+UNPRICED = FIXTURES / "cnx-fuk-2027-02-14-unpriced.ds1.js"
+DATE = dt.date(2027, 3, 12)
+
+
+def seg(frm, to, dep_d, dep_t, arr_d, arr_t, dur):
+    return NS(
+        from_airport=NS(code=frm, name=frm),
+        to_airport=NS(code=to, name=to),
+        departure=NS(date=dep_d, time=dep_t),
+        arrival=NS(date=arr_d, time=arr_t),
+        duration=dur,
+        plane_type="A320",
+    )
+
+
+def page(js: str) -> str:
+    return f'<html><script class="ds:1">{js}</script></html>'
+
+
+def fake_google(monkeypatch, html: str = "", raw=None):
+    """Replace the network call; optionally replace parsing with a fixed result."""
+    monkeypatch.setattr(source, "fetch_flights_html", lambda q: html)
+    if raw is not None:
+        monkeypatch.setattr(source, "_parse_page", raw)
+
+
+def test_real_google_payload_converts(monkeypatch):
+    fake_google(monkeypatch, page(FIXTURE.read_text("utf-8")))
+    flights = search_one_way("CNX", "FUK", DATE, SearchOptions())
+    assert flights, "fixture should contain flights"
+    assert [f.price for f in flights] == sorted(f.price for f in flights)
+    f = flights[0]
+    assert f.currency == "THB"
+    assert f.segments[0].from_airport == "CNX"
+    assert f.segments[-1].to_airport == "FUK"
+    assert f.stops == len(f.segments) - 1
+    assert f.dep_time and f.arr_time and f.duration_min
+
+
+def test_unpriced_itinerary_does_not_break_the_page(monkeypatch):
+    # fast-flights 3.1 raises IndexError on this real page; we drop the unpriced item
+    js = UNPRICED.read_text("utf-8")
+    with pytest.raises(IndexError):
+        parse_js(js)
+    fake_google(monkeypatch, page(js))
+    flights = search_one_way("CNX", "FUK", dt.date(2027, 2, 14), SearchOptions())
+    assert len(flights) == 8
+    assert flights[0].price == 12855
+
+
+def test_layover_counts_in_total_duration(monkeypatch):
+    raw = NS(
+        type="UO",
+        price=8188,
+        airlines=["Hong Kong Express"],
+        flights=[
+            seg("CNX", "HKG", (2027, 3, 12), (19, 40), (2027, 3, 12), (23, 25), 165),
+            seg("HKG", "FUK", (2027, 3, 13), (12, 55), (2027, 3, 13), (17, 0), 185),
+        ],
+    )
+    fake_google(monkeypatch, raw=lambda html: [raw])
+    [f] = search_one_way("CNX", "FUK", DATE, SearchOptions())
+    # 165 + 185 flying + 13h30 layover in HKG
+    assert f.duration_min == 165 + 185 + 810
+    assert f.stops == 1
+    assert f.layovers == ["HKG"]
+    assert (f.dep_time, f.arr_time, f.arr_day_offset) == ("19:40", "17:00", 1)
+    assert f.airline_code == "UO"
+
+
+def test_missing_fields_become_none(monkeypatch):
+    raw = NS(type="multi", price=9000, airlines=None, flights=[NS(duration=None)])
+    fake_google(monkeypatch, raw=lambda html: [raw, NS(price=None)])
+    [f] = search_one_way("CNX", "FUK", DATE, SearchOptions())
+    assert f.price == 9000
+    assert f.airlines == [] and f.airline_code is None
+    assert f.duration_min is None and f.dep_time is None and f.arr_day_offset is None
+
+
+def test_no_flights_is_empty_not_error(monkeypatch):
+    def none_found(html):
+        raise FlightsNotFound("none")
+
+    fake_google(monkeypatch, raw=none_found)
+    assert search_one_way("CNX", "FUK", DATE, SearchOptions()) == []
+
+
+def test_page_without_flight_data_raises(monkeypatch):
+    fake_google(monkeypatch, "<html><body>Before you continue to Google</body></html>")
+    with pytest.raises(source.PageError, match="consent"):
+        search_one_way("CNX", "FUK", DATE, SearchOptions())
+
+
+def test_query_uses_one_way_and_currency():
+    url = source.google_flights_url("CNX", "FUK", DATE, SearchOptions(currency="THB"))
+    assert url.startswith("https://www.google.com/travel/flights")
+    assert "curr=THB" in url
+
+
+def flight(price, stops=0, duration=300, airlines=("Thai AirAsia",), code="FD"):
+    return Flight(
+        price=price,
+        currency="THB",
+        airlines=list(airlines),
+        airline_code=code,
+        stops=stops,
+        duration_min=duration,
+        dep_time="08:00",
+        arr_time="15:00",
+        arr_day_offset=0,
+    )
+
+
+def test_filters():
+    flights = [
+        flight(5000, stops=2),
+        flight(6000, duration=20 * 60),
+        flight(7000, airlines=("Thai Vietjet Air",), code="VZ"),
+        flight(8000),
+        flight(4000, duration=None),
+    ]
+    kept = filter_flights(flights, max_stops=1, max_duration_h=16, exclude_airlines=["vz"])
+    assert [f.price for f in kept] == [4000, 8000]
+    kept = filter_flights(flights, max_stops=None, max_duration_h=None, exclude_airlines=[])
+    assert [f.price for f in kept] == [4000, 5000, 6000, 7000, 8000]

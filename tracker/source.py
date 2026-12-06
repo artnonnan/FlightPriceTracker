@@ -1,0 +1,226 @@
+"""The only module that imports fast-flights.
+
+If the library changes its API, this is the one file to fix.
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import json
+import urllib.parse
+from dataclasses import asdict, dataclass, field
+from typing import Any
+
+from fast_flights import (
+    FlightQuery,
+    FlightsNotFound,
+    Passengers,
+    create_query,
+    fetch_flights_html,
+)
+from fast_flights.parser import parse_js
+from selectolax.lexbor import LexborHTMLParser
+
+
+@dataclass(frozen=True)
+class SearchOptions:
+    currency: str = "THB"
+    language: str = "en"
+    adults: int = 1
+    seat: str = "economy"
+    max_stops: int | None = None
+
+
+@dataclass
+class Segment:
+    from_airport: str | None
+    to_airport: str | None
+    departure: str | None  # local time at from_airport, "YYYY-MM-DDTHH:MM"
+    arrival: str | None  # local time at to_airport
+    duration_min: int | None
+    plane: str | None
+
+
+@dataclass
+class Flight:
+    price: int
+    currency: str
+    airlines: list[str]
+    airline_code: str | None  # IATA code, or None for mixed carriers
+    stops: int
+    duration_min: int | None  # flying time plus layovers
+    dep_time: str | None  # "HH:MM" local
+    arr_time: str | None  # "HH:MM" local
+    arr_day_offset: int | None  # days after the departure date
+    layovers: list[str] = field(default_factory=list)
+    segments: list[Segment] = field(default_factory=list)
+    price_level: str | None = None  # fast-flights 3.x does not expose Google's insight
+
+    def to_dict(self) -> dict[str, Any]:
+        return asdict(self)
+
+
+def _query(origin: str, dest: str, date: dt.date, opts: SearchOptions):
+    return create_query(
+        flights=[FlightQuery(date=date.isoformat(), from_airport=origin, to_airport=dest)],
+        trip="one-way",
+        seat=opts.seat,
+        passengers=Passengers(adults=opts.adults),
+        language=opts.language,
+        currency=opts.currency,
+        max_stops=opts.max_stops,
+    )
+
+
+def search_one_way(origin: str, dest: str, date: dt.date, opts: SearchOptions) -> list[Flight]:
+    """Search one departure date. Returns [] when Google has no flights.
+
+    Network errors and pages that cannot be parsed (consent wall, block page)
+    raise, so the caller can retry.
+    """
+    html = fetch_flights_html(_query(origin, dest, date, opts))
+    try:
+        raw = _parse_page(html)
+    except FlightsNotFound:
+        return []
+    flights = [f for f in (_convert(r, opts.currency, date) for r in raw) if f is not None]
+    return sorted(flights, key=lambda f: f.price)
+
+
+class PageError(Exception):
+    """Google returned a page without flight data (blocked, consent wall, layout change)."""
+
+
+def _parse_page(html: str) -> list[Any]:
+    script = LexborHTMLParser(html).css_first(r"script.ds\:1")
+    if script is None:
+        raise PageError(f"no flight data in page ({len(html)} bytes); blocked or consent page?")
+    return parse_flight_script(script.text())
+
+
+def parse_flight_script(js: str) -> list[Any]:
+    """Parse Google's `ds:1` script with fast-flights.
+
+    fast-flights 3.1 fails on the whole page when one itinerary has no price
+    (`IndexError` at `k[1][0][1]`). Drop unpriced itineraries and parse again.
+    """
+    try:
+        return parse_js(js)
+    except (IndexError, TypeError, KeyError):
+        pass
+    try:
+        payload = json.loads(js.split("data:", 1)[1].rsplit(",", 1)[0])
+        payload[3][0] = [k for k in payload[3][0] or [] if _has_price(k)] or None
+        return parse_js("data:" + json.dumps(payload) + ", sideChannel: {}")
+    except (IndexError, TypeError, KeyError, ValueError) as e:
+        raise PageError(f"cannot parse flight data: {type(e).__name__}: {e}") from e
+
+
+def _has_price(item: Any) -> bool:
+    try:
+        return isinstance(item[1][0][1], int | float)
+    except (IndexError, TypeError):
+        return False
+
+
+def google_flights_url(origin: str, dest: str, date: dt.date, opts: SearchOptions) -> str:
+    try:
+        return _query(origin, dest, date, opts).url()
+    except Exception:
+        q = f"Flights from {origin} to {dest} on {date.isoformat()} oneway"
+        return "https://www.google.com/travel/flights?q=" + urllib.parse.quote(q)
+
+
+def _local(simple_dt: Any) -> dt.datetime | None:
+    try:
+        y, m, d = simple_dt.date
+        hh, mm = simple_dt.time
+        return dt.datetime(int(y), int(m), int(d), int(hh), int(mm))
+    except Exception:
+        return None
+
+
+def _code(airport: Any) -> str | None:
+    return getattr(airport, "code", None) or None
+
+
+def _convert(raw: Any, currency: str, search_date: dt.date) -> Flight | None:
+    price = getattr(raw, "price", None)
+    if not isinstance(price, int | float) or price <= 0:
+        return None
+
+    segments: list[Segment] = []
+    times: list[tuple[dt.datetime | None, dt.datetime | None]] = []
+    for s in getattr(raw, "flights", None) or []:
+        dep = _local(getattr(s, "departure", None))
+        arr = _local(getattr(s, "arrival", None))
+        times.append((dep, arr))
+        duration = getattr(s, "duration", None)
+        segments.append(
+            Segment(
+                from_airport=_code(getattr(s, "from_airport", None)),
+                to_airport=_code(getattr(s, "to_airport", None)),
+                departure=dep.isoformat(timespec="minutes") if dep else None,
+                arrival=arr.isoformat(timespec="minutes") if arr else None,
+                duration_min=duration if isinstance(duration, int) else None,
+                plane=getattr(s, "plane_type", None) or None,
+            )
+        )
+
+    first_dep = times[0][0] if times else None
+    last_arr = times[-1][1] if times else None
+
+    # Total time: flying time + layovers. A layover is measured between two local
+    # times at the same airport, so time zones cancel out.
+    total: int | None = None
+    if segments and all(s.duration_min is not None for s in segments):
+        total = sum(s.duration_min for s in segments)  # type: ignore[misc]
+        for (_, prev_arr), (next_dep, _) in zip(times, times[1:], strict=False):
+            if prev_arr is None or next_dep is None:
+                total = None
+                break
+            total += max(0, int((next_dep - prev_arr).total_seconds() // 60))
+
+    airline_type = getattr(raw, "type", None)
+    base_date = first_dep.date() if first_dep else search_date
+    return Flight(
+        price=int(price),
+        currency=currency,
+        airlines=list(getattr(raw, "airlines", None) or []),
+        airline_code=airline_type if airline_type and airline_type != "multi" else None,
+        stops=max(0, len(segments) - 1),
+        duration_min=total,
+        dep_time=first_dep.strftime("%H:%M") if first_dep else None,
+        arr_time=last_arr.strftime("%H:%M") if last_arr else None,
+        arr_day_offset=(last_arr.date() - base_date).days if last_arr else None,
+        layovers=[s.to_airport for s in segments[:-1] if s.to_airport],
+        segments=segments,
+    )
+
+
+def filter_flights(
+    flights: list[Flight],
+    *,
+    max_stops: int | None,
+    max_duration_h: float | None,
+    exclude_airlines: list[str],
+) -> list[Flight]:
+    """Apply route filters after fetching, cheapest first."""
+    excluded = {a.strip().lower() for a in exclude_airlines}
+    kept = []
+    for f in flights:
+        if max_stops is not None and f.stops > max_stops:
+            continue
+        if (
+            max_duration_h is not None
+            and f.duration_min is not None
+            and f.duration_min > max_duration_h * 60
+        ):
+            continue
+        names = {a.lower() for a in f.airlines}
+        if f.airline_code:
+            names.add(f.airline_code.lower())
+        if excluded & names:
+            continue
+        kept.append(f)
+    return sorted(kept, key=lambda f: f.price)

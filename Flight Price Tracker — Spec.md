@@ -1,0 +1,283 @@
+# Flight Price Tracker — Spec
+
+Dec 6, 2026 · @Nontanan Samkhamlue
+
+## ภาพรวม
+
+Git hub : https://github.com/artnonnan/FlightPriceTracker
+
+ระบบนี้เช็คราคาตั๋ว**เที่ยวเดียว (ขาไป)** จาก Google Flights ด้วย library `fast-flights` วันละ 3 รอบผ่าน GitHub Actions เก็บประวัติราคาเป็นไฟล์ใน repo แสดงผลบน dashboard static ที่ GitHub Pages และแจ้งเตือนทาง Telegram ค่าใช้จ่าย 0 บาท ไม่มี server และไม่มี API key ที่ต้องจ่ายเงิน
+
+เส้นทางแรกคือ CNX → FUK และเพิ่มเส้นทางอื่น (เช่น BKK → KIX หรือขากลับ FUK → CNX แยกเป็นอีก route) ได้ด้วยการแก้ `routes.yaml` อย่างเดียว
+
+**เป้าหมาย**
+
+- รู้ว่าวันออกเดินทางไหนในช่วงที่สนใจถูกที่สุดตอนนี้
+- เก็บประวัติราคาของแต่ละวันออกเดินทาง เพื่อดูว่าราคาลงช่วงไหน
+- แจ้งเตือนเมื่อราคาต่ำกว่าเป้า หรือต่ำสุดเท่าที่เคยเจอ
+- dashboard เปิดดูจากมือถือได้
+
+**ไม่ทำ**
+
+- ไม่ค้นแบบไป-กลับ (ถ้าต้องการขากลับ ให้เพิ่มเป็น route เที่ยวเดียวอีกเส้น)
+- ไม่จองตั๋ว แค่ส่งลิงก์ไป Google Flights
+- ไม่มี backend, login หรือปุ่มสั่งค้นจากหน้าเว็บ (สั่งรันเองผ่าน `workflow_dispatch` ใน GitHub)
+
+## สถาปัตยกรรม
+
+ทุกอย่างรันใน GitHub Actions workflow เดียว ไม่มี server รันค้างไว้ แต่ละรอบทำงานต่อกันตามลำดับนี้:
+
+1. **Scrape** — อ่าน `routes.yaml` สร้างรายการวันออกเดินทาง แล้วเรียก fast-flights ทีละวัน
+2. **Store** — ต่อผลลงไฟล์ CSV ใน `data/` และเขียนทับ snapshot ล่าสุด
+3. **Alert** — เทียบราคากับเกณฑ์ แล้วส่ง Telegram
+4. **Build** — สรุปข้อมูลเป็น JSON ขนาดเล็กสำหรับ dashboard ไว้ใน `site/data/`
+5. **Commit** — commit `data/` กลับเข้า repo (ถ้ามีการเปลี่ยนแปลง)
+6. **Deploy** — อัปโหลด `site/` ขึ้น GitHub Pages
+
+| ส่วน | เทคโนโลยี |
+| --- | --- |
+| ภาษา / dependency | Python 3.12 + `uv` |
+| ดึงราคา | `fast-flights` (pin เวอร์ชันใน `uv.lock`) |
+| Config | YAML + Pydantic v2 |
+| ข้อมูล | CSV (ประวัติ) + JSON (snapshot และข้อมูลหน้าเว็บ) |
+| Dashboard | HTML + vanilla JS + Chart.js จาก CDN ไม่มี build step |
+| Scheduler | GitHub Actions `schedule` + `workflow_dispatch` |
+| Hosting | GitHub Pages ผ่าน `actions/deploy-pages` |
+| แจ้งเตือน | Telegram Bot API |
+
+repo ต้องเป็น **public** เพราะ GitHub Free เปิดให้ใช้ GitHub Pages เฉพาะ repo public ([GitHub plans](https://docs.github.com/en/get-started/learning-about-github/githubs-plans)) และ repo public ใช้ Actions ได้ฟรีไม่จำกัดนาที ข้อมูลราคาและเส้นทางที่ตามจึงเปิดให้คนอื่นเห็นได้ ส่วน token ของ Telegram เก็บใน GitHub Secrets
+
+## การตั้งค่า route (config/routes.yaml)
+
+เพิ่มเส้นทางใหม่ด้วยการเพิ่ม entry แล้ว commit รอบถัดไปจะค้นเส้นทางนั้นทันที ไม่ต้องแก้โค้ด
+
+```yaml
+defaults:
+  currency: THB
+  language: en
+  adults: 1
+  seat: economy
+  max_stops: 1          # กรองหลังดึง (null = ไม่กรอง)
+  max_duration_h: null  # เวลารวมรวมต่อเครื่อง (null = ไม่กรอง)
+  keep_top_n: 10        # เก็บกี่เที่ยวที่ถูกสุดต่อวันใน snapshot
+
+routes:
+  - key: cnx-fuk
+    name: "Chiang Mai → Fukuoka"
+    enabled: true
+    from: CNX
+    to: FUK
+    depart_from: 2027-01-01
+    depart_to:   2027-05-31
+    weekdays: []          # ว่าง = ทุกวัน, หรือ [THU, FRI, SAT]
+    exclude_airlines: []  # ชื่อหรือรหัสสายการบิน
+    alert:
+      target_price: null  # THB สำหรับผู้ใหญ่ 1 คน; null = แจ้งเฉพาะต่ำสุดใหม่
+      notify_new_low: true
+      min_drop_pct: 0
+
+  - key: bkk-kix
+    name: "Bangkok → Osaka"
+    enabled: false
+    from: BKK
+    to: KIX
+    depart_from: 2027-06-01
+    depart_to:   2027-08-31
+    alert: { target_price: null, notify_new_low: true }
+```
+
+ค่า default และค่าใน `defaults` ใช้กับทุก route และ route ไหนตั้งค่าเองจะใช้ค่าของ route นั้นแทน ตอนนี้คิดราคาสำหรับผู้ใหญ่ 1 คน (`adults: 1`) ทั้งตอนเก็บและตอนเทียบ ยังไม่ตั้งราคาเป้า เพราะเป้าหมายคือหาราคาที่ถูกที่สุด และปิดตัวกรองเวลาเดินทางไว้ เพราะเที่ยวที่ถูกที่สุดของ CNX→FUK ต้องค้างคืนที่ HKG ใช้เวลารวมราว 18–21 ชม.
+
+กติกา validation:
+
+- รหัสสนามบินเป็น IATA 3 ตัวอักษรพิมพ์ใหญ่, `key` ต้องไม่ซ้ำและใช้เป็นชื่อโฟลเดอร์ได้
+- `depart_to` ต้องไม่ก่อน `depart_from`; วันที่ผ่านไปแล้วถูกตัดทิ้งอัตโนมัติ
+- route ที่หมดช่วงวันแล้วไม่ค้นต่อ แต่ยังแสดงประวัติบน dashboard
+- config ผิดให้ workflow ล้มพร้อมข้อความชัดเจน ก่อนเริ่มค้น
+
+## การค้นด้วย fast-flights
+
+ทุกรอบค้นทุกวันออกเดินทางในช่วงของทุก route ที่เปิดอยู่ 1 วัน = 1 request เช่น ม.ค.–พ.ค. 2027 = 151 request ต่อรอบ เพราะเป็นเที่ยวเดียวจึงไม่ต้องมีคู่วันที่และไม่ต้องมี planner ซับซ้อน
+
+**การเรียก**
+
+- ห่อ fast-flights ไว้ใน `tracker/source.py` ฟังก์ชันเดียว `search_one_way(from, to, date, opts) -> list[Flight]` ส่วนอื่นของระบบไม่ import fast-flights ตรง เวลา library เปลี่ยน API จะแก้ที่เดียว
+- ใช้ `fast-flights==3.1.0` โหมด `trip="one-way"`, `currency="THB"` (ส่งเป็น `curr=THB` ใน URL จึงได้เงินบาทแม้ runner อยู่ต่างประเทศ), จำนวนผู้โดยสารและชั้นที่นั่งจาก config และส่ง `max_stops` ไปให้ Google กรองด้วย
+- ผลต่อเที่ยวบิน: ราคา (จำนวนเต็ม), สายการบิน, รหัสสายการบิน, เวลาออก/ถึง (เวลาท้องถิ่น), จำนวน stop, สนามบินต่อเครื่อง และรายละเอียดแต่ละ segment
+- ระยะเวลารวม = เวลาบินทุก segment + เวลารอต่อเครื่อง โดยคิดเวลารอจากเวลาท้องถิ่นของสนามบินเดียวกัน จึงไม่ต้องรู้ timezone
+- fast-flights 3.1 ไม่มี price insight ของ Google ให้ `price_level` จึงเป็น null ไปก่อน
+- ฟิลด์ที่ library ไม่มีให้เป็น null ไม่ใช่ error
+- กรองตาม `max_stops`, `max_duration_h`, `exclude_airlines` หลังดึง แล้วเรียงตามราคา
+
+**บั๊กของ fast-flights 3.1 ที่ต้องรู้**
+
+- ถ้ามีเที่ยวบินใดในหน้าที่ Google ไม่แสดงราคา parser ของ library จะพังทั้งหน้า (`IndexError`) `source.py` จะตัดเที่ยวที่ไม่มีราคาออก แล้วให้ parser ของ library ทำงานใหม่โดยไม่ต้องยิง request ซ้ำ (มี fixture จากหน้าจริงใน `tests/fixtures/`)
+- ถ้าหน้าที่ได้กลับมาไม่มีข้อมูลเที่ยวบิน (เช่น โดนบล็อก หน้า consent หรือ Google เปลี่ยน layout) จะ raise `PageError` แล้วเข้า retry
+
+**คุมความถี่ (กันโดนบล็อก)**
+
+- เว้นระหว่าง request แบบสุ่ม `REQUEST_DELAY_S=4-9` วินาที (151 วัน ≈ 17–20 นาทีต่อรอบ)
+- เพดาน `MAX_REQUESTS_PER_RUN=200` รวมทุก route ถ้าวันทั้งหมดเกิน ให้ค้นวันที่ยังไม่เคยเช็คก่อน แล้วตามด้วยวันที่เช็คนานที่สุด (ดูจาก `checked_at` ใน `data/latest`)
+- สลับลำดับวันที่แบบสุ่มทุกรอบ ไม่ไล่เรียงวันเดิม
+
+**Retry และ health check**
+
+- request ล้ม → retry 2 ครั้ง (รอ 15s, 60s) แล้วบันทึกเป็น `error` ไปวันถัดไป
+- ล้มติดกัน 5 วัน → หยุด route นั้นในรอบนี้ (น่าจะโดนบล็อกหรือ library พัง)
+- สถานะของแต่ละวัน: `ok` (มีเที่ยวผ่านตัวกรอง), `filtered` (Google มีเที่ยวบินแต่ถูกตัวกรองตัดหมด), `empty` (Google ไม่มีเที่ยวบิน), `error` (ค้นไม่สำเร็จ)
+- สถานะของรอบ: `down` ถ้าค้นสำเร็จ (`ok`+`filtered`+`empty`) น้อยกว่า 50% ของวันที่วางแผนไว้ หรือไม่มีวันไหน `ok` เลย, `partial` ถ้ามีบางวันไม่สำเร็จ, `ok` ถ้าสำเร็จทุกวัน → ถ้า `down` ส่ง Telegram เตือนว่า scraper พัง และแสดงสถานะบน dashboard
+
+## การเก็บข้อมูลใน repo
+
+ประวัติเก็บเฉพาะเที่ยวที่ถูกสุดต่อวันต่อรอบ ส่วนรายละเอียดหลายเที่ยวเก็บแค่ผลล่าสุดแบบเขียนทับ เพื่อไม่ให้ repo โตเร็ว ประมาณ 1 route × 151 วัน × 3 รอบ ≈ 453 แถว/วัน หรือราว 15 MB/ปี (จำนวนวันจะลดลงเองเมื่อวันออกเดินทางผ่านไป)
+
+| ไฟล์ | เนื้อหา | วิธีเขียน |
+| --- | --- | --- |
+| `data/history/{route}/{YYYY-MM}.csv` | 1 แถวต่อ (รอบ, วันออกเดินทาง): `observed_at, depart_date, min_price, currency, airline, stops, duration_min, dep_time, arr_time, n_results, price_level, status` | append, แยกไฟล์ตามเดือนที่เก็บ |
+| `data/latest/{route}.json` | top N เที่ยวที่ถูกสุดต่อวันออกเดินทาง พร้อมรายละเอียด segment และ `checked_at` | เขียนทับเฉพาะวันที่ค้นสำเร็จ |
+| `data/state.json` | ราคาต่ำสุดเท่าที่เคยเจอต่อ route, alert ที่ส่งแล้ว (กันส่งซ้ำ), สถานะรอบล่าสุด | เขียนทับ |
+| `site/data/*.json` | ข้อมูลสรุปที่ dashboard ใช้ (ดูหัวข้อ Dashboard) | สร้างตอน build ไม่ commit (ใส่ `.gitignore`) |
+
+เวลาเก็บเป็น ISO 8601 เวลาไทย (`+07:00`) ทุกแถวของรอบเดียวกันใช้ `observed_at` เป็นเวลาเริ่มรอบ ราคาเป็นจำนวนเต็มหน่วยบาท `arr_time` ที่ถึงวันถัดไปเขียนเป็น `17:00+1` แถวที่ค้นไม่สำเร็จยังบันทึกไว้ด้วย `status=error` และ `min_price` ว่าง เพื่อให้เห็นช่วงที่ scraper พัง ไฟล์ถูกเขียนทีละวันระหว่างรอบ ถ้า job โดน timeout กลางทาง ข้อมูลที่ค้นแล้วจะไม่หาย
+
+## GitHub Actions workflow
+
+ไฟล์เดียว `.github/workflows/track.yml` รันวันละ 3 รอบตามเวลาไทย 06:40, 13:20, 21:10 (cron ของ GitHub เป็น UTC และมักรันช้ากว่าเวลาที่ตั้ง จึงเลี่ยงนาทีที่ 0)
+
+```yaml
+name: track
+on:
+  schedule:
+    - cron: "40 23 * * *"   # 06:40 BKK
+    - cron: "20 6 * * *"    # 13:20 BKK
+    - cron: "10 14 * * *"   # 21:10 BKK
+  workflow_dispatch:
+    inputs:
+      route: { description: "route key (ว่าง = ทุก route)", required: false }
+      dry_run: { type: boolean, default: false }
+  push:
+    paths: ["site/**", "tracker/build.py"]   # แก้หน้าเว็บแล้ว deploy ใหม่โดยไม่ scrape
+
+concurrency: { group: track, cancel-in-progress: false }
+permissions: { contents: write, pages: write, id-token: write }
+```
+
+Job `test`: `ruff check` + `pytest` (ไม่เรียก Google จริง)
+
+Job `scrape` (`needs: test`, ข้ามเมื่อ trigger เป็น `push`), `timeout-minutes: 45`:
+
+1. checkout → setup uv → `uv sync --frozen`
+2. `uv run python -m tracker scrape [--route X] [--dry-run]` (`--dry-run` = ค้นจริงแต่ไม่เขียนไฟล์) ถ้าสถานะรอบเป็น `down` คำสั่งจะจบด้วย exit code 1 ทำให้ job เป็นสีแดง
+3. `uv run python -m tracker alert` (ใช้ secrets `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`)
+4. commit `data/` ถ้ามีการเปลี่ยนแปลง ด้วยข้อความ `data: 2026-12-06 13:20 (+151 rows)` แล้ว `git pull --rebase && git push` (ขั้นนี้ใส่ `if: ${{ !cancelled() }}` เพื่อให้ข้อมูลที่ค้นได้ก่อนพังยังถูก commit)
+5. ขั้นสุดท้ายใส่ `if: failure()` เพื่อส่ง `scraper_down` ทาง Telegram เพราะถ้า scrape ล้ม ขั้น alert ปกติจะไม่ได้รัน
+
+Job `deploy` (`needs: [test, scrape]`, `if: ${{ !cancelled() && needs.test.result == 'success' }}`):
+
+1. checkout ด้วย `ref: ${{ github.ref_name }}` เพื่อให้ได้ commit ข้อมูลที่ scrape เพิ่ง push (ถ้าไม่ใส่ จะได้ commit ที่ทำให้ workflow เริ่ม ซึ่งเป็นข้อมูลเก่า)
+2. `uv run python -m tracker build` → สร้าง `site/data/*.json`
+3. `actions/upload-pages-artifact` จาก `site/` → `actions/deploy-pages`
+
+ต้องตั้งใน repo: Settings → Pages → Source = GitHub Actions และใส่ secrets ของ Telegram ถ้า scrape ล้มหรือถูกข้าม deploy ยังต้องรันได้จากข้อมูลเดิม (เงื่อนไข `!cancelled()` ข้างบน) แต่ถ้า test ตกจะไม่ deploy
+
+commit ที่ bot push ด้วย `GITHUB_TOKEN` จะไม่ trigger workflow ซ้ำ จึงไม่เกิด loop
+
+## Dashboard (GitHub Pages)
+
+เว็บ static หน้าเดียวที่ `https://<user>.github.io/<repo>/` ใช้ hash routing (`#/cnx-fuk`) อ่าน JSON ใน `site/data/` แสดงราคาเป็นบาทมีคอมมา เวลาเป็นเวลาไทย และใช้บนมือถือได้
+
+| หน้า | สิ่งที่แสดง |
+| --- | --- |
+| **Overview** `#/` | การ์ดต่อ route: ราคาถูกสุดตอนนี้ + วันออกเดินทาง, ต่ำสุดเท่าที่เคยเจอ + เจอเมื่อไหร่, sparkline 30 วัน, เวลาเช็คล่าสุด, แถบสถานะ scraper (ปกติ / พังบางส่วน / พัง) |
+| **Route** `#/{route}` | (1) กราฟแท่งราคาล่าสุดต่อวันออกเดินทางทั้งช่วง (แกน X = วันออกเดินทาง, สี = ถูก/ปกติ/แพง เทียบกับทั้ง route, เส้นประ = target\_price) คลิกแท่งเปิดหน้าวันนั้น; (2) กราฟเส้นราคาต่ำสุดของ route ในแต่ละวันที่เก็บ; (3) ตาราง 10 วันที่ถูกที่สุดตอนนี้ |
+| **วันออกเดินทาง** `#/{route}/{date}` | กราฟราคาของวันนี้ตามเวลาที่เก็บ, ตารางเที่ยวบินล่าสุด (สายการบิน, เวลาออก/ถึง, stops, เมืองต่อเครื่อง, ระยะเวลา, ราคา), ปุ่มเปิด Google Flights |
+
+ไฟล์ที่ `build` สร้าง:
+
+- `site/data/index.json` — สรุปทุก route + สถานะรอบล่าสุด
+- `site/data/{route}/calendar.json` — ราคาล่าสุดต่อวันออกเดินทาง
+- `site/data/{route}/trend.json` — ราคาต่ำสุดของ route ต่อวันที่เก็บ
+- `site/data/{route}/dates/{date}.json` — ประวัติราคาของวันนั้น + เที่ยวบินล่าสุด
+
+ลิงก์ Google Flights ใช้ URL ที่ fast-flights สร้าง (ถ้ามี) หรือ `https://www.google.com/travel/flights?q=Flights%20from%20CNX%20to%20FUK%20on%202027-03-12%20oneway`
+
+## แจ้งเตือน (Telegram)
+
+ส่งผ่าน Telegram Bot API หลัง scrape ทุกรอบ รวมทุก alert ของรอบไว้ในข้อความเดียว ถ้าไม่ได้ตั้ง secrets ให้ข้ามโดยไม่ error
+
+> รายละเอียดการแจ้งเตือนจะคุยกันอีกทีตอนทำ M4 ข้างล่างนี้เป็นสิ่งที่ตกลงกันไว้แล้ว
+
+| Rule | เงื่อนไข | ตัวอย่าง |
+| --- | --- | --- |
+| `new_low` | ราคาถูกสุดของรอบต่ำกว่าต่ำสุดเท่าที่เคยเจอของ route (ตอนนี้ `min_drop_pct: 0` คือต่ำกว่าแม้แค่บาทเดียวก็แจ้ง) เทียบเฉพาะวันออกเดินทางที่ยังไม่ผ่านไป | ต่ำสุดใหม่ ฿8,100 (เดิม ฿8,188) |
+| `target_price` | ใช้เมื่อตั้ง `alert.target_price` เท่านั้น: เที่ยวที่ผ่านตัวกรองราคา ≤ เป้า | CNX→FUK ฿5,850 · ศ. 12 มี.ค. 27 · FD+VZ · 1 stop |
+| `scraper_down` | สถานะรอบเป็น `down` หรือ workflow ล้ม | scraper ได้ผล 12/151 วัน |
+
+- รอบแรกที่ยังไม่มีประวัติ แจ้ง `new_low` ได้เลย
+- ข้อความแสดงแค่วันที่ถูกที่สุด 1 วัน แล้วต่อท้ายว่ามีอีกกี่วันที่เข้าเงื่อนไข เช่น "และอีก 39 วันที่ต่ำกว่าเป้า" ส่วนรายละเอียดให้ไปดูที่ dashboard
+
+กันส่งซ้ำ: `target_price` ของวันออกเดินทางเดิมแจ้งซ้ำเมื่อราคาลดลงอีกเท่านั้น, `scraper_down` แจ้งได้วันละครั้ง (บันทึกใน `data/state.json`) ทุกข้อความแนบลิงก์หน้าวันนั้นใน dashboard และลิงก์ Google Flights
+
+## โครงสร้างโปรเจกต์และ testing
+
+```
+FlightPriceTracker/
+├─ .github/workflows/track.yml
+├─ config/routes.yaml
+├─ tracker/
+│  ├─ __main__.py     # CLI: scrape | alert | build  (--route, --dry-run)
+│  ├─ config.py       # Pydantic schema ของ routes.yaml
+│  ├─ source.py       # ห่อ fast-flights (จุดเดียวที่ import library)
+│  ├─ scrape.py       # วนวันที่, delay, retry, health
+│  ├─ storage.py      # อ่าน/เขียน data/
+│  ├─ alerts.py, telegram.py
+│  └─ build.py        # data/ → site/data/
+├─ site/ (index.html, app.js, style.css)
+├─ data/ (history/, latest/, state.json)
+├─ tests/ (fixtures/)
+├─ pyproject.toml, uv.lock
+└─ README.md
+```
+
+รันบนเครื่องตัวเองได้เหมือนใน Actions: `uv run python -m tracker scrape --route cnx-fuk` แล้ว `python -m http.server -d site` เพื่อดู dashboard
+
+Testing (pytest, ไม่เรียก Google จริง):
+
+- `source` — mock fast-flights แล้วตรวจการแปลงผล รวมกรณีฟิลด์หายและผลว่าง
+- `scrape` — สร้างรายการวันถูก (ตัดวันอดีต, กรอง weekdays), เคารพ `MAX_REQUESTS_PER_RUN`, หยุดเมื่อล้มติดกัน 5 ครั้ง
+- `alerts` — ทุก rule + กันส่งซ้ำ
+- `build` — จาก fixture data ได้ JSON ตาม schema
+- CI รัน `ruff` + `pytest` ทุก push ที่แก้โค้ด ถ้าตก ห้าม deploy
+
+## Milestones
+
+1. **M1 Scraper** — `scrape --route cnx-fuk` บนเครื่องตัวเองได้ราคาครบทุกวันในช่วง และเขียน `data/` ถูก format
+2. **M2 Actions** — workflow รันตาม cron และ commit ข้อมูลเองต่อเนื่อง 3 วันโดยไม่โดนบล็อก
+3. **M3 Dashboard** — 3 หน้าตาม spec ขึ้น GitHub Pages และเปิดบนมือถือได้
+4. **M4 Alerts** — Telegram ส่งครบ 3 rule และไม่ส่งซ้ำ
+5. **M5 Route ที่ 2** — เปิด `bkk-kix` ด้วยการแก้ YAML อย่างเดียว แล้วขึ้น dashboard อัตโนมัติ
+
+**Phase 2 (ยังไม่ทำ)**
+
+- ขากลับ: เพิ่ม route FUK → CNX แล้วให้ dashboard จับคู่ไป+กลับที่รวมกันถูกที่สุดตามจำนวนคืนที่กำหนด
+- ค้นแบบแยกขา เช่น CNX → DMK + DMK → FUK
+- สรุปรายสัปดาห์ทาง Telegram
+
+**ตัดสินใจแล้ว (6 ธ.ค. 2026)**
+
+- CNX→FUK ออกเดินทาง 1 ม.ค.–31 พ.ค. 2027 ทุกวัน ผู้ใหญ่ 1 คน
+- ไม่ตั้งราคาเป้า เป้าหมายคือหาราคาที่ถูกที่สุด จึงแจ้งเตือนจาก `new_low` เป็นหลัก
+- ใช้ `fast-flights` 3.1.0 ตัวหลัก เพราะได้เงินบาท ได้ผลครบ และใช้เวลาประมาณ 1 วินาทีต่อ request ยังไม่ต้องลอง `faster-flights`
+
+**คำถามที่ยังเปิด**
+
+- รายละเอียดการแจ้งเตือน (คุยกันตอน M4)
+- ถ้า runner ของ GitHub โดน Google บล็อกบ่อย แผนสำรองคือใช้ self-hosted runner บนเครื่องที่บ้าน (ใช้ workflow เดิมได้)
+
+## Sources
+
+- [fast-flights (GitHub)](https://www.github.com/AWeirdDev/flights)
+- [fast-flights docs](https://aweirddev.github.io/flights)
+- [GitHub plans: Pages ใน repo public](https://docs.github.com/en/get-started/learning-about-github/githubs-plans)
+- [GitHub Actions billing](https://docs.github.com/en/actions/reference/usage-limits-billing-and-administration)
+- [Git scraping — Simon Willison](https://simonwillison.net/2020/Oct/9/git-scraping/)
