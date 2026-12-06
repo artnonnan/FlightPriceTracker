@@ -26,7 +26,7 @@ routes:
   - key: bkk-kix
     name: "Bangkok → Osaka"
     enabled: true
-    from: BKK
+    from: [BKK, DMK]     # Suvarnabhumi + Don Mueang (AirAsia flies from DMK)
     to: KIX
     depart_from: 2027-06-01
     depart_to:   2027-08-31
@@ -44,7 +44,7 @@ routes:
   - key: bkk-fuk-h1
     name: "Bangkok → Fukuoka (ม.ค.–พ.ค.)"
     enabled: true
-    from: BKK
+    from: [BKK, DMK]     # Suvarnabhumi + Don Mueang (AirAsia flies from DMK)
     to: FUK
     depart_from: 2027-01-01
     depart_to:   2027-05-31
@@ -53,7 +53,7 @@ routes:
   - key: bkk-fuk-q4
     name: "Bangkok → Fukuoka (ต.ค.–ธ.ค.)"
     enabled: true
-    from: BKK
+    from: [BKK, DMK]     # Suvarnabhumi + Don Mueang (AirAsia flies from DMK)
     to: FUK
     depart_from: 2027-10-01
     depart_to:   2027-12-31

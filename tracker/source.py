@@ -5,6 +5,7 @@ If the library changes its API, this is the one file to fix.
 
 from __future__ import annotations
 
+import dataclasses
 import datetime as dt
 import json
 import urllib.parse
@@ -19,6 +20,8 @@ from fast_flights import (
     fetch_flights_html,
 )
 from fast_flights.parser import parse_js
+from fast_flights.pb.flights_pb2 import Airport
+from fast_flights.querying import Query
 from selectolax.lexbor import LexborHTMLParser
 
 
@@ -60,9 +63,46 @@ class Flight:
         return asdict(self)
 
 
-def _query(origin: str, dest: str, date: dt.date, opts: SearchOptions):
-    return create_query(
-        flights=[FlightQuery(date=date.isoformat(), from_airport=origin, to_airport=dest)],
+def _ld(field_number: int, payload: bytes) -> bytes:
+    """Protobuf length-delimited field."""
+
+    def varint(n: int) -> bytes:
+        out = bytearray()
+        while True:
+            b, n = n & 0x7F, n >> 7
+            out.append(b | (0x80 if n else 0))
+            if not n:
+                return bytes(out)
+
+    return varint((field_number << 3) | 2) + varint(len(payload)) + payload
+
+
+@dataclass
+class _MultiAirportQuery(Query):
+    """A Query with more than one origin/destination airport.
+
+    Google's FlightData allows several airports (fields 13 and 14 repeat), but
+    fast-flights declares them as single fields, so the extra airports are
+    appended to the serialized bytes by hand.
+    """
+
+    extra_from: list[str] = field(default_factory=list)
+    extra_to: list[str] = field(default_factory=list)
+
+    def to_bytes(self) -> bytes:
+        info = self.pb()
+        data = info.data[0].SerializeToString()
+        data += b"".join(_ld(13, Airport(airport=a).SerializeToString()) for a in self.extra_from)
+        data += b"".join(_ld(14, Airport(airport=a).SerializeToString()) for a in self.extra_to)
+        del info.data[:]
+        return info.SerializeToString() + _ld(3, data)
+
+
+def _query(origin: str, dest: str, date: dt.date, opts: SearchOptions) -> Query:
+    """`origin`/`dest` are one IATA code or several joined by "/" (e.g. "BKK/DMK")."""
+    froms, tos = origin.split("/"), dest.split("/")
+    q = create_query(
+        flights=[FlightQuery(date=date.isoformat(), from_airport=froms[0], to_airport=tos[0])],
         trip="one-way",
         seat=opts.seat,
         passengers=Passengers(adults=opts.adults),
@@ -70,6 +110,10 @@ def _query(origin: str, dest: str, date: dt.date, opts: SearchOptions):
         currency=opts.currency,
         max_stops=opts.max_stops,
     )
+    if len(froms) == 1 and len(tos) == 1:
+        return q
+    base = {f.name: getattr(q, f.name) for f in dataclasses.fields(Query)}
+    return _MultiAirportQuery(**base, extra_from=froms[1:], extra_to=tos[1:])
 
 
 @dataclass
@@ -214,7 +258,8 @@ def google_flights_url(origin: str, dest: str, date: dt.date, opts: SearchOption
     try:
         return _query(origin, dest, date, opts).url()
     except Exception:
-        q = f"Flights from {origin} to {dest} on {date.isoformat()} oneway"
+        frm, to = origin.split("/")[0], dest.split("/")[0]
+        q = f"Flights from {frm} to {to} on {date.isoformat()} oneway"
         return "https://www.google.com/travel/flights?q=" + urllib.parse.quote(q)
 
 

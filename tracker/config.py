@@ -11,6 +11,7 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError, field_valida
 
 WEEKDAYS = ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"]
 IATA_PATTERN = r"^[A-Z]{3}$"
+AIRPORTS_PATTERN = r"^[A-Z]{3}(/[A-Z]{3})*$"  # one or more, e.g. "BKK/DMK"
 KEY_PATTERN = r"^[a-z0-9][a-z0-9_-]*$"
 
 Seat = Literal["economy", "premium-economy", "business", "first"]
@@ -46,13 +47,21 @@ class Route(SearchDefaults):
     key: str = Field(pattern=KEY_PATTERN)
     name: str
     enabled: bool = True
-    origin: str = Field(alias="from", pattern=IATA_PATTERN)
-    destination: str = Field(alias="to", pattern=IATA_PATTERN)
+    # One airport ("BKK") or several searched together ([BKK, DMK] -> "BKK/DMK").
+    origin: str = Field(alias="from", pattern=AIRPORTS_PATTERN)
+    destination: str = Field(alias="to", pattern=AIRPORTS_PATTERN)
     depart_from: dt.date
     depart_to: dt.date
     weekdays: list[str] = Field(default_factory=list)
     exclude_airlines: list[str] = Field(default_factory=list)
     alert: AlertConfig = Field(default_factory=AlertConfig)
+
+    @field_validator("origin", "destination", mode="before")
+    @classmethod
+    def _join_airports(cls, value: Any) -> Any:
+        if isinstance(value, list):
+            return "/".join(str(v).strip() for v in value)
+        return value
 
     @field_validator("weekdays")
     @classmethod

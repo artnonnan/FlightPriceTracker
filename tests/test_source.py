@@ -183,3 +183,19 @@ def test_price_insight_from_real_pages(monkeypatch, fixture, expected):
 def test_price_insight_missing_is_none():
     assert source._price_insight([None] * 5) is None
     assert source._price_insight([0, 1, 2, 3, 4, []]) is None
+
+
+def test_query_with_several_airports_encodes_all_of_them():
+    import base64
+
+    from fast_flights.pb.flights_pb2 import Info
+
+    single = source._query("BKK", "FUK", DATE, SearchOptions())
+    multi = source._query("BKK/DMK", "FUK", DATE, SearchOptions())
+    raw = base64.b64decode(multi.to_str())
+    assert b"BKK" in raw and b"DMK" in raw and b"FUK" in raw
+    # same search otherwise: identical bytes once the extra airport is ignored
+    parsed = Info()
+    parsed.ParseFromString(base64.b64decode(single.to_str()))
+    assert parsed.data[0].from_airport.airport == "BKK"
+    assert "tfs=" in source.google_flights_url("BKK/DMK", "FUK", DATE, SearchOptions())

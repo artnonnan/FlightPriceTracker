@@ -356,10 +356,12 @@ async function viewDate(key, date) {
   const prices = hist.map((h) => h.price);
   const lowest = prices.length ? Math.min(...prices) : null;
   const url = latest?.booking_url ||
-    `https://www.google.com/travel/flights?q=${encodeURIComponent(`Flights from ${r.from} to ${r.to} on ${date} oneway`)}`;
+    `https://www.google.com/travel/flights?q=${encodeURIComponent(`Flights from ${r.from.split("/")[0]} to ${r.to.split("/")[0]} on ${date} oneway`)}`;
 
+  const multiAirport = r.from.includes("/") || r.to.includes("/");
   const rows = flights.map((f) => `<tr>
       <td>${esc(f.airlines.join(" + ") || "–")}</td>
+      ${multiAirport ? `<td>${esc(f.segments[0]?.from_airport || "–")} → ${esc(f.segments.at(-1)?.to_airport || "–")}</td>` : ""}
       <td class="num">${esc(f.dep_time || "–")}</td>
       <td class="num">${esc(f.arr_time || "–")}${f.arr_day_offset ? `<sup>+${f.arr_day_offset}</sup>` : ""}</td>
       <td>${esc(stopsText(f.stops))}${f.layovers.length ? ` <span class="muted">(${esc(f.layovers.join(", "))})</span>` : ""}</td>
@@ -392,7 +394,7 @@ async function viewDate(key, date) {
       <h2>เที่ยวบินล่าสุด</h2>
       <p class="hint">${latest ? `${flights.length} เที่ยวที่ถูกที่สุดที่ผ่านตัวกรอง · เวลาเป็นเวลาท้องถิ่น` : ""}</p>
       ${flights.length ? `<div class="table-wrap"><table>
-        <thead><tr><th>สายการบิน</th><th class="num">ออก</th><th class="num">ถึง</th><th>Stops</th><th class="num">เวลาเดินทาง</th><th class="num">ราคา</th></tr></thead>
+        <thead><tr><th>สายการบิน</th>${multiAirport ? "<th>สนามบิน</th>" : ""}<th class="num">ออก</th><th class="num">ถึง</th><th>Stops</th><th class="num">เวลาเดินทาง</th><th class="num">ราคา</th></tr></thead>
         <tbody>${rows}</tbody></table></div>` :
         `<div class="empty">${latest?.status === "filtered" ? "มีเที่ยวบิน แต่ถูกตัวกรองตัดออกหมด" : latest?.status === "empty" ? "Google ไม่มีเที่ยวบินในวันนี้" : "ยังไม่มีข้อมูล"}</div>`}
     </section>`;

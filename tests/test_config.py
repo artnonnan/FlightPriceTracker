@@ -84,3 +84,12 @@ def test_schema_file_is_current():
 
     on_disk = json.loads((ROOT / "config" / "routes.schema.json").read_text("utf-8"))
     assert on_disk == json_schema(), "run: uv run python -m tracker schema"
+
+
+def test_several_airports(tmp_path):
+    cfg = load_config(write(tmp_path, BASE.replace("from: CNX", "from: [BKK, DMK]")))
+    assert cfg.routes[0].origin == "BKK/DMK"
+    cfg = load_config(write(tmp_path, BASE.replace("from: CNX", "from: BKK/DMK")))
+    assert cfg.routes[0].origin == "BKK/DMK"
+    with pytest.raises(ConfigError, match="routes.0.from"):
+        load_config(write(tmp_path, BASE.replace("from: CNX", "from: [BKK, dmk]")))
