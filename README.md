@@ -14,6 +14,8 @@
 uv sync
 uv run python -m tracker scrape --route cnx-fuk             # ค้นทุกวันในช่วง แล้วเขียน data/
 uv run python -m tracker scrape --route cnx-fuk --limit 5 --dry-run   # ลอง 5 วัน ไม่เขียนไฟล์
+uv run python -m tracker build                              # data/ → site/data/
+uv run python -m http.server -d site 8000                   # เปิด http://localhost:8000
 uv run pytest
 uv run ruff check .
 ```

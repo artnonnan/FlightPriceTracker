@@ -1,4 +1,4 @@
-"""CLI: python -m tracker scrape [--route KEY] [--dry-run] [--limit N]"""
+"""CLI: python -m tracker scrape [--route KEY] [--dry-run] [--limit N] | build"""
 
 from __future__ import annotations
 
@@ -9,6 +9,7 @@ import sys
 import time
 from pathlib import Path
 
+from .build import build
 from .config import ConfigError, load_config
 from .scrape import DEFAULT_MAX_REQUESTS, options_for, parse_delay, plan_requests, run_scrape
 from .source import google_flights_url
@@ -80,6 +81,14 @@ def cmd_scrape(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_build(args: argparse.Namespace) -> int:
+    cfg = load_config(Path(args.config))
+    now = now_bkk()
+    n = build(cfg, Storage(Path(args.data)), Path(args.out), now.date(), now)
+    print(f"built {n} files into {args.out}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="tracker")
     parser.add_argument("--config", default=str(ROOT / "config" / "routes.yaml"))
@@ -91,6 +100,10 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--dry-run", action="store_true", help="search but write nothing")
     p.add_argument("--limit", type=int, help="search at most N dates (for testing)")
     p.set_defaults(func=cmd_scrape)
+
+    p = sub.add_parser("build", help="summarise data/ into site/data/ for the dashboard")
+    p.add_argument("--out", default=str(ROOT / "site" / "data"))
+    p.set_defaults(func=cmd_build)
 
     args = parser.parse_args(argv)
     try:
