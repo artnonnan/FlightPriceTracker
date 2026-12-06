@@ -130,7 +130,7 @@ def test_no_flights_is_empty_not_error(monkeypatch):
         (
             "<html><head><title>Verifying...</title></head><body>Verifying your request..."
             "<script>location.replace('https://www.google.com/sgsync?url=x')</script></body></html>",
-            "verify page \(sgsync\)",
+            r"verify page \(sgsync\)",
         ),
         (
             "<html><body>Our systems have detected unusual traffic</body></html>",
@@ -244,3 +244,23 @@ def test_cheapest_tab_on_other_pages(monkeypatch, fixture, listed, tab):
 def test_cheapest_tab_missing_is_none():
     assert source._cheapest_tab([None] * 5) is None
     assert source._cheapest_tab([None] * 30 + [[[None, None], "t"]]) is None
+
+
+ERROR_PAGE = (
+    "AF_initDataCallback({key: 'ds:1',  data:[%d,null,[[\"type.googleapis.com/travel.frontend"
+    '.flights.ErrorResponse",[[null,[[1,2,3],null,null,null,null,[[0]]],0,"a","b"],0]]]],'
+    "errorHasStatus: true,});"
+)
+
+
+def test_error_3_means_no_flights(monkeypatch):
+    # what Google sends for a date outside the schedule
+    fake_google(monkeypatch, page(ERROR_PAGE % 3))
+    assert search_one_way("CNX", "FUK", DATE, SearchOptions()) == []
+
+
+def test_error_13_is_a_failed_search_not_empty(monkeypatch):
+    # what GitHub's runners get for every search (6 Dec 2026)
+    fake_google(monkeypatch, page(ERROR_PAGE % 13))
+    with pytest.raises(source.PageError, match="Google error 13"):
+        search_one_way("CNX", "FUK", DATE, SearchOptions())

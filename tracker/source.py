@@ -8,6 +8,7 @@ from __future__ import annotations
 import dataclasses
 import datetime as dt
 import json
+import re
 import urllib.parse
 from dataclasses import asdict, dataclass, field
 from typing import Any
@@ -217,6 +218,16 @@ def _parse_page(html: str) -> list[Any]:
 TOP_FLIGHTS, OTHER_FLIGHTS = 2, 3  # list positions in Google's ds:1 payload
 
 
+# ErrorResponse status codes. 3 = no flights for this search (date outside the
+# airlines' schedule, no service). Others are failures, not "no flights".
+NO_FLIGHTS_CODES = {3}
+
+
+def _error_code(data: str) -> int | None:
+    m = re.match(r"\s*\[(\d+),", data)
+    return int(m.group(1)) if m else None
+
+
 def parse_flight_script(js: str) -> list[Any]:
     """Parse Google's `ds:1` script with fast-flights, fixing two 3.1 bugs.
 
@@ -234,7 +245,12 @@ def parse_flight_script(js: str) -> list[Any]:
     except IndexError as e:
         raise PageError("flight script has no data") from e
     if data.endswith("errorHasStatus: true"):
-        raise FlightsNotFound("no flights found; received error")
+        code = _error_code(data)
+        if code in NO_FLIGHTS_CODES:
+            raise FlightsNotFound(f"no flights found (Google error {code})")
+        # Not an answer about flights: e.g. 13, which Google returns to GitHub's
+        # (Microsoft) runner IPs for every search. Treat as a failed search.
+        raise PageError(f"Google error {code} instead of results")
     try:
         payload = json.loads(data)
         merged: list[Any] = []
