@@ -306,7 +306,12 @@ Testing (pytest, ไม่เรียก Google จริง):
 **คำถามที่ยังเปิด**
 
 - รายละเอียดการแจ้งเตือน (คุยกันตอน M4)
-- runner ของ GitHub โดน Google ตอบ error 13 แทนผลค้นหา (6 ธ.ค. 2026, ดูหัวข้อ scraper) แผนสำรองคือใช้ self-hosted runner บนเครื่องที่บ้าน (ใช้ workflow เดิมได้)
+- runner ของ GitHub โดน Google ตอบ error 13 แทนผลค้นหา (6 ธ.ค. 2026, ดูหัวข้อ scraper) **จึงย้าย job `scrape` ไปรันบน self-hosted runner ที่บ้าน** (`runs-on: [self-hosted, home-ip]`) ส่วน test / plan / finalize / deploy ยังรันบน `ubuntu-latest`
+  - runner ชื่อ `home-pc` (Windows) ติดตั้งที่ `D:ctions-runnerlight` เปิดด้วย Task Scheduler ชื่อ "GitHub runner - FlightPriceTracker" ทุกครั้งที่ login (ไม่มีสิทธิ์ admin จึงไม่ได้ลงเป็น service) ไฟล์ `.path` ของ runner ใส่ Git Bash ไว้หน้า PATH และ job ตั้ง `shell: bash`
+  - ใน workflow ใช้ `TZ=UTC-7` แทน `TZ=Asia/Bangkok` เพราะ Git Bash ไม่มีฐานข้อมูล timezone
+  - มี runner ตัวเดียว route จึงรันต่อกันทีละ job (ยิง request จาก IP บ้านทีละ route) ถ้าเครื่องปิด job จะรอคิวได้ถึง 24 ชม. แล้ว GitHub ยกเลิก
+  - repo เป็น public: ตั้ง "Require approval for all outside collaborators" สำหรับ workflow จาก fork PR และ workflow ไม่มี trigger `pull_request` ห้ามเพิ่ม trigger นี้ให้ job ที่รันบน self-hosted runner
+  - ถอนการติดตั้ง: ลบ task ใน Task Scheduler, `D:ctions-runnerlight\config.cmd remove --token <token จาก Settings → Actions → Runners>` แล้วลบโฟลเดอร์
 
 ## Sources
 

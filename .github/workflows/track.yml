@@ -74,8 +74,12 @@ jobs:
           if [ -n "$ROUTE" ]; then args+=(--route "$ROUTE"); fi
           echo "routes=$(uv run python -m tracker routes "${args[@]}")" >> "$GITHUB_OUTPUT"
 
-  # One job per route, all in parallel on separate runners. Each job writes and
-  # commits only its own route's files, so their pushes never conflict.
+  # One job per route. Each job writes and commits only its own route's files,
+  # so their pushes never conflict.
+  # Runs on the self-hosted runner at home (Windows, label home-ip): Google
+  # answers GitHub's hosted runners (Microsoft IPs) with error 13 instead of
+  # results. One runner, so the routes run one after another; if the PC is off,
+  # the jobs wait in the queue (up to 24 h) and run when it is back.
   scrape:
     needs: plan
     if: needs.plan.outputs.routes != '[]'
@@ -86,7 +90,10 @@ jobs:
     concurrency:
       group: scrape-${{ matrix.route }}
       cancel-in-progress: false
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, home-ip]
+    defaults:
+      run:
+        shell: bash   # Git Bash on the Windows runner
     timeout-minutes: 45   # one route: up to 151 dates x ~9 s ≈ 23 min, plus retries
     steps:
       - uses: actions/checkout@v5
@@ -128,7 +135,7 @@ jobs:
             exit 0
           fi
           rows=$(git diff --cached --numstat -- data/history | awk '{s += $1} END {print s + 0}')
-          git commit -q -m "data: $ROUTE $(TZ=Asia/Bangkok date '+%Y-%m-%d %H:%M') (+${rows} rows)"
+          git commit -q -m "data: $ROUTE $(TZ=UTC-7 date '+%Y-%m-%d %H:%M') (+${rows} rows)"
           for attempt in 1 2 3 4 5; do
             if git pull --rebase -q && git push -q; then exit 0; fi
             sleep $((attempt * 5 + RANDOM % 10))
@@ -185,7 +192,7 @@ jobs:
             echo "no state changes"
             exit 0
           fi
-          git commit -q -m "state: $(TZ=Asia/Bangkok date '+%Y-%m-%d %H:%M')"
+          git commit -q -m "state: $(TZ=UTC-7 date '+%Y-%m-%d %H:%M')"
           for attempt in 1 2 3; do
             if git pull --rebase -q && git push -q; then exit 0; fi
             sleep $((attempt * 10))

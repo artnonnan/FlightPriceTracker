@@ -26,3 +26,7 @@ uv run ruff check .
 | --- | --- | --- |
 | `REQUEST_DELAY_S` | `4-9` | เว้นระหว่าง request แบบสุ่ม (วินาที) |
 | `MAX_REQUESTS_PER_RUN` | `200` | เพดานจำนวน request ต่อ 1 คำสั่ง scrape (ใน Actions แยก job ละ route) |
+
+## Runner ที่บ้าน
+
+job `scrape` รันบน self-hosted runner `home-pc` (เครื่องที่บ้าน) เพราะ Google ไม่ตอบผลค้นหาให้ runner ของ GitHub ต้องเปิดเครื่องไว้ช่วง 06:40 / 13:20 / 21:10 ถ้าเครื่องปิด job จะรอในคิวและรันเมื่อเปิดเครื่อง (ไม่เกิน 24 ชม.) รายละเอียดอยู่ใน spec หัวข้อความเสี่ยง
