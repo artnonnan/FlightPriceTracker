@@ -1,29 +1,49 @@
 {
  "last_run": {
-  "started_at": "2026-12-13T10:55:29+07:00",
-  "finished_at": "2026-12-13T11:17:24+07:00",
+  "started_at": "2026-12-13T11:18:07+07:00",
+  "finished_at": "2026-12-13T12:53:29+07:00",
   "health": "partial",
-  "planned": 92,
-  "succeeded": 91,
-  "ok": 91,
+  "planned": 335,
+  "succeeded": 325,
+  "ok": 264,
   "filtered": 0,
-  "empty": 0,
-  "error": 1,
+  "empty": 61,
+  "error": 10,
   "skipped": 0,
   "mismatch": 0,
   "routes": {
-   "bkk-kix": {
-    "planned": 92,
-    "ok": 91,
+   "bkk-fuk-h1": {
+    "planned": 151,
+    "ok": 148,
     "filtered": 0,
     "empty": 0,
-    "error": 1,
+    "error": 3,
+    "skipped": 0,
+    "mismatch": 0,
+    "stopped": false
+   },
+   "bkk-fuk-q4": {
+    "planned": 92,
+    "ok": 28,
+    "filtered": 0,
+    "empty": 61,
+    "error": 3,
+    "skipped": 0,
+    "mismatch": 0,
+    "stopped": false
+   },
+   "bkk-kix": {
+    "planned": 92,
+    "ok": 88,
+    "filtered": 0,
+    "empty": 0,
+    "error": 4,
     "skipped": 0,
     "mismatch": 0,
     "stopped": false
    }
   },
-  "rows": 92
+  "rows": 335
  },
  "routes": {
   "bkk-kix": {
@@ -38,10 +58,10 @@
   "bkk-fuk-h1": {
    "target_sent": {},
    "low": {
-    "price": 6247,
-    "depart_date": "2027-04-25",
+    "price": 5890,
+    "depart_date": "2027-05-15",
     "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
-    "observed_at": "2026-12-06T19:17:59+07:00"
+    "observed_at": "2026-12-13T12:55:26+07:00"
    }
   },
   "bkk-fuk-q4": {
@@ -55,6 +75,6 @@
   }
  },
  "alerts": {
-  "scraper_down_date": "2026-12-09"
+  "scraper_down_date": "2026-12-13"
  }
 }
