@@ -1,49 +1,29 @@
 {
  "last_run": {
-  "started_at": "2026-12-06T18:21:35+07:00",
-  "finished_at": "2026-12-06T19:17:32+07:00",
-  "health": "ok",
-  "planned": 335,
-  "succeeded": 335,
-  "ok": 272,
+  "started_at": "2026-12-13T10:55:29+07:00",
+  "finished_at": "2026-12-13T11:17:24+07:00",
+  "health": "partial",
+  "planned": 92,
+  "succeeded": 91,
+  "ok": 91,
   "filtered": 0,
-  "empty": 63,
-  "error": 0,
+  "empty": 0,
+  "error": 1,
   "skipped": 0,
   "mismatch": 0,
   "routes": {
-   "bkk-fuk-h1": {
-    "planned": 151,
-    "ok": 151,
-    "filtered": 0,
-    "empty": 0,
-    "error": 0,
-    "skipped": 0,
-    "mismatch": 0,
-    "stopped": false
-   },
-   "bkk-fuk-q4": {
-    "planned": 92,
-    "ok": 29,
-    "filtered": 0,
-    "empty": 63,
-    "error": 0,
-    "skipped": 0,
-    "mismatch": 0,
-    "stopped": false
-   },
    "bkk-kix": {
     "planned": 92,
-    "ok": 92,
+    "ok": 91,
     "filtered": 0,
     "empty": 0,
-    "error": 0,
+    "error": 1,
     "skipped": 0,
     "mismatch": 0,
     "stopped": false
    }
   },
-  "rows": 335
+  "rows": 92
  },
  "routes": {
   "bkk-kix": {
