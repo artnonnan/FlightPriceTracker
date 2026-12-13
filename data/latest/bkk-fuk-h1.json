@@ -2,22 +2,23 @@
  "route": "bkk-fuk-h1",
  "dates": {
   "2027-01-01": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0wMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 8241,
+    "google_lowest": 7257,
     "level_code": 3,
-    "cheapest_tab": 8241
+    "cheapest_tab": 7257
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8241,
+     "price": 7257,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -42,7 +43,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -66,51 +67,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-02": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0wMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "high",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 16554,
+    "google_lowest": 13411,
     "level_code": 5,
-    "cheapest_tab": 16554
+    "cheapest_tab": 13411
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 16554,
-     "currency": "THB",
-     "airlines": [
-      "Thai Vietjet Air"
-     ],
-     "airline_code": "VZ",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "00:50",
-     "arr_time": "07:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "FUK",
-       "departure": "2027-01-02T00:50",
-       "arrival": "2027-01-02T07:55",
-       "duration_min": 305,
-       "plane": "Boeing 737"
-      }
-     ],
-     "price_level": "high"
-    },
-    {
-     "price": 16711,
+     "price": 13411,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -132,10 +108,35 @@
        "plane": "Airbus A321neo"
       }
      ],
+     "price_level": "high"
+    },
+    {
+     "price": 17654,
+     "currency": "THB",
+     "airlines": [
+      "Thai Vietjet Air"
+     ],
+     "airline_code": "VZ",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "00:50",
+     "arr_time": "07:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "FUK",
+       "departure": "2027-01-02T00:50",
+       "arrival": "2027-01-02T07:55",
+       "duration_min": 305,
+       "plane": "Boeing 737"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 19780,
+     "price": 19770,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -159,23 +160,23 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-03": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0wMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "high",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
     "google_lowest": 18754,
     "level_code": 5,
     "cheapest_tab": 18754
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 18754,
@@ -203,7 +204,7 @@
      "price_level": "high"
     },
     {
-     "price": 20231,
+     "price": 20011,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -228,7 +229,7 @@
      "price_level": null
     },
     {
-     "price": 29780,
+     "price": 29770,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -252,26 +253,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-04": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0wNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "high",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 13631,
+    "google_lowest": 13411,
     "level_code": 5,
-    "cheapest_tab": 13631
+    "cheapest_tab": 13411
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 13631,
+     "price": 13411,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -296,7 +297,7 @@
      "price_level": "high"
     },
     {
-     "price": 19780,
+     "price": 21820,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -320,24 +321,49 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-05": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0wNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 8884,
-    "level_code": 4,
-    "cheapest_tab": 8884
+    "google_lowest": 6696,
+    "level_code": 3,
+    "cheapest_tab": 6696
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
+    {
+     "price": 6696,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "01:50",
+     "arr_time": "08:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-01-05T01:50",
+       "arrival": "2027-01-05T08:55",
+       "duration_min": 305,
+       "plane": "Airbus A321neo"
+      }
+     ],
+     "price_level": "typical"
+    },
     {
      "price": 8884,
      "currency": "THB",
@@ -361,35 +387,10 @@
        "plane": "Boeing 737"
       }
      ],
-     "price_level": "typical"
-    },
-    {
-     "price": 9121,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "01:50",
-     "arr_time": "08:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-01-05T01:50",
-       "arrival": "2027-01-05T08:55",
-       "duration_min": 305,
-       "plane": "Airbus A321neo"
-      }
-     ],
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -413,26 +414,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-06": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0wNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 7416,
+    "google_lowest": 7032,
     "level_code": 3,
-    "cheapest_tab": 7416
+    "cheapest_tab": 7032
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7416,
+     "price": 7032,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -457,7 +458,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -481,26 +482,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-07": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0wNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 6672,
+    "google_lowest": 6696,
     "level_code": 3,
-    "cheapest_tab": 6672
+    "cheapest_tab": 6696
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 6672,
+     "price": 6696,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -550,7 +551,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -574,26 +575,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-08": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0wOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 7120,
-    "level_code": 3,
-    "cheapest_tab": 7120
+    "google_lowest": 6247,
+    "level_code": 2,
+    "cheapest_tab": 6247
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7120,
+     "price": 6247,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -618,7 +619,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -642,51 +643,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-09": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0wOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 6953,
-    "level_code": 3,
-    "cheapest_tab": 6953
+    "google_lowest": 6247,
+    "level_code": 2,
+    "cheapest_tab": 6247
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 6953,
-     "currency": "THB",
-     "airlines": [
-      "Thai Vietjet Air"
-     ],
-     "airline_code": "VZ",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "00:50",
-     "arr_time": "07:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "FUK",
-       "departure": "2027-01-09T00:50",
-       "arrival": "2027-01-09T07:55",
-       "duration_min": 305,
-       "plane": "Boeing 737"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 7120,
+     "price": 6247,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -708,10 +684,35 @@
        "plane": "Airbus A321neo"
       }
      ],
+     "price_level": "typical"
+    },
+    {
+     "price": 6353,
+     "currency": "THB",
+     "airlines": [
+      "Thai Vietjet Air"
+     ],
+     "airline_code": "VZ",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "00:50",
+     "arr_time": "07:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "FUK",
+       "departure": "2027-01-09T00:50",
+       "arrival": "2027-01-09T07:55",
+       "duration_min": 305,
+       "plane": "Boeing 737"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -735,26 +736,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-10": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0xMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 7416,
+    "google_lowest": 6696,
     "level_code": 3,
-    "cheapest_tab": 7416
+    "cheapest_tab": 6696
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7416,
+     "price": 6696,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -804,7 +805,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -828,26 +829,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-11": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0xMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "high",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 12510,
+    "google_lowest": 11210,
     "level_code": 5,
-    "cheapest_tab": 12510
+    "cheapest_tab": 11210
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 12510,
+     "price": 11210,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -872,7 +873,7 @@
      "price_level": "high"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -896,23 +897,23 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-12": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0xMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
     "google_lowest": 7214,
     "level_code": 3,
     "cheapest_tab": 7214
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 7214,
@@ -940,7 +941,7 @@
      "price_level": "typical"
     },
     {
-     "price": 8410,
+     "price": 8210,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -965,7 +966,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -989,26 +990,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-13": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0xMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 7416,
+    "google_lowest": 7257,
     "level_code": 3,
-    "cheapest_tab": 7416
+    "cheapest_tab": 7257
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7416,
+     "price": 7257,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -1033,7 +1034,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1057,23 +1058,23 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-14": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0xNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
     "google_lowest": 6353,
     "level_code": 2,
     "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6353,
@@ -1101,7 +1102,7 @@
      "price_level": "typical"
     },
     {
-     "price": 7403,
+     "price": 6696,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -1126,7 +1127,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1150,8 +1151,7 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-15": {
    "checked_at": "2026-12-06T18:44:31+07:00",
@@ -1222,19 +1222,20 @@
    "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
   },
   "2027-01-16": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0xNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
     "google_lowest": 7214,
     "level_code": 3,
     "cheapest_tab": 7214
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 7214,
@@ -1262,7 +1263,7 @@
      "price_level": "typical"
     },
     {
-     "price": 7610,
+     "price": 7410,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -1287,7 +1288,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1311,23 +1312,23 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-17": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0xNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
     "google_lowest": 6353,
     "level_code": 2,
     "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6353,
@@ -1355,7 +1356,7 @@
      "price_level": "typical"
     },
     {
-     "price": 8410,
+     "price": 8210,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -1380,7 +1381,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1404,26 +1405,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-18": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0xOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 8410,
+    "google_lowest": 8210,
     "level_code": 3,
-    "cheapest_tab": 8410
+    "cheapest_tab": 8210
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8410,
+     "price": 8210,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -1448,7 +1449,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1472,23 +1473,23 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-19": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0xOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
     "google_lowest": 6953,
     "level_code": 3,
     "cheapest_tab": 6953
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6953,
@@ -1516,7 +1517,7 @@
      "price_level": "typical"
     },
     {
-     "price": 7610,
+     "price": 7410,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -1541,7 +1542,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1565,26 +1566,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-20": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0yMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 7610,
+    "google_lowest": 7257,
     "level_code": 3,
-    "cheapest_tab": 7610
+    "cheapest_tab": 7257
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7610,
+     "price": 7257,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -1609,7 +1610,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1633,23 +1634,23 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-21": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0yMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
     "google_lowest": 6353,
     "level_code": 2,
     "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6353,
@@ -1677,7 +1678,7 @@
      "price_level": "typical"
     },
     {
-     "price": 7610,
+     "price": 7410,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -1702,7 +1703,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1726,26 +1727,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-22": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0yMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 7610,
+    "google_lowest": 7410,
     "level_code": 3,
-    "cheapest_tab": 7610
+    "cheapest_tab": 7410
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7610,
+     "price": 7410,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -1770,7 +1771,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1794,26 +1795,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-23": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0yMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 7904,
+    "google_lowest": 8354,
     "level_code": 3,
-    "cheapest_tab": 7904
+    "cheapest_tab": 8354
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7904,
+     "price": 8354,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -1838,7 +1839,7 @@
      "price_level": "typical"
     },
     {
-     "price": 10310,
+     "price": 9110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -1863,7 +1864,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1887,23 +1888,23 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-24": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0yNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
     "google_lowest": 6353,
     "level_code": 2,
     "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6353,
@@ -1931,7 +1932,7 @@
      "price_level": "typical"
     },
     {
-     "price": 7416,
+     "price": 6696,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -1956,7 +1957,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1980,26 +1981,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-25": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0yNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 7610,
+    "google_lowest": 7032,
     "level_code": 3,
-    "cheapest_tab": 7610
+    "cheapest_tab": 7032
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7610,
+     "price": 7032,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -2024,7 +2025,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2048,23 +2049,23 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-26": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0yNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
     "google_lowest": 6353,
     "level_code": 2,
     "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6353,
@@ -2092,7 +2093,7 @@
      "price_level": "typical"
     },
     {
-     "price": 7403,
+     "price": 6696,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -2117,7 +2118,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2141,26 +2142,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-27": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0yNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 6672,
+    "google_lowest": 6696,
     "level_code": 3,
-    "cheapest_tab": 6672
+    "cheapest_tab": 6696
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 6672,
+     "price": 6696,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -2185,7 +2186,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2209,24 +2210,49 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-28": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0yOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 6953,
-    "level_code": 3,
-    "cheapest_tab": 6953
+    "google_lowest": 6247,
+    "level_code": 2,
+    "cheapest_tab": 6247
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
+    {
+     "price": 6247,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "01:50",
+     "arr_time": "08:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-01-28T01:50",
+       "arrival": "2027-01-28T08:55",
+       "duration_min": 305,
+       "plane": "Airbus A321neo"
+      }
+     ],
+     "price_level": "typical"
+    },
     {
      "price": 6953,
      "currency": "THB",
@@ -2250,35 +2276,10 @@
        "plane": "Boeing 737"
       }
      ],
-     "price_level": "typical"
-    },
-    {
-     "price": 7403,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "01:50",
-     "arr_time": "08:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-01-28T01:50",
-       "arrival": "2027-01-28T08:55",
-       "duration_min": 305,
-       "plane": "Airbus A321neo"
-      }
-     ],
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2302,26 +2303,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-29": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0yOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
-    "google_lowest": 6672,
-    "level_code": 3,
-    "cheapest_tab": 6672
+    "google_lowest": 6247,
+    "level_code": 2,
+    "cheapest_tab": 6247
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 6672,
+     "price": 6247,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -2346,7 +2347,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2370,23 +2371,23 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-30": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0zMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
     "google_lowest": 6353,
     "level_code": 2,
     "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6353,
@@ -2414,7 +2415,7 @@
      "price_level": "typical"
     },
     {
-     "price": 7403,
+     "price": 6696,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -2439,7 +2440,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2463,23 +2464,23 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-01-31": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMS0zMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4100,
+    "typical_low": 4400,
     "typical_high": 11000,
     "google_lowest": 6353,
     "level_code": 2,
     "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6353,
@@ -2507,7 +2508,7 @@
      "price_level": "typical"
     },
     {
-     "price": 6672,
+     "price": 6696,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -2532,7 +2533,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2556,26 +2557,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-01": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0wMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 7610,
+    "google_lowest": 7410,
     "level_code": 3,
-    "cheapest_tab": 7610
+    "cheapest_tab": 7410
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7610,
+     "price": 7410,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -2600,7 +2601,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2624,26 +2625,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-02": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0wMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 7214,
-    "level_code": 3,
-    "cheapest_tab": 7214
+    "google_lowest": 6353,
+    "level_code": 2,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7214,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -2668,7 +2669,7 @@
      "price_level": "typical"
     },
     {
-     "price": 7403,
+     "price": 7032,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -2693,7 +2694,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2718,7 +2719,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2742,26 +2743,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-03": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0wMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 10111,
+    "google_lowest": 9891,
     "level_code": 4,
-    "cheapest_tab": 10111
+    "cheapest_tab": 9891
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 10111,
+     "price": 9891,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -2786,7 +2787,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2810,26 +2811,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-04": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0wNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 8241,
+    "google_lowest": 8021,
     "level_code": 3,
-    "cheapest_tab": 8241
+    "cheapest_tab": 8021
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8241,
+     "price": 8021,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -2879,7 +2880,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2904,7 +2905,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2928,26 +2929,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-05": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0wNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 7416,
+    "google_lowest": 7257,
     "level_code": 3,
-    "cheapest_tab": 7416
+    "cheapest_tab": 7257
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7416,
+     "price": 7257,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -2972,7 +2973,7 @@
      "price_level": "typical"
     },
     {
-     "price": 13420,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2996,51 +2997,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-06": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0wNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 7403,
-    "level_code": 3,
-    "cheapest_tab": 7403
+    "google_lowest": 6353,
+    "level_code": 2,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7403,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "01:50",
-     "arr_time": "08:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-02-06T01:50",
-       "arrival": "2027-02-06T08:55",
-       "duration_min": 305,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 7534,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -3062,35 +3038,35 @@
        "plane": "Boeing 737"
       }
      ],
-     "price_level": null
+     "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 6584,
      "currency": "THB",
      "airlines": [
-      "THAI"
+      "Thai AirAsia"
      ],
-     "airline_code": "TG",
+     "airline_code": "FD",
      "stops": 0,
-     "duration_min": 310,
-     "dep_time": "07:50",
-     "arr_time": "15:00",
+     "duration_min": 305,
+     "dep_time": "01:50",
+     "arr_time": "08:55",
      "arr_day_offset": 0,
      "layovers": [],
      "segments": [
       {
-       "from_airport": "BKK",
+       "from_airport": "DMK",
        "to_airport": "FUK",
-       "departure": "2027-02-06T07:50",
-       "arrival": "2027-02-06T15:00",
-       "duration_min": 310,
+       "departure": "2027-02-06T01:50",
+       "arrival": "2027-02-06T08:55",
+       "duration_min": 305,
        "plane": "Airbus A321neo"
       }
      ],
      "price_level": null
     },
     {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3113,27 +3089,52 @@
       }
      ],
      "price_level": null
+    },
+    {
+     "price": 12795,
+     "currency": "THB",
+     "airlines": [
+      "THAI"
+     ],
+     "airline_code": "TG",
+     "stops": 0,
+     "duration_min": 310,
+     "dep_time": "07:50",
+     "arr_time": "15:00",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "FUK",
+       "departure": "2027-02-06T07:50",
+       "arrival": "2027-02-06T15:00",
+       "duration_min": 310,
+       "plane": "Airbus A321neo"
+      }
+     ],
+     "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-07": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0wNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 7214,
-    "level_code": 3,
-    "cheapest_tab": 7214
+    "google_lowest": 6353,
+    "level_code": 2,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7214,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -3158,7 +3159,7 @@
      "price_level": "typical"
     },
     {
-     "price": 7403,
+     "price": 6584,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -3183,7 +3184,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3208,7 +3209,7 @@
      "price_level": null
     },
     {
-     "price": 13420,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3232,26 +3233,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-08": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0wOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 7416,
+    "google_lowest": 7032,
     "level_code": 3,
-    "cheapest_tab": 7416
+    "cheapest_tab": 7032
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7416,
+     "price": 7032,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -3276,7 +3277,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3300,51 +3301,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-09": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0wOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 7403,
-    "level_code": 3,
-    "cheapest_tab": 7403
+    "google_lowest": 6953,
+    "level_code": 2,
+    "cheapest_tab": 6953
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7403,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "01:50",
-     "arr_time": "08:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-02-09T01:50",
-       "arrival": "2027-02-09T08:55",
-       "duration_min": 305,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 7534,
+     "price": 6953,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -3366,10 +3342,35 @@
        "plane": "Boeing 737"
       }
      ],
+     "price_level": "typical"
+    },
+    {
+     "price": 7032,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "01:50",
+     "arr_time": "08:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-02-09T01:50",
+       "arrival": "2027-02-09T08:55",
+       "duration_min": 305,
+       "plane": "Airbus A321neo"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3394,7 +3395,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3418,26 +3419,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-10": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0xMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 9121,
+    "google_lowest": 8021,
     "level_code": 3,
-    "cheapest_tab": 9121
+    "cheapest_tab": 8021
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9121,
+     "price": 8021,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -3462,7 +3463,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3486,26 +3487,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-11": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0xMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 6353,
+    "google_lowest": 6953,
     "level_code": 2,
-    "cheapest_tab": 6353
+    "cheapest_tab": 6953
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 6353,
+     "price": 6953,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -3530,7 +3531,7 @@
      "price_level": "typical"
     },
     {
-     "price": 7416,
+     "price": 7257,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -3555,7 +3556,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3580,7 +3581,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3604,26 +3605,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-12": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0xMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 8410,
+    "google_lowest": 8210,
     "level_code": 3,
-    "cheapest_tab": 8410
+    "cheapest_tab": 8210
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8410,
+     "price": 8210,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -3648,7 +3649,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3672,26 +3673,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-13": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0xMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 7904,
+    "google_lowest": 7214,
     "level_code": 3,
-    "cheapest_tab": 7904
+    "cheapest_tab": 7214
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7904,
+     "price": 7214,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -3716,7 +3717,7 @@
      "price_level": "typical"
     },
     {
-     "price": 8410,
+     "price": 7410,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -3741,7 +3742,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3766,7 +3767,7 @@
      "price_level": null
     },
     {
-     "price": 13420,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3790,26 +3791,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-14": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0xNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 10274,
+    "google_lowest": 11164,
     "level_code": 4,
-    "cheapest_tab": 10274
+    "cheapest_tab": 11164
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 10274,
+     "price": 11164,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -3834,7 +3835,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12510,
+     "price": 12310,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -3859,7 +3860,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3884,7 +3885,7 @@
      "price_level": null
     },
     {
-     "price": 16445,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3908,26 +3909,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-15": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0xNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "high",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 12510,
+    "google_lowest": 12310,
     "level_code": 5,
-    "cheapest_tab": 12510
+    "cheapest_tab": 12310
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 12510,
+     "price": 12310,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -3952,7 +3953,7 @@
      "price_level": "high"
     },
     {
-     "price": 13420,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3976,26 +3977,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-16": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0xNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 11164,
+    "google_lowest": 10274,
     "level_code": 4,
-    "cheapest_tab": 11164
+    "cheapest_tab": 10274
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 11164,
+     "price": 10274,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -4020,7 +4021,7 @@
      "price_level": "typical"
     },
     {
-     "price": 11410,
+     "price": 11210,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -4045,7 +4046,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4070,7 +4071,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4094,26 +4095,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-17": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0xNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 10310,
+    "google_lowest": 10110,
     "level_code": 4,
-    "cheapest_tab": 10310
+    "cheapest_tab": 10110
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 10310,
+     "price": 10110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -4138,7 +4139,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4162,26 +4163,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-18": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0xOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 8884,
-    "level_code": 3,
-    "cheapest_tab": 8884
+    "google_lowest": 9514,
+    "level_code": 4,
+    "cheapest_tab": 9514
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8884,
+     "price": 9514,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -4206,7 +4207,7 @@
      "price_level": "typical"
     },
     {
-     "price": 10310,
+     "price": 10110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -4231,32 +4232,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
-     "currency": "THB",
-     "airlines": [
-      "THAI"
-     ],
-     "airline_code": "TG",
-     "stops": 0,
-     "duration_min": 310,
-     "dep_time": "07:50",
-     "arr_time": "15:00",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "FUK",
-       "departure": "2027-02-18T07:50",
-       "arrival": "2027-02-18T15:00",
-       "duration_min": 310,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": null
-    },
-    {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4279,27 +4255,52 @@
       }
      ],
      "price_level": null
+    },
+    {
+     "price": 12795,
+     "currency": "THB",
+     "airlines": [
+      "THAI"
+     ],
+     "airline_code": "TG",
+     "stops": 0,
+     "duration_min": 310,
+     "dep_time": "07:50",
+     "arr_time": "15:00",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "FUK",
+       "departure": "2027-02-18T07:50",
+       "arrival": "2027-02-18T15:00",
+       "duration_min": 310,
+       "plane": "Airbus A321neo"
+      }
+     ],
+     "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-19": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0xOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 11410,
+    "google_lowest": 11210,
     "level_code": 4,
-    "cheapest_tab": 11410
+    "cheapest_tab": 11210
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 11410,
+     "price": 11210,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -4324,7 +4325,7 @@
      "price_level": "typical"
     },
     {
-     "price": 16445,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4348,23 +4349,23 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-20": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0yMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
     "google_lowest": 8354,
     "level_code": 3,
     "cheapest_tab": 8354
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 8354,
@@ -4392,7 +4393,7 @@
      "price_level": "typical"
     },
     {
-     "price": 11410,
+     "price": 12310,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -4417,7 +4418,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4442,7 +4443,7 @@
      "price_level": null
     },
     {
-     "price": 17980,
+     "price": 16435,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4466,23 +4467,23 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-21": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0yMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
     "google_lowest": 7534,
     "level_code": 3,
     "cheapest_tab": 7534
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 7534,
@@ -4510,7 +4511,7 @@
      "price_level": "typical"
     },
     {
-     "price": 10310,
+     "price": 10110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -4535,7 +4536,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4560,7 +4561,7 @@
      "price_level": null
     },
     {
-     "price": 15370,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4584,26 +4585,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-22": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0yMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 7416,
+    "google_lowest": 7257,
     "level_code": 3,
-    "cheapest_tab": 7416
+    "cheapest_tab": 7257
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7416,
+     "price": 7257,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -4628,7 +4629,7 @@
      "price_level": "typical"
     },
     {
-     "price": 15370,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4652,26 +4653,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-23": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0yMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 11211,
+    "google_lowest": 10991,
     "level_code": 4,
-    "cheapest_tab": 11211
+    "cheapest_tab": 10991
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 11211,
+     "price": 10991,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -4696,7 +4697,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4746,7 +4747,7 @@
      "price_level": null
     },
     {
-     "price": 16445,
+     "price": 16435,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4770,26 +4771,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-24": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0yNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 9121,
-    "level_code": 3,
-    "cheapest_tab": 9121
+    "google_lowest": 9891,
+    "level_code": 4,
+    "cheapest_tab": 9891
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9121,
+     "price": 9891,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -4814,7 +4815,7 @@
      "price_level": "typical"
     },
     {
-     "price": 15370,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4838,23 +4839,23 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-25": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0yNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
     "google_lowest": 7904,
     "level_code": 3,
     "cheapest_tab": 7904
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 7904,
@@ -4882,7 +4883,7 @@
      "price_level": "typical"
     },
     {
-     "price": 10310,
+     "price": 10110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -4907,7 +4908,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4932,7 +4933,7 @@
      "price_level": null
     },
     {
-     "price": 13420,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4956,26 +4957,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-26": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0yNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 10310,
+    "google_lowest": 10110,
     "level_code": 4,
-    "cheapest_tab": 10310
+    "cheapest_tab": 10110
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 10310,
+     "price": 10110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -5000,7 +5001,7 @@
      "price_level": "typical"
     },
     {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5024,26 +5025,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-27": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0yNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 8354,
-    "level_code": 3,
-    "cheapest_tab": 8354
+    "google_lowest": 6353,
+    "level_code": 2,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8354,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -5068,7 +5069,7 @@
      "price_level": "typical"
     },
     {
-     "price": 10310,
+     "price": 10110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -5093,32 +5094,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
-     "currency": "THB",
-     "airlines": [
-      "THAI"
-     ],
-     "airline_code": "TG",
-     "stops": 0,
-     "duration_min": 310,
-     "dep_time": "07:50",
-     "arr_time": "15:00",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "FUK",
-       "departure": "2027-02-27T07:50",
-       "arrival": "2027-02-27T15:00",
-       "duration_min": 310,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": null
-    },
-    {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5141,27 +5117,52 @@
       }
      ],
      "price_level": null
+    },
+    {
+     "price": 12795,
+     "currency": "THB",
+     "airlines": [
+      "THAI"
+     ],
+     "airline_code": "TG",
+     "stops": 0,
+     "duration_min": 310,
+     "dep_time": "07:50",
+     "arr_time": "15:00",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "FUK",
+       "departure": "2027-02-27T07:50",
+       "arrival": "2027-02-27T15:00",
+       "duration_min": 310,
+       "plane": "Airbus A321neo"
+      }
+     ],
+     "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-02-28": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMi0yOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
     "level": "typical",
-    "typical_low": 4650,
+    "typical_low": 4700,
     "typical_high": 11500,
-    "google_lowest": 7904,
-    "level_code": 3,
-    "cheapest_tab": 7904
+    "google_lowest": 6353,
+    "level_code": 2,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7904,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -5186,7 +5187,7 @@
      "price_level": "typical"
     },
     {
-     "price": 10310,
+     "price": 10110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -5211,7 +5212,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5236,7 +5237,7 @@
      "price_level": null
     },
     {
-     "price": 16445,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5260,11 +5261,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-01": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0wMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -5272,14 +5272,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 8410,
+    "google_lowest": 9110,
     "level_code": 2,
-    "cheapest_tab": 8410
+    "cheapest_tab": 9110
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8410,
+     "price": 9110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -5304,7 +5305,7 @@
      "price_level": "typical"
     },
     {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5328,11 +5329,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-02": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0wMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -5340,14 +5340,40 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 8410,
+    "google_lowest": 8884,
     "level_code": 2,
-    "cheapest_tab": 8410
+    "cheapest_tab": 8884
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8410,
+     "price": 8884,
+     "currency": "THB",
+     "airlines": [
+      "Thai Vietjet Air"
+     ],
+     "airline_code": "VZ",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "00:50",
+     "arr_time": "07:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "FUK",
+       "departure": "2027-03-02T00:50",
+       "arrival": "2027-03-02T07:55",
+       "duration_min": 305,
+       "plane": "Boeing 737"
+      }
+     ],
+     "price_level": "typical"
+    },
+    {
+     "price": 9110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -5369,35 +5395,10 @@
        "plane": "Airbus A321neo"
       }
      ],
-     "price_level": "typical"
-    },
-    {
-     "price": 12805,
-     "currency": "THB",
-     "airlines": [
-      "THAI"
-     ],
-     "airline_code": "TG",
-     "stops": 0,
-     "duration_min": 310,
-     "dep_time": "07:50",
-     "arr_time": "15:00",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "FUK",
-       "departure": "2027-03-02T07:50",
-       "arrival": "2027-03-02T15:00",
-       "duration_min": 310,
-       "plane": "Airbus A321neo"
-      }
-     ],
      "price_level": null
     },
     {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5422,35 +5423,34 @@
      "price_level": null
     },
     {
-     "price": 15454,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
-      "Thai Vietjet Air"
+      "THAI"
      ],
-     "airline_code": "VZ",
+     "airline_code": "TG",
      "stops": 0,
-     "duration_min": 305,
-     "dep_time": "00:50",
-     "arr_time": "07:55",
+     "duration_min": 310,
+     "dep_time": "07:50",
+     "arr_time": "15:00",
      "arr_day_offset": 0,
      "layovers": [],
      "segments": [
       {
        "from_airport": "BKK",
        "to_airport": "FUK",
-       "departure": "2027-03-02T00:50",
-       "arrival": "2027-03-02T07:55",
-       "duration_min": 305,
-       "plane": "Boeing 737"
+       "departure": "2027-03-02T07:50",
+       "arrival": "2027-03-02T15:00",
+       "duration_min": 310,
+       "plane": "Airbus A321neo"
       }
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-03": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0wMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -5458,14 +5458,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 12510,
+    "google_lowest": 12310,
     "level_code": 3,
-    "cheapest_tab": 12510
+    "cheapest_tab": 12310
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 12510,
+     "price": 12310,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -5490,7 +5491,7 @@
      "price_level": "typical"
     },
     {
-     "price": 16445,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5514,26 +5515,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-04": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0wNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "low",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 8884,
-    "level_code": 2,
-    "cheapest_tab": 8884
+    "google_lowest": 6353,
+    "level_code": 1,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8884,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -5555,10 +5556,10 @@
        "plane": "Boeing 737"
       }
      ],
-     "price_level": "typical"
+     "price_level": "low"
     },
     {
-     "price": 9310,
+     "price": 10110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -5583,32 +5584,7 @@
      "price_level": null
     },
     {
-     "price": 13420,
-     "currency": "THB",
-     "airlines": [
-      "THAI"
-     ],
-     "airline_code": "TG",
-     "stops": 0,
-     "duration_min": 310,
-     "dep_time": "01:00",
-     "arr_time": "08:10",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "FUK",
-       "departure": "2027-03-04T01:00",
-       "arrival": "2027-03-04T08:10",
-       "duration_min": 310,
-       "plane": "Airbus A330"
-      }
-     ],
-     "price_level": null
-    },
-    {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5631,12 +5607,36 @@
       }
      ],
      "price_level": null
+    },
+    {
+     "price": 13410,
+     "currency": "THB",
+     "airlines": [
+      "THAI"
+     ],
+     "airline_code": "TG",
+     "stops": 0,
+     "duration_min": 310,
+     "dep_time": "01:00",
+     "arr_time": "08:10",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "FUK",
+       "departure": "2027-03-04T01:00",
+       "arrival": "2027-03-04T08:10",
+       "duration_min": 310,
+       "plane": "Airbus A330"
+      }
+     ],
+     "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-05": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0wNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -5644,14 +5644,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 11410,
-    "level_code": 3,
-    "cheapest_tab": 11410
+    "google_lowest": 11210,
+    "level_code": 2,
+    "cheapest_tab": 11210
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 11410,
+     "price": 11210,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -5676,7 +5677,7 @@
      "price_level": "typical"
     },
     {
-     "price": 16445,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5700,51 +5701,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-06": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0wNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "low",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 8410,
-    "level_code": 2,
-    "cheapest_tab": 8410
+    "google_lowest": 6353,
+    "level_code": 1,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8410,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "01:50",
-     "arr_time": "08:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-03-06T01:50",
-       "arrival": "2027-03-06T08:55",
-       "duration_min": 305,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 10274,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -5766,10 +5742,35 @@
        "plane": "Boeing 737"
       }
      ],
+     "price_level": "low"
+    },
+    {
+     "price": 8210,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "01:50",
+     "arr_time": "08:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-03-06T01:50",
+       "arrival": "2027-03-06T08:55",
+       "duration_min": 305,
+       "plane": "Airbus A321neo"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5794,7 +5795,7 @@
      "price_level": null
     },
     {
-     "price": 16445,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5818,51 +5819,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-07": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0wNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "low",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 8410,
-    "level_code": 2,
-    "cheapest_tab": 8410
+    "google_lowest": 6353,
+    "level_code": 1,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8410,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "01:50",
-     "arr_time": "08:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-03-07T01:50",
-       "arrival": "2027-03-07T08:55",
-       "duration_min": 305,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 10274,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -5884,10 +5860,35 @@
        "plane": "Boeing 737"
       }
      ],
+     "price_level": "low"
+    },
+    {
+     "price": 8210,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "01:50",
+     "arr_time": "08:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-03-07T01:50",
+       "arrival": "2027-03-07T08:55",
+       "duration_min": 305,
+       "plane": "Airbus A321neo"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5912,7 +5913,7 @@
      "price_level": null
     },
     {
-     "price": 17980,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5936,11 +5937,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-08": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0wOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -5948,14 +5948,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 7610,
+    "google_lowest": 8210,
     "level_code": 2,
-    "cheapest_tab": 7610
+    "cheapest_tab": 8210
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7610,
+     "price": 8210,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -5980,7 +5981,7 @@
      "price_level": "typical"
     },
     {
-     "price": 15370,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6004,11 +6005,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-09": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0wOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -6021,6 +6021,7 @@
     "cheapest_tab": 7257
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 7257,
@@ -6048,7 +6049,32 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 9514,
+     "currency": "THB",
+     "airlines": [
+      "Thai Vietjet Air"
+     ],
+     "airline_code": "VZ",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "00:50",
+     "arr_time": "07:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "FUK",
+       "departure": "2027-03-09T00:50",
+       "arrival": "2027-03-09T07:55",
+       "duration_min": 305,
+       "plane": "Boeing 737"
+      }
+     ],
+     "price_level": null
+    },
+    {
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6073,7 +6099,7 @@
      "price_level": null
     },
     {
-     "price": 15370,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6096,37 +6122,11 @@
       }
      ],
      "price_level": null
-    },
-    {
-     "price": 15454,
-     "currency": "THB",
-     "airlines": [
-      "Thai Vietjet Air"
-     ],
-     "airline_code": "VZ",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "00:50",
-     "arr_time": "07:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "FUK",
-       "departure": "2027-03-09T00:50",
-       "arrival": "2027-03-09T07:55",
-       "duration_min": 305,
-       "plane": "Boeing 737"
-      }
-     ],
-     "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-10": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0xMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -6134,14 +6134,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 7610,
+    "google_lowest": 8210,
     "level_code": 2,
-    "cheapest_tab": 7610
+    "cheapest_tab": 8210
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7610,
+     "price": 8210,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -6166,7 +6167,7 @@
      "price_level": "typical"
     },
     {
-     "price": 15370,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6190,51 +6191,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-11": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0xMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "low",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 8410,
-    "level_code": 2,
-    "cheapest_tab": 8410
+    "google_lowest": 6353,
+    "level_code": 1,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8410,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "01:50",
-     "arr_time": "08:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-03-11T01:50",
-       "arrival": "2027-03-11T08:55",
-       "duration_min": 305,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 11164,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -6256,10 +6232,35 @@
        "plane": "Boeing 737"
       }
      ],
+     "price_level": "low"
+    },
+    {
+     "price": 8210,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "01:50",
+     "arr_time": "08:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-03-11T01:50",
+       "arrival": "2027-03-11T08:55",
+       "duration_min": 305,
+       "plane": "Airbus A321neo"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6284,7 +6285,7 @@
      "price_level": null
     },
     {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6308,11 +6309,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-12": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0xMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -6320,14 +6320,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 9310,
+    "google_lowest": 10110,
     "level_code": 2,
-    "cheapest_tab": 9310
+    "cheapest_tab": 10110
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9310,
+     "price": 10110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -6352,7 +6353,7 @@
      "price_level": "typical"
     },
     {
-     "price": 15370,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6376,51 +6377,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-13": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0xMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "low",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 7610,
-    "level_code": 2,
-    "cheapest_tab": 7610
+    "google_lowest": 6353,
+    "level_code": 1,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7610,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "01:50",
-     "arr_time": "08:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-03-13T01:50",
-       "arrival": "2027-03-13T08:55",
-       "duration_min": 305,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 9514,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -6442,10 +6418,35 @@
        "plane": "Boeing 737"
       }
      ],
+     "price_level": "low"
+    },
+    {
+     "price": 7410,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "01:50",
+     "arr_time": "08:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-03-13T01:50",
+       "arrival": "2027-03-13T08:55",
+       "duration_min": 305,
+       "plane": "Airbus A321neo"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6470,7 +6471,7 @@
      "price_level": null
     },
     {
-     "price": 16445,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6494,51 +6495,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-14": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0xNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "low",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 7610,
-    "level_code": 2,
-    "cheapest_tab": 7610
+    "google_lowest": 6353,
+    "level_code": 1,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7610,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "01:50",
-     "arr_time": "08:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-03-14T01:50",
-       "arrival": "2027-03-14T08:55",
-       "duration_min": 305,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 9514,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -6560,10 +6536,35 @@
        "plane": "Boeing 737"
       }
      ],
+     "price_level": "low"
+    },
+    {
+     "price": 7410,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "01:50",
+     "arr_time": "08:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-03-14T01:50",
+       "arrival": "2027-03-14T08:55",
+       "duration_min": 305,
+       "plane": "Airbus A321neo"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6588,7 +6589,7 @@
      "price_level": null
     },
     {
-     "price": 15370,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6612,11 +6613,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-15": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0xNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -6624,14 +6624,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 8410,
+    "google_lowest": 9110,
     "level_code": 2,
-    "cheapest_tab": 8410
+    "cheapest_tab": 9110
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8410,
+     "price": 9110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -6656,7 +6657,7 @@
      "price_level": "typical"
     },
     {
-     "price": 15370,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6680,26 +6681,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-16": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0xNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "low",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 9514,
-    "level_code": 2,
-    "cheapest_tab": 9514
+    "google_lowest": 6353,
+    "level_code": 1,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9514,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -6721,10 +6722,10 @@
        "plane": "Boeing 737"
       }
      ],
-     "price_level": "typical"
+     "price_level": "low"
     },
     {
-     "price": 10310,
+     "price": 10110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -6749,32 +6750,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
-     "currency": "THB",
-     "airlines": [
-      "THAI"
-     ],
-     "airline_code": "TG",
-     "stops": 0,
-     "duration_min": 310,
-     "dep_time": "07:50",
-     "arr_time": "15:00",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "FUK",
-       "departure": "2027-03-16T07:50",
-       "arrival": "2027-03-16T15:00",
-       "duration_min": 310,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": null
-    },
-    {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6797,12 +6773,36 @@
       }
      ],
      "price_level": null
+    },
+    {
+     "price": 12795,
+     "currency": "THB",
+     "airlines": [
+      "THAI"
+     ],
+     "airline_code": "TG",
+     "stops": 0,
+     "duration_min": 310,
+     "dep_time": "07:50",
+     "arr_time": "15:00",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "FUK",
+       "departure": "2027-03-16T07:50",
+       "arrival": "2027-03-16T15:00",
+       "duration_min": 310,
+       "plane": "Airbus A321neo"
+      }
+     ],
+     "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-17": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0xNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -6810,14 +6810,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 10310,
+    "google_lowest": 10110,
     "level_code": 2,
-    "cheapest_tab": 10310
+    "cheapest_tab": 10110
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 10310,
+     "price": 10110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -6842,7 +6843,7 @@
      "price_level": "typical"
     },
     {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6866,51 +6867,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-18": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0xOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "low",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 9121,
-    "level_code": 2,
-    "cheapest_tab": 9121
+    "google_lowest": 6353,
+    "level_code": 1,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9121,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "01:50",
-     "arr_time": "08:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-03-18T01:50",
-       "arrival": "2027-03-18T08:55",
-       "duration_min": 305,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 11164,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -6932,10 +6908,35 @@
        "plane": "Boeing 737"
       }
      ],
+     "price_level": "low"
+    },
+    {
+     "price": 8901,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "01:50",
+     "arr_time": "08:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-03-18T01:50",
+       "arrival": "2027-03-18T08:55",
+       "duration_min": 305,
+       "plane": "Airbus A321neo"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 15370,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6960,7 +6961,7 @@
      "price_level": null
     },
     {
-     "price": 15370,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6984,11 +6985,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-19": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0xOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -7001,6 +7001,7 @@
     "cheapest_tab": 7257
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 7257,
@@ -7028,7 +7029,7 @@
      "price_level": "typical"
     },
     {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7052,51 +7053,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-20": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0yMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "low",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 8241,
-    "level_code": 2,
-    "cheapest_tab": 8241
+    "google_lowest": 6353,
+    "level_code": 1,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8241,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "01:50",
-     "arr_time": "08:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-03-20T01:50",
-       "arrival": "2027-03-20T08:55",
-       "duration_min": 305,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 11164,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -7118,10 +7094,35 @@
        "plane": "Boeing 737"
       }
      ],
+     "price_level": "low"
+    },
+    {
+     "price": 8021,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "01:50",
+     "arr_time": "08:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-03-20T01:50",
+       "arrival": "2027-03-20T08:55",
+       "duration_min": 305,
+       "plane": "Airbus A321neo"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7146,7 +7147,7 @@
      "price_level": null
     },
     {
-     "price": 15370,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7170,8 +7171,7 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-21": {
    "checked_at": "2026-12-06T18:44:31+07:00",
@@ -7292,7 +7292,7 @@
    "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
   },
   "2027-03-22": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0yMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -7300,14 +7300,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 8241,
+    "google_lowest": 8021,
     "level_code": 2,
-    "cheapest_tab": 8241
+    "cheapest_tab": 8021
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8241,
+     "price": 8021,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -7332,7 +7333,7 @@
      "price_level": "typical"
     },
     {
-     "price": 15370,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7356,11 +7357,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-23": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0yMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -7368,14 +7368,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 8241,
+    "google_lowest": 8021,
     "level_code": 2,
-    "cheapest_tab": 8241
+    "cheapest_tab": 8021
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8241,
+     "price": 8021,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -7425,7 +7426,7 @@
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7450,7 +7451,7 @@
      "price_level": null
     },
     {
-     "price": 15370,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7474,11 +7475,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-24": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0yNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -7486,14 +7486,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 10111,
+    "google_lowest": 9891,
     "level_code": 2,
-    "cheapest_tab": 10111
+    "cheapest_tab": 9891
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 10111,
+     "price": 9891,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -7518,7 +7519,7 @@
      "price_level": "typical"
     },
     {
-     "price": 15370,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7542,51 +7543,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-25": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0yNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "low",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 9121,
-    "level_code": 2,
-    "cheapest_tab": 9121
+    "google_lowest": 6353,
+    "level_code": 1,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9121,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "01:50",
-     "arr_time": "08:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-03-25T01:50",
-       "arrival": "2027-03-25T08:55",
-       "duration_min": 305,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 10274,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -7608,10 +7584,35 @@
        "plane": "Boeing 737"
       }
      ],
+     "price_level": "low"
+    },
+    {
+     "price": 8901,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "01:50",
+     "arr_time": "08:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-03-25T01:50",
+       "arrival": "2027-03-25T08:55",
+       "duration_min": 305,
+       "plane": "Airbus A321neo"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7636,7 +7637,7 @@
      "price_level": null
     },
     {
-     "price": 16445,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7660,11 +7661,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-26": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0yNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -7672,14 +7672,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 11211,
+    "google_lowest": 10991,
     "level_code": 2,
-    "cheapest_tab": 11211
+    "cheapest_tab": 10991
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 11211,
+     "price": 10991,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -7704,7 +7705,7 @@
      "price_level": "typical"
     },
     {
-     "price": 16445,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7728,51 +7729,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-27": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 4,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0yNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "low",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 10111,
-    "level_code": 2,
-    "cheapest_tab": 10111
+    "google_lowest": 6353,
+    "level_code": 1,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 10111,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 305,
-     "dep_time": "01:50",
-     "arr_time": "08:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-03-27T01:50",
-       "arrival": "2027-03-27T08:55",
-       "duration_min": 305,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 11164,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -7794,10 +7770,35 @@
        "plane": "Boeing 737"
       }
      ],
+     "price_level": "low"
+    },
+    {
+     "price": 9891,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 305,
+     "dep_time": "01:50",
+     "arr_time": "08:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-03-27T01:50",
+       "arrival": "2027-03-27T08:55",
+       "duration_min": 305,
+       "plane": "Airbus A321neo"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7822,7 +7823,7 @@
      "price_level": null
     },
     {
-     "price": 16445,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7846,51 +7847,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-28": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0yOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "low",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 9121,
-    "level_code": 2,
-    "cheapest_tab": 9121
+    "google_lowest": 6353,
+    "level_code": 1,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9121,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 310,
-     "dep_time": "23:55",
-     "arr_time": "07:05",
-     "arr_day_offset": 1,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-03-28T23:55",
-       "arrival": "2027-03-29T07:05",
-       "duration_min": 310,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 10274,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -7912,10 +7888,35 @@
        "plane": "Boeing 737"
       }
      ],
+     "price_level": "low"
+    },
+    {
+     "price": 8901,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 310,
+     "dep_time": "23:55",
+     "arr_time": "07:05",
+     "arr_day_offset": 1,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-03-28T23:55",
+       "arrival": "2027-03-29T07:05",
+       "duration_min": 310,
+       "plane": "Airbus A321neo"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 16445,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7939,11 +7940,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-29": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0yOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -7951,14 +7951,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 8241,
+    "google_lowest": 8021,
     "level_code": 2,
-    "cheapest_tab": 8241
+    "cheapest_tab": 8021
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8241,
+     "price": 8021,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -7983,7 +7984,7 @@
      "price_level": "typical"
     },
     {
-     "price": 15370,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8007,51 +8008,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-30": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0zMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "low",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 9121,
-    "level_code": 2,
-    "cheapest_tab": 9121
+    "google_lowest": 6353,
+    "level_code": 1,
+    "cheapest_tab": 6353
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9121,
-     "currency": "THB",
-     "airlines": [
-      "Thai AirAsia"
-     ],
-     "airline_code": "FD",
-     "stops": 0,
-     "duration_min": 310,
-     "dep_time": "23:55",
-     "arr_time": "07:05",
-     "arr_day_offset": 1,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "DMK",
-       "to_airport": "FUK",
-       "departure": "2027-03-30T23:55",
-       "arrival": "2027-03-31T07:05",
-       "duration_min": 310,
-       "plane": "Airbus A321neo"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 10274,
+     "price": 6353,
      "currency": "THB",
      "airlines": [
       "Thai Vietjet Air"
@@ -8073,10 +8049,35 @@
        "plane": "Boeing 737"
       }
      ],
+     "price_level": "low"
+    },
+    {
+     "price": 8901,
+     "currency": "THB",
+     "airlines": [
+      "Thai AirAsia"
+     ],
+     "airline_code": "FD",
+     "stops": 0,
+     "duration_min": 310,
+     "dep_time": "23:55",
+     "arr_time": "07:05",
+     "arr_day_offset": 1,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "DMK",
+       "to_airport": "FUK",
+       "departure": "2027-03-30T23:55",
+       "arrival": "2027-03-31T07:05",
+       "duration_min": 310,
+       "plane": "Airbus A321neo"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 15370,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8100,11 +8101,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-03-31": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wMy0zMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -8112,14 +8112,15 @@
     "level": "typical",
     "typical_low": 6400,
     "typical_high": 21000,
-    "google_lowest": 8241,
+    "google_lowest": 8021,
     "level_code": 2,
-    "cheapest_tab": 8241
+    "cheapest_tab": 8021
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8241,
+     "price": 8021,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -8144,7 +8145,7 @@
      "price_level": "typical"
     },
     {
-     "price": 16445,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8168,11 +8169,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-01": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0wMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -8180,14 +8180,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 11410,
+    "google_lowest": 12310,
     "level_code": 3,
-    "cheapest_tab": 11410
+    "cheapest_tab": 12310
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 11410,
+     "price": 12310,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -8212,7 +8213,7 @@
      "price_level": "typical"
     },
     {
-     "price": 15370,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8261,11 +8262,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-02": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0wMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -8273,14 +8273,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 11211,
+    "google_lowest": 10991,
     "level_code": 3,
-    "cheapest_tab": 11211
+    "cheapest_tab": 9880
    },
-   "tab_price": null,
+   "tab_price": 9880,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 11211,
+     "price": 10991,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -8305,7 +8306,7 @@
      "price_level": "typical"
     },
     {
-     "price": 16445,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8329,11 +8330,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-03": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0wMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -8341,14 +8341,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 10111,
-    "level_code": 2,
-    "cheapest_tab": 10111
+    "google_lowest": 10991,
+    "level_code": 3,
+    "cheapest_tab": 10991
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 10111,
+     "price": 10991,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -8373,7 +8374,7 @@
      "price_level": "typical"
     },
     {
-     "price": 16445,
+     "price": 16435,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8422,11 +8423,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-04": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0wNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -8434,14 +8434,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 10111,
+    "google_lowest": 9891,
     "level_code": 2,
-    "cheapest_tab": 10111
+    "cheapest_tab": 9891
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 10111,
+     "price": 9891,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -8466,7 +8467,7 @@
      "price_level": "typical"
     },
     {
-     "price": 15370,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8515,11 +8516,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-05": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0wNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -8527,14 +8527,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 11211,
+    "google_lowest": 10991,
     "level_code": 3,
-    "cheapest_tab": 11211
+    "cheapest_tab": 10991
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 11211,
+     "price": 10991,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -8559,7 +8560,7 @@
      "price_level": "typical"
     },
     {
-     "price": 13420,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8583,11 +8584,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-06": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0wNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -8595,14 +8595,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 8241,
+    "google_lowest": 8021,
     "level_code": 2,
-    "cheapest_tab": 8241
+    "cheapest_tab": 8021
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8241,
+     "price": 8021,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -8627,7 +8628,7 @@
      "price_level": "typical"
     },
     {
-     "price": 13420,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8676,11 +8677,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-07": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0wNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -8688,14 +8688,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 11211,
+    "google_lowest": 10991,
     "level_code": 3,
-    "cheapest_tab": 11211
+    "cheapest_tab": 10991
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 11211,
+     "price": 10991,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -8720,7 +8721,7 @@
      "price_level": "typical"
     },
     {
-     "price": 13420,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8744,11 +8745,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-08": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0wOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -8756,14 +8756,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 10111,
-    "level_code": 2,
-    "cheapest_tab": 10111
+    "google_lowest": 10991,
+    "level_code": 3,
+    "cheapest_tab": 10991
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 10111,
+     "price": 10991,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -8788,7 +8789,7 @@
      "price_level": "typical"
     },
     {
-     "price": 16445,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8837,11 +8838,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-09": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0wOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -8849,14 +8849,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 15171,
+    "google_lowest": 14951,
     "level_code": 3,
-    "cheapest_tab": 15171
+    "cheapest_tab": 14951
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 15171,
+     "price": 14951,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -8881,7 +8882,7 @@
      "price_level": "typical"
     },
     {
-     "price": 17980,
+     "price": 17970,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8905,11 +8906,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-10": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0xMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -8917,14 +8917,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 18361,
+    "google_lowest": 18141,
     "level_code": 4,
-    "cheapest_tab": 18361
+    "cheapest_tab": 18141
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 18361,
+     "price": 18141,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -8974,7 +8975,7 @@
      "price_level": null
     },
     {
-     "price": 24605,
+     "price": 29770,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8998,11 +8999,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-11": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0xMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -9010,14 +9010,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 13631,
+    "google_lowest": 13411,
     "level_code": 3,
-    "cheapest_tab": 13631
+    "cheapest_tab": 13411
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 13631,
+     "price": 13411,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -9067,7 +9068,7 @@
      "price_level": null
     },
     {
-     "price": 21830,
+     "price": 19770,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9091,11 +9092,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-12": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0xMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -9103,14 +9103,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 13631,
+    "google_lowest": 13411,
     "level_code": 3,
-    "cheapest_tab": 13631
+    "cheapest_tab": 13411
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 13631,
+     "price": 13411,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -9135,7 +9136,7 @@
      "price_level": "typical"
     },
     {
-     "price": 17980,
+     "price": 19770,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9159,11 +9160,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-13": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0xMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -9171,14 +9171,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 13631,
+    "google_lowest": 13411,
     "level_code": 3,
-    "cheapest_tab": 13631
+    "cheapest_tab": 13411
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 13631,
+     "price": 13411,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -9203,7 +9204,7 @@
      "price_level": "typical"
     },
     {
-     "price": 16445,
+     "price": 15360,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9252,11 +9253,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-14": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0xNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -9264,14 +9264,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 9121,
+    "google_lowest": 8901,
     "level_code": 2,
-    "cheapest_tab": 9121
+    "cheapest_tab": 8901
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9121,
+     "price": 8901,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -9296,7 +9297,7 @@
      "price_level": "typical"
     },
     {
-     "price": 14345,
+     "price": 14335,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9320,11 +9321,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-15": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0xNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -9332,14 +9332,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 8241,
+    "google_lowest": 8021,
     "level_code": 2,
-    "cheapest_tab": 8241
+    "cheapest_tab": 8021
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8241,
+     "price": 8021,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -9364,7 +9365,7 @@
      "price_level": "typical"
     },
     {
-     "price": 14345,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9413,11 +9414,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-16": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0xNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -9425,14 +9425,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 9121,
+    "google_lowest": 9891,
     "level_code": 2,
-    "cheapest_tab": 9121
+    "cheapest_tab": 9891
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9121,
+     "price": 9891,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -9457,7 +9458,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9481,11 +9482,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-17": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0xNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -9493,14 +9493,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 9121,
+    "google_lowest": 8901,
     "level_code": 2,
-    "cheapest_tab": 9121
+    "cheapest_tab": 8901
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9121,
+     "price": 8901,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -9525,7 +9526,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9574,11 +9575,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-18": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0xOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -9586,14 +9586,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 10111,
+    "google_lowest": 9891,
     "level_code": 2,
-    "cheapest_tab": 10111
+    "cheapest_tab": 9891
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 10111,
+     "price": 9891,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -9618,7 +9619,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9667,11 +9668,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-19": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0xOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -9679,14 +9679,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 9121,
+    "google_lowest": 8901,
     "level_code": 2,
-    "cheapest_tab": 9121
+    "cheapest_tab": 8901
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9121,
+     "price": 8901,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -9711,7 +9712,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9735,11 +9736,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-20": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0yMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -9747,14 +9747,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 8410,
+    "google_lowest": 8210,
     "level_code": 2,
-    "cheapest_tab": 8410
+    "cheapest_tab": 8210
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8410,
+     "price": 8210,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -9779,7 +9780,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9828,11 +9829,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-21": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0yMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -9840,14 +9840,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 8410,
+    "google_lowest": 9110,
     "level_code": 2,
-    "cheapest_tab": 8410
+    "cheapest_tab": 9110
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8410,
+     "price": 9110,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -9872,7 +9873,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9896,11 +9897,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-22": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0yMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -9908,14 +9908,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 7257,
+    "google_lowest": 7410,
     "level_code": 2,
-    "cheapest_tab": 7257
+    "cheapest_tab": 7410
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7257,
+     "price": 7410,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -9940,7 +9941,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9989,11 +9990,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-23": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0yMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -10006,6 +10006,7 @@
     "cheapest_tab": 7257
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 7257,
@@ -10033,7 +10034,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10057,11 +10058,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-24": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0yNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -10074,6 +10074,7 @@
     "cheapest_tab": 6584
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6584,
@@ -10101,7 +10102,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10150,11 +10151,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-25": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0yNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -10162,14 +10162,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 6247,
+    "google_lowest": 6584,
     "level_code": 2,
-    "cheapest_tab": 6247
+    "cheapest_tab": 6584
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 6247,
+     "price": 6584,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -10194,7 +10195,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10243,11 +10244,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-26": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0yNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -10260,6 +10260,7 @@
     "cheapest_tab": 6584
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6584,
@@ -10287,7 +10288,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10311,11 +10312,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-27": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0yNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -10323,14 +10323,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 6584,
+    "google_lowest": 7032,
     "level_code": 2,
-    "cheapest_tab": 6584
+    "cheapest_tab": 7032
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 6584,
+     "price": 7032,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -10355,7 +10356,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10404,11 +10405,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-28": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0yOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -10421,6 +10421,7 @@
     "cheapest_tab": 6584
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6584,
@@ -10448,7 +10449,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10472,11 +10473,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-29": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0yOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -10484,14 +10484,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 6584,
+    "google_lowest": 7032,
     "level_code": 2,
-    "cheapest_tab": 6584
+    "cheapest_tab": 7032
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 6584,
+     "price": 7032,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -10516,7 +10517,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10565,11 +10566,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-04-30": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 2,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNC0zMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -10577,14 +10577,15 @@
     "level": "typical",
     "typical_low": 5700,
     "typical_high": 21000,
-    "google_lowest": 8241,
+    "google_lowest": 8021,
     "level_code": 2,
-    "cheapest_tab": 8241
+    "cheapest_tab": 6209
    },
-   "tab_price": null,
+   "tab_price": 6209,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8241,
+     "price": 8021,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -10609,7 +10610,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10633,11 +10634,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-01": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0wMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -10645,14 +10645,15 @@
     "level": "low",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 7032,
+    "google_lowest": 7257,
     "level_code": 1,
-    "cheapest_tab": 7032
+    "cheapest_tab": 7257
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7032,
+     "price": 7257,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -10677,7 +10678,7 @@
      "price_level": "low"
     },
     {
-     "price": 13420,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10726,11 +10727,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-02": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0wMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -10743,6 +10743,7 @@
     "cheapest_tab": 7032
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 7032,
@@ -10770,7 +10771,7 @@
      "price_level": "low"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10819,11 +10820,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-03": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 1,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0wMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -10831,14 +10831,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 12805,
+    "google_lowest": 12795,
     "level_code": 3,
-    "cheapest_tab": 12805
+    "cheapest_tab": 12795
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10862,11 +10863,10 @@
      ],
      "price_level": "typical"
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-04": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0wNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -10874,14 +10874,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 11211,
+    "google_lowest": 12201,
     "level_code": 3,
-    "cheapest_tab": 11211
+    "cheapest_tab": 12201
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 11211,
+     "price": 12201,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -10906,7 +10907,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10955,11 +10956,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-05": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 1,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0wNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -10967,14 +10967,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 16445,
+    "google_lowest": 16435,
     "level_code": 4,
-    "cheapest_tab": 16445
+    "cheapest_tab": 16435
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 16445,
+     "price": 16435,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10998,26 +10999,26 @@
      ],
      "price_level": "typical"
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-06": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0wNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "low",
+    "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 7257,
-    "level_code": 1,
-    "cheapest_tab": 7257
+    "google_lowest": 8021,
+    "level_code": 2,
+    "cheapest_tab": 8021
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7257,
+     "price": 8021,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -11039,10 +11040,10 @@
        "plane": "Airbus A321neo"
       }
      ],
-     "price_level": "low"
+     "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11091,8 +11092,7 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-07": {
    "checked_at": "2026-12-06T18:44:31+07:00",
@@ -11138,7 +11138,7 @@
    "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
   },
   "2027-05-08": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0wOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -11146,14 +11146,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 8241,
+    "google_lowest": 8021,
     "level_code": 2,
-    "cheapest_tab": 8241
+    "cheapest_tab": 8021
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8241,
+     "price": 8021,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -11178,7 +11179,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11227,11 +11228,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-09": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0wOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -11244,6 +11244,7 @@
     "cheapest_tab": 7032
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 7032,
@@ -11271,7 +11272,7 @@
      "price_level": "low"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11320,11 +11321,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-10": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 1,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0xMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -11332,14 +11332,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 12805,
+    "google_lowest": 12795,
     "level_code": 3,
-    "cheapest_tab": 12805
+    "cheapest_tab": 12795
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11363,11 +11364,10 @@
      ],
      "price_level": "typical"
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-11": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0xMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -11380,6 +11380,7 @@
     "cheapest_tab": 7257
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 7257,
@@ -11407,7 +11408,7 @@
      "price_level": "low"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11456,11 +11457,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-12": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 1,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0xMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -11468,14 +11468,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 12805,
+    "google_lowest": 12795,
     "level_code": 3,
-    "cheapest_tab": 12805
+    "cheapest_tab": 12795
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11499,11 +11500,10 @@
      ],
      "price_level": "typical"
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-13": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0xMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -11511,14 +11511,15 @@
     "level": "low",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 7610,
+    "google_lowest": 7410,
     "level_code": 1,
-    "cheapest_tab": 7610
+    "cheapest_tab": 7410
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7610,
+     "price": 7410,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -11543,7 +11544,7 @@
      "price_level": "low"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11592,11 +11593,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-14": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 1,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0xNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -11604,14 +11604,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 12805,
+    "google_lowest": 12795,
     "level_code": 3,
-    "cheapest_tab": 12805
+    "cheapest_tab": 12795
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11635,11 +11636,10 @@
      ],
      "price_level": "typical"
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-15": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0xNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -11649,9 +11649,10 @@
     "typical_high": 18000,
     "google_lowest": 7257,
     "level_code": 1,
-    "cheapest_tab": 7257
+    "cheapest_tab": 5890
    },
-   "tab_price": null,
+   "tab_price": 5890,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 7257,
@@ -11679,7 +11680,7 @@
      "price_level": "low"
     },
     {
-     "price": 13420,
+     "price": 13410,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11728,11 +11729,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-16": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0xNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -11740,14 +11740,15 @@
     "level": "low",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 7032,
+    "google_lowest": 7257,
     "level_code": 1,
-    "cheapest_tab": 7032
+    "cheapest_tab": 7257
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7032,
+     "price": 7257,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -11772,7 +11773,7 @@
      "price_level": "low"
     },
     {
-     "price": 13420,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11821,11 +11822,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-17": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 1,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0xNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -11833,14 +11833,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 12805,
+    "google_lowest": 12795,
     "level_code": 3,
-    "cheapest_tab": 12805
+    "cheapest_tab": 12795
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11864,11 +11865,10 @@
      ],
      "price_level": "typical"
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-18": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0xOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -11876,14 +11876,15 @@
     "level": "low",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 7032,
+    "google_lowest": 7257,
     "level_code": 1,
-    "cheapest_tab": 7032
+    "cheapest_tab": 7257
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7032,
+     "price": 7257,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -11908,7 +11909,7 @@
      "price_level": "low"
     },
     {
-     "price": 9145,
+     "price": 9135,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11957,11 +11958,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-19": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 1,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0xOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -11969,14 +11969,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 12805,
+    "google_lowest": 12795,
     "level_code": 3,
-    "cheapest_tab": 12805
+    "cheapest_tab": 12795
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12000,11 +12001,10 @@
      ],
      "price_level": "typical"
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-20": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0yMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -12012,14 +12012,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 8241,
+    "google_lowest": 8901,
     "level_code": 2,
-    "cheapest_tab": 8241
+    "cheapest_tab": 8901
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 8241,
+     "price": 8901,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -12044,7 +12045,7 @@
      "price_level": "typical"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12093,11 +12094,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-21": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 1,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0yMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -12105,14 +12105,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 12805,
-    "level_code": 3,
-    "cheapest_tab": 12805
+    "google_lowest": 9135,
+    "level_code": 2,
+    "cheapest_tab": 9135
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 12805,
+     "price": 9135,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12136,11 +12137,10 @@
      ],
      "price_level": "typical"
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-22": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0yMigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -12153,6 +12153,7 @@
     "cheapest_tab": 7032
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 7032,
@@ -12180,7 +12181,7 @@
      "price_level": "low"
     },
     {
-     "price": 9145,
+     "price": 9135,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12229,11 +12230,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-23": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0yMygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -12241,14 +12241,15 @@
     "level": "low",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 6584,
+    "google_lowest": 7032,
     "level_code": 1,
-    "cheapest_tab": 6584
+    "cheapest_tab": 7032
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 6584,
+     "price": 7032,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -12273,7 +12274,7 @@
      "price_level": "low"
     },
     {
-     "price": 9145,
+     "price": 9135,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12322,11 +12323,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-24": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 1,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0yNCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -12334,14 +12334,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 9145,
+    "google_lowest": 9135,
     "level_code": 2,
-    "cheapest_tab": 9145
+    "cheapest_tab": 9135
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9145,
+     "price": 9135,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12365,11 +12366,10 @@
      ],
      "price_level": "typical"
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-25": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0yNSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -12382,6 +12382,7 @@
     "cheapest_tab": 6584
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6584,
@@ -12409,7 +12410,7 @@
      "price_level": "low"
     },
     {
-     "price": 9145,
+     "price": 9135,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12458,11 +12459,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-26": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 1,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0yNigAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -12470,14 +12470,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 9145,
+    "google_lowest": 9135,
     "level_code": 2,
-    "cheapest_tab": 9145
+    "cheapest_tab": 9135
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9145,
+     "price": 9135,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12501,11 +12502,10 @@
      ],
      "price_level": "typical"
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-27": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0yNygAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -12513,14 +12513,15 @@
     "level": "low",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 7032,
+    "google_lowest": 7257,
     "level_code": 1,
-    "cheapest_tab": 7032
+    "cheapest_tab": 7257
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 7032,
+     "price": 7257,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -12545,7 +12546,7 @@
      "price_level": "low"
     },
     {
-     "price": 9145,
+     "price": 9135,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12594,11 +12595,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-28": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 1,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0yOCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -12606,14 +12606,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 12805,
+    "google_lowest": 12795,
     "level_code": 3,
-    "cheapest_tab": 12805
+    "cheapest_tab": 12795
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12637,11 +12638,10 @@
      ],
      "price_level": "typical"
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-29": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0yOSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -12649,14 +12649,15 @@
     "level": "low",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 6584,
+    "google_lowest": 7032,
     "level_code": 1,
-    "cheapest_tab": 6584
+    "cheapest_tab": 7032
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 6584,
+     "price": 7032,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia"
@@ -12681,7 +12682,7 @@
      "price_level": "low"
     },
     {
-     "price": 12805,
+     "price": 12795,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12730,11 +12731,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-30": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 3,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0zMCgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -12747,6 +12747,7 @@
     "cheapest_tab": 6584
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6584,
@@ -12774,7 +12775,7 @@
      "price_level": "low"
     },
     {
-     "price": 9145,
+     "price": 9135,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12823,11 +12824,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-05-31": {
-   "checked_at": "2026-12-06T18:44:31+07:00",
+   "checked_at": "2026-12-13T11:43:41+07:00",
    "status": "ok",
    "n_raw": 1,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNS0zMSgAagUSA0JLS3IFEgNGVUtqBRIDRE1L&hl=en&curr=THB",
@@ -12835,14 +12835,15 @@
     "level": "typical",
     "typical_low": 7800,
     "typical_high": 18000,
-    "google_lowest": 9145,
+    "google_lowest": 9135,
     "level_code": 2,
-    "cheapest_tab": 9145
+    "cheapest_tab": 9135
    },
    "tab_price": null,
+   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9145,
+     "price": 9135,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12866,9 +12867,8 @@
      ],
      "price_level": "typical"
     }
-   ],
-   "search": "BKK/DMK>FUK|stops:0|economy|adults:1|THB"
+   ]
   }
  },
- "updated_at": "2026-12-06T18:44:31+07:00"
+ "updated_at": "2026-12-13T11:43:41+07:00"
 }
