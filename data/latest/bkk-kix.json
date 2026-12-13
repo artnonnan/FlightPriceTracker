@@ -2,7 +2,7 @@
  "route": "bkk-kix",
  "dates": {
   "2027-06-01": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0wMSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -10,14 +10,15 @@
     "level": "high",
     "typical_low": 5800,
     "typical_high": 7700,
-    "google_lowest": 9186,
+    "google_lowest": 8867,
     "level_code": 5,
-    "cheapest_tab": 9186
+    "cheapest_tab": 8867
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -42,7 +43,7 @@
      "price_level": "high"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -92,7 +93,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -117,7 +118,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -141,11 +142,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-02": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0wMigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -153,14 +153,15 @@
     "level": "high",
     "typical_low": 5800,
     "typical_high": 7700,
-    "google_lowest": 9605,
+    "google_lowest": 9595,
     "level_code": 5,
-    "cheapest_tab": 9605
+    "cheapest_tab": 9595
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -235,7 +236,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -260,7 +261,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -284,11 +285,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-03": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0wMygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -296,14 +296,15 @@
     "level": "high",
     "typical_low": 5800,
     "typical_high": 7700,
-    "google_lowest": 9605,
+    "google_lowest": 9595,
     "level_code": 5,
-    "cheapest_tab": 9605
+    "cheapest_tab": 9595
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -378,7 +379,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -403,7 +404,7 @@
      "price_level": null
     },
     {
-     "price": 19675,
+     "price": 18660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -427,11 +428,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-04": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0wNCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -439,14 +439,15 @@
     "level": "high",
     "typical_low": 5800,
     "typical_high": 7700,
-    "google_lowest": 9605,
+    "google_lowest": 9595,
     "level_code": 5,
-    "cheapest_tab": 9605
+    "cheapest_tab": 9595
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -521,7 +522,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -546,7 +547,7 @@
      "price_level": null
     },
     {
-     "price": 18675,
+     "price": 18660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -570,11 +571,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-05": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0wNSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -582,39 +582,15 @@
     "level": "high",
     "typical_low": 5800,
     "typical_high": 7700,
-    "google_lowest": 9605,
+    "google_lowest": 8867,
     "level_code": 5,
-    "cheapest_tab": 9605
+    "cheapest_tab": 8867
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9605,
-     "currency": "THB",
-     "airlines": [
-      "THAI"
-     ],
-     "airline_code": "TG",
-     "stops": 0,
-     "duration_min": 330,
-     "dep_time": "08:25",
-     "arr_time": "15:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "KIX",
-       "departure": "2027-06-05T08:25",
-       "arrival": "2027-06-05T15:55",
-       "duration_min": 330,
-       "plane": "Boeing 777"
-      }
-     ],
-     "price_level": "high"
-    },
-    {
-     "price": 9652,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -634,6 +610,31 @@
        "arrival": "2027-06-05T09:10",
        "duration_min": 355,
        "plane": "Airbus A330"
+      }
+     ],
+     "price_level": "high"
+    },
+    {
+     "price": 9595,
+     "currency": "THB",
+     "airlines": [
+      "THAI"
+     ],
+     "airline_code": "TG",
+     "stops": 0,
+     "duration_min": 330,
+     "dep_time": "08:25",
+     "arr_time": "15:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "KIX",
+       "departure": "2027-06-05T08:25",
+       "arrival": "2027-06-05T15:55",
+       "duration_min": 330,
+       "plane": "Boeing 777"
       }
      ],
      "price_level": null
@@ -664,7 +665,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 14265,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -689,7 +690,7 @@
      "price_level": null
     },
     {
-     "price": 18675,
+     "price": 18660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -713,11 +714,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-06": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0wNigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -725,14 +725,15 @@
     "level": "high",
     "typical_low": 5800,
     "typical_high": 7700,
-    "google_lowest": 9186,
+    "google_lowest": 8867,
     "level_code": 5,
-    "cheapest_tab": 9186
+    "cheapest_tab": 8867
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -757,7 +758,7 @@
      "price_level": "high"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -782,7 +783,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -832,7 +833,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -856,11 +857,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-07": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0wNygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -873,6 +873,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -900,7 +901,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -925,7 +926,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -950,7 +951,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -975,7 +976,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -999,11 +1000,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-08": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0wOCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -1016,6 +1016,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -1043,32 +1044,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9605,
-     "currency": "THB",
-     "airlines": [
-      "THAI"
-     ],
-     "airline_code": "TG",
-     "stops": 0,
-     "duration_min": 330,
-     "dep_time": "08:25",
-     "arr_time": "15:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "KIX",
-       "departure": "2027-06-08T08:25",
-       "arrival": "2027-06-08T15:55",
-       "duration_min": 330,
-       "plane": "Boeing 777"
-      }
-     ],
-     "price_level": null
-    },
-    {
-     "price": 9652,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -1093,7 +1069,32 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 9595,
+     "currency": "THB",
+     "airlines": [
+      "THAI"
+     ],
+     "airline_code": "TG",
+     "stops": 0,
+     "duration_min": 330,
+     "dep_time": "08:25",
+     "arr_time": "15:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "KIX",
+       "departure": "2027-06-08T08:25",
+       "arrival": "2027-06-08T15:55",
+       "duration_min": 330,
+       "plane": "Boeing 777"
+      }
+     ],
+     "price_level": null
+    },
+    {
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1118,7 +1119,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -1142,11 +1143,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-09": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0wOSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -1159,6 +1159,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -1186,57 +1187,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9605,
-     "currency": "THB",
-     "airlines": [
-      "THAI"
-     ],
-     "airline_code": "TG",
-     "stops": 0,
-     "duration_min": 330,
-     "dep_time": "08:25",
-     "arr_time": "15:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "KIX",
-       "departure": "2027-06-09T08:25",
-       "arrival": "2027-06-09T15:55",
-       "duration_min": 330,
-       "plane": "Boeing 777"
-      }
-     ],
-     "price_level": null
-    },
-    {
-     "price": 9605,
-     "currency": "THB",
-     "airlines": [
-      "THAI"
-     ],
-     "airline_code": "TG",
-     "stops": 0,
-     "duration_min": 331,
-     "dep_time": "23:59",
-     "arr_time": "07:30",
-     "arr_day_offset": 1,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "KIX",
-       "departure": "2027-06-09T23:59",
-       "arrival": "2027-06-10T07:30",
-       "duration_min": 331,
-       "plane": "Airbus A350"
-      }
-     ],
-     "price_level": null
-    },
-    {
-     "price": 9652,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -1261,7 +1212,57 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 9595,
+     "currency": "THB",
+     "airlines": [
+      "THAI"
+     ],
+     "airline_code": "TG",
+     "stops": 0,
+     "duration_min": 330,
+     "dep_time": "08:25",
+     "arr_time": "15:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "KIX",
+       "departure": "2027-06-09T08:25",
+       "arrival": "2027-06-09T15:55",
+       "duration_min": 330,
+       "plane": "Boeing 777"
+      }
+     ],
+     "price_level": null
+    },
+    {
+     "price": 13640,
+     "currency": "THB",
+     "airlines": [
+      "THAI"
+     ],
+     "airline_code": "TG",
+     "stops": 0,
+     "duration_min": 331,
+     "dep_time": "23:59",
+     "arr_time": "07:30",
+     "arr_day_offset": 1,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "KIX",
+       "departure": "2027-06-09T23:59",
+       "arrival": "2027-06-10T07:30",
+       "duration_min": 331,
+       "plane": "Airbus A350"
+      }
+     ],
+     "price_level": null
+    },
+    {
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -1285,26 +1286,51 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-10": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0xMCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "high",
+    "level": "typical",
     "typical_low": 5800,
     "typical_high": 7700,
-    "google_lowest": 9605,
-    "level_code": 5,
-    "cheapest_tab": 9605
+    "google_lowest": 6623,
+    "level_code": 3,
+    "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9605,
+     "price": 6623,
+     "currency": "THB",
+     "airlines": [
+      "Thai Vietjet Air"
+     ],
+     "airline_code": "VZ",
+     "stops": 0,
+     "duration_min": 340,
+     "dep_time": "00:15",
+     "arr_time": "07:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "KIX",
+       "departure": "2027-06-10T00:15",
+       "arrival": "2027-06-10T07:55",
+       "duration_min": 340,
+       "plane": "Boeing 737"
+      }
+     ],
+     "price_level": "typical"
+    },
+    {
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1326,10 +1352,10 @@
        "plane": "Boeing 777"
       }
      ],
-     "price_level": "high"
+     "price_level": null
     },
     {
-     "price": 10660,
+     "price": 9652,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -1354,32 +1380,7 @@
      "price_level": null
     },
     {
-     "price": 10774,
-     "currency": "THB",
-     "airlines": [
-      "Thai Vietjet Air"
-     ],
-     "airline_code": "VZ",
-     "stops": 0,
-     "duration_min": 340,
-     "dep_time": "00:15",
-     "arr_time": "07:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "KIX",
-       "departure": "2027-06-10T00:15",
-       "arrival": "2027-06-10T07:55",
-       "duration_min": 340,
-       "plane": "Boeing 737"
-      }
-     ],
-     "price_level": null
-    },
-    {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1404,7 +1405,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -1428,11 +1429,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-11": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0xMSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -1445,6 +1445,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -1472,7 +1473,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1522,7 +1523,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1547,7 +1548,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -1571,11 +1572,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-12": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0xMigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -1588,6 +1588,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -1615,7 +1616,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -1640,7 +1641,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1665,7 +1666,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1690,7 +1691,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -1714,11 +1715,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-13": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0xMygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -1731,6 +1731,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -1758,7 +1759,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1783,7 +1784,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1833,7 +1834,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -1857,11 +1858,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-14": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0xNCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -1874,6 +1874,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -1901,7 +1902,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -1926,7 +1927,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1951,7 +1952,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -1976,7 +1977,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -2000,11 +2001,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-15": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0xNSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -2017,6 +2017,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -2044,7 +2045,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -2069,7 +2070,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2094,7 +2095,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2119,7 +2120,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -2143,11 +2144,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-16": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0xNigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -2160,6 +2160,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -2187,7 +2188,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2237,7 +2238,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2262,7 +2263,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -2286,51 +2287,26 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-17": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0xNygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "high",
     "typical_low": 5800,
     "typical_high": 7700,
-    "google_lowest": 6623,
-    "level_code": 3,
-    "cheapest_tab": 6623
+    "google_lowest": 9595,
+    "level_code": 5,
+    "cheapest_tab": 9595
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 6623,
-     "currency": "THB",
-     "airlines": [
-      "Thai Vietjet Air"
-     ],
-     "airline_code": "VZ",
-     "stops": 0,
-     "duration_min": 340,
-     "dep_time": "00:15",
-     "arr_time": "07:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "KIX",
-       "departure": "2027-06-17T00:15",
-       "arrival": "2027-06-17T07:55",
-       "duration_min": 340,
-       "plane": "Boeing 737"
-      }
-     ],
-     "price_level": "typical"
-    },
-    {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2352,10 +2328,10 @@
        "plane": "Boeing 777"
       }
      ],
-     "price_level": null
+     "price_level": "high"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2405,7 +2381,32 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 13584,
+     "currency": "THB",
+     "airlines": [
+      "Thai Vietjet Air"
+     ],
+     "airline_code": "VZ",
+     "stops": 0,
+     "duration_min": 340,
+     "dep_time": "00:15",
+     "arr_time": "07:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "KIX",
+       "departure": "2027-06-17T00:15",
+       "arrival": "2027-06-17T07:55",
+       "duration_min": 340,
+       "plane": "Boeing 737"
+      }
+     ],
+     "price_level": null
+    },
+    {
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -2429,11 +2430,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-18": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0xOCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -2446,6 +2446,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -2473,7 +2474,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2523,7 +2524,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2548,7 +2549,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -2572,11 +2573,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-19": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0xOSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -2589,6 +2589,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -2616,7 +2617,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -2641,7 +2642,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2666,7 +2667,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2691,7 +2692,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -2715,11 +2716,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-20": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0yMCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -2732,6 +2732,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -2759,7 +2760,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -2784,7 +2785,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2809,7 +2810,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2834,7 +2835,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -2858,11 +2859,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-21": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0yMSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -2875,6 +2875,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -2902,7 +2903,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2927,7 +2928,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -2977,7 +2978,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -3001,11 +3002,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-22": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0yMigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -3018,6 +3018,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -3045,7 +3046,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3070,7 +3071,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3120,7 +3121,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -3144,11 +3145,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-23": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0yMygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -3156,14 +3156,15 @@
     "level": "high",
     "typical_low": 5800,
     "typical_high": 7700,
-    "google_lowest": 9605,
+    "google_lowest": 9595,
     "level_code": 5,
-    "cheapest_tab": 9605
+    "cheapest_tab": 9595
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3188,7 +3189,7 @@
      "price_level": "high"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3263,7 +3264,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -3287,11 +3288,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-24": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0yNCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -3304,6 +3304,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -3331,7 +3332,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3381,7 +3382,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3406,7 +3407,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -3430,11 +3431,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-25": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0yNSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -3447,6 +3447,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -3474,7 +3475,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3494,31 +3495,6 @@
        "arrival": "2027-06-25T15:55",
        "duration_min": 330,
        "plane": "Boeing 777"
-      }
-     ],
-     "price_level": null
-    },
-    {
-     "price": 9605,
-     "currency": "THB",
-     "airlines": [
-      "THAI"
-     ],
-     "airline_code": "TG",
-     "stops": 0,
-     "duration_min": 331,
-     "dep_time": "23:59",
-     "arr_time": "07:30",
-     "arr_day_offset": 1,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "KIX",
-       "departure": "2027-06-25T23:59",
-       "arrival": "2027-06-26T07:30",
-       "duration_min": 331,
-       "plane": "Airbus A350"
       }
      ],
      "price_level": null
@@ -3549,7 +3525,32 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 13640,
+     "currency": "THB",
+     "airlines": [
+      "THAI"
+     ],
+     "airline_code": "TG",
+     "stops": 0,
+     "duration_min": 331,
+     "dep_time": "23:59",
+     "arr_time": "07:30",
+     "arr_day_offset": 1,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "KIX",
+       "departure": "2027-06-25T23:59",
+       "arrival": "2027-06-26T07:30",
+       "duration_min": 331,
+       "plane": "Airbus A350"
+      }
+     ],
+     "price_level": null
+    },
+    {
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -3573,11 +3574,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-26": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0yNigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -3590,6 +3590,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -3617,7 +3618,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3667,7 +3668,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3692,7 +3693,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -3716,11 +3717,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-27": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0yNygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -3733,6 +3733,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -3760,7 +3761,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -3785,7 +3786,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3810,7 +3811,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3835,7 +3836,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -3859,11 +3860,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-28": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0yOCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -3876,6 +3876,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -3903,7 +3904,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -3928,7 +3929,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3953,7 +3954,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -3978,7 +3979,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -4002,11 +4003,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-29": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0yOSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -4019,6 +4019,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -4046,7 +4047,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -4071,7 +4072,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4096,7 +4097,7 @@
      "price_level": null
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4121,7 +4122,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -4145,11 +4146,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-06-30": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNi0zMCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -4162,6 +4162,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -4189,7 +4190,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9605,
+     "price": 9595,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4239,7 +4240,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4264,7 +4265,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -4288,11 +4289,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-01": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0wMSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -4305,6 +4305,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -4357,7 +4358,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4382,7 +4383,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4407,7 +4408,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -4431,11 +4432,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-02": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0wMigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -4448,6 +4448,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -4500,7 +4501,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4525,7 +4526,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4550,7 +4551,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -4574,11 +4575,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-03": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0wMygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -4591,6 +4591,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -4618,7 +4619,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -4643,7 +4644,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4668,7 +4669,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4693,7 +4694,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -4717,11 +4718,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-04": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0wNCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -4734,6 +4734,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -4761,7 +4762,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -4786,7 +4787,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4811,7 +4812,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -4836,7 +4837,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -4860,8 +4861,7 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-05": {
    "checked_at": "2026-12-06T18:21:35+07:00",
@@ -5007,7 +5007,7 @@
    "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
   },
   "2027-07-06": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0wNigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -5020,6 +5020,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -5047,7 +5048,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9652,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -5072,7 +5073,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5097,7 +5098,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5122,7 +5123,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -5146,11 +5147,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-07": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0wNygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -5163,6 +5163,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -5215,7 +5216,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5240,7 +5241,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5265,7 +5266,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -5289,11 +5290,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-08": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0wOCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -5306,6 +5306,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -5358,7 +5359,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5383,7 +5384,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5408,7 +5409,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -5432,11 +5433,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-09": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0wOSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -5449,6 +5449,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -5501,7 +5502,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5526,7 +5527,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5551,7 +5552,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -5575,11 +5576,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-10": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0xMCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -5592,6 +5592,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -5619,7 +5620,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -5644,7 +5645,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5669,7 +5670,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5694,7 +5695,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -5718,11 +5719,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-11": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0xMSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -5735,6 +5735,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -5762,7 +5763,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -5787,7 +5788,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5812,7 +5813,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5837,7 +5838,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -5861,11 +5862,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-12": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0xMigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -5878,6 +5878,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -5905,7 +5906,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -5930,7 +5931,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5955,7 +5956,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -5980,7 +5981,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -6004,11 +6005,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-13": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0xMygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -6021,6 +6021,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -6048,7 +6049,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -6073,7 +6074,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6098,7 +6099,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6123,7 +6124,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -6147,11 +6148,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-14": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0xNCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -6164,6 +6164,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -6216,7 +6217,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6241,7 +6242,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6266,7 +6267,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -6290,11 +6291,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-15": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0xNSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -6307,6 +6307,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -6359,7 +6360,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6384,7 +6385,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6409,7 +6410,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -6433,11 +6434,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-16": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0xNigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -6450,6 +6450,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -6502,7 +6503,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6527,7 +6528,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6552,7 +6553,7 @@
      "price_level": null
     },
     {
-     "price": 18675,
+     "price": 18660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -6576,11 +6577,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-17": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0xNygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -6593,6 +6593,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -6620,7 +6621,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9652,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -6645,7 +6646,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6670,7 +6671,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6695,7 +6696,7 @@
      "price_level": null
     },
     {
-     "price": 18675,
+     "price": 18660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -6719,11 +6720,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-18": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0xOCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -6736,6 +6736,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -6763,7 +6764,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -6788,7 +6789,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6813,7 +6814,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6838,7 +6839,7 @@
      "price_level": null
     },
     {
-     "price": 19675,
+     "price": 19660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -6862,11 +6863,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-19": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0xOSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -6879,6 +6879,7 @@
     "cheapest_tab": 9652
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 9652,
@@ -6931,7 +6932,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6956,7 +6957,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -6981,7 +6982,7 @@
      "price_level": null
     },
     {
-     "price": 19675,
+     "price": 19660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -7005,11 +7006,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-20": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0yMCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -7022,6 +7022,7 @@
     "cheapest_tab": 9652
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 9652,
@@ -7074,7 +7075,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7099,7 +7100,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7124,7 +7125,7 @@
      "price_level": null
     },
     {
-     "price": 19675,
+     "price": 19660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -7148,11 +7149,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-21": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0yMSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -7165,6 +7165,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -7192,7 +7193,7 @@
      "price_level": "typical"
     },
     {
-     "price": 11660,
+     "price": 10660,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -7217,7 +7218,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7242,7 +7243,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7267,7 +7268,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -7291,11 +7292,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-22": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0yMigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -7308,6 +7308,7 @@
     "cheapest_tab": 10660
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 10660,
@@ -7360,7 +7361,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7385,7 +7386,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7410,7 +7411,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -7434,11 +7435,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-23": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0yMygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -7451,6 +7451,7 @@
     "cheapest_tab": 9652
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 9652,
@@ -7503,7 +7504,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7528,7 +7529,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7553,7 +7554,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -7577,11 +7578,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-24": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0yNCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -7589,14 +7589,15 @@
     "level": "typical",
     "typical_low": 5800,
     "typical_high": 9500,
-    "google_lowest": 9186,
+    "google_lowest": 8867,
     "level_code": 4,
-    "cheapest_tab": 9186
+    "cheapest_tab": 8867
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -7646,7 +7647,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7671,7 +7672,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7696,7 +7697,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -7720,11 +7721,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-25": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0yNSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -7737,6 +7737,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -7789,7 +7790,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7814,7 +7815,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7839,7 +7840,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -7863,11 +7864,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-26": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0yNigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -7880,6 +7880,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -7907,7 +7908,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -7932,7 +7933,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7957,7 +7958,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -7982,7 +7983,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -8006,11 +8007,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-27": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0yNygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -8018,14 +8018,15 @@
     "level": "typical",
     "typical_low": 5800,
     "typical_high": 9500,
-    "google_lowest": 9186,
+    "google_lowest": 8867,
     "level_code": 4,
-    "cheapest_tab": 9186
+    "cheapest_tab": 8867
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -8075,7 +8076,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8100,7 +8101,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8125,7 +8126,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -8149,11 +8150,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-28": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0yOCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -8166,6 +8166,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -8218,7 +8219,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8243,7 +8244,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8268,7 +8269,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -8292,11 +8293,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-29": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0yOSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -8309,6 +8309,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -8361,7 +8362,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8386,7 +8387,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8411,7 +8412,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -8435,11 +8436,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-30": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0zMCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -8452,6 +8452,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -8504,7 +8505,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8529,7 +8530,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8554,7 +8555,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -8578,11 +8579,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-07-31": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wNy0zMSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -8595,6 +8595,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -8622,7 +8623,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -8647,7 +8648,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8672,7 +8673,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8697,7 +8698,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -8721,11 +8722,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-01": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0wMSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -8738,6 +8738,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -8765,7 +8766,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -8790,7 +8791,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8815,7 +8816,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8840,7 +8841,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -8864,11 +8865,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-02": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0wMigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -8881,6 +8881,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -8908,7 +8909,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -8933,7 +8934,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8958,7 +8959,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -8983,7 +8984,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -9007,11 +9008,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-03": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0wMygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -9024,6 +9024,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -9051,7 +9052,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -9076,7 +9077,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9101,7 +9102,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9126,7 +9127,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -9150,11 +9151,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-04": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0wNCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -9167,6 +9167,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -9219,7 +9220,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9244,7 +9245,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9269,7 +9270,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -9293,11 +9294,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-05": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0wNSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -9310,6 +9310,7 @@
     "cheapest_tab": 9652
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 9652,
@@ -9362,7 +9363,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9387,7 +9388,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9412,7 +9413,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -9436,11 +9437,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-06": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0wNigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -9453,6 +9453,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -9505,7 +9506,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9530,7 +9531,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9555,7 +9556,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -9579,11 +9580,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-07": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0wNygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -9596,6 +9596,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -9623,7 +9624,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -9648,7 +9649,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9673,7 +9674,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9698,7 +9699,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -9722,11 +9723,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-08": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0wOCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -9739,6 +9739,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -9791,7 +9792,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9816,7 +9817,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9841,7 +9842,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -9865,11 +9866,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-09": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0wOSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -9882,6 +9882,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -9909,7 +9910,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -9934,7 +9935,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9959,7 +9960,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -9984,7 +9985,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -10008,11 +10009,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-10": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0xMCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -10025,6 +10025,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -10077,7 +10078,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10102,7 +10103,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10127,7 +10128,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -10151,11 +10152,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-11": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0xMSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -10168,6 +10168,7 @@
     "cheapest_tab": 11592
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 11592,
@@ -10220,7 +10221,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10245,7 +10246,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10270,7 +10271,7 @@
      "price_level": null
     },
     {
-     "price": 18675,
+     "price": 18660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -10294,11 +10295,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-12": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0xMigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -10311,6 +10311,7 @@
     "cheapest_tab": 11592
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 11592,
@@ -10363,7 +10364,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10388,7 +10389,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10413,7 +10414,7 @@
      "price_level": null
     },
     {
-     "price": 18675,
+     "price": 18660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -10437,11 +10438,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-13": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0xMygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -10454,6 +10454,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -10506,7 +10507,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10531,7 +10532,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10556,7 +10557,7 @@
      "price_level": null
     },
     {
-     "price": 22675,
+     "price": 22660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -10580,49 +10581,24 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-14": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0xNCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
    "insight": {
-    "level": "typical",
+    "level": "high",
     "typical_low": 5800,
     "typical_high": 11000,
-    "google_lowest": 6623,
-    "level_code": 2,
-    "cheapest_tab": 6623
+    "google_lowest": 11592,
+    "level_code": 5,
+    "cheapest_tab": 11592
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
-    {
-     "price": 6623,
-     "currency": "THB",
-     "airlines": [
-      "Thai Vietjet Air"
-     ],
-     "airline_code": "VZ",
-     "stops": 0,
-     "duration_min": 340,
-     "dep_time": "00:15",
-     "arr_time": "07:55",
-     "arr_day_offset": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "from_airport": "BKK",
-       "to_airport": "KIX",
-       "departure": "2027-08-14T00:15",
-       "arrival": "2027-08-14T07:55",
-       "duration_min": 340,
-       "plane": "Boeing 737"
-      }
-     ],
-     "price_level": "typical"
-    },
     {
      "price": 11592,
      "currency": "THB",
@@ -10646,10 +10622,35 @@
        "plane": "Airbus A330"
       }
      ],
+     "price_level": "high"
+    },
+    {
+     "price": 11674,
+     "currency": "THB",
+     "airlines": [
+      "Thai Vietjet Air"
+     ],
+     "airline_code": "VZ",
+     "stops": 0,
+     "duration_min": 340,
+     "dep_time": "00:15",
+     "arr_time": "07:55",
+     "arr_day_offset": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "from_airport": "BKK",
+       "to_airport": "KIX",
+       "departure": "2027-08-14T00:15",
+       "arrival": "2027-08-14T07:55",
+       "duration_min": 340,
+       "plane": "Boeing 737"
+      }
+     ],
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10674,7 +10675,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10699,7 +10700,7 @@
      "price_level": null
     },
     {
-     "price": 22675,
+     "price": 22660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -10723,11 +10724,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-15": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0xNSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -10740,6 +10740,7 @@
     "cheapest_tab": 10660
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 10660,
@@ -10792,7 +10793,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10817,7 +10818,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10842,7 +10843,7 @@
      "price_level": null
     },
     {
-     "price": 22675,
+     "price": 22660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -10866,11 +10867,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-16": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0xNigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -10883,6 +10883,7 @@
     "cheapest_tab": 9652
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 9652,
@@ -10935,7 +10936,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10960,7 +10961,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -10985,7 +10986,7 @@
      "price_level": null
     },
     {
-     "price": 22675,
+     "price": 22660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -11009,11 +11010,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-17": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0xNygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -11026,6 +11026,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -11078,7 +11079,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11103,7 +11104,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11128,7 +11129,7 @@
      "price_level": null
     },
     {
-     "price": 22675,
+     "price": 22660,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -11152,11 +11153,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-18": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0xOCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -11169,6 +11169,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -11221,7 +11222,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11246,7 +11247,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11271,7 +11272,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -11295,11 +11296,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-19": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0xOSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -11312,6 +11312,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -11364,7 +11365,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11389,7 +11390,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11414,7 +11415,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -11438,11 +11439,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-20": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0yMCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -11455,6 +11455,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -11507,7 +11508,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11532,7 +11533,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11557,7 +11558,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -11581,11 +11582,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-21": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0yMSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -11598,6 +11598,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -11625,7 +11626,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -11650,7 +11651,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11675,7 +11676,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11700,7 +11701,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -11724,11 +11725,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-22": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0yMigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -11741,6 +11741,7 @@
     "cheapest_tab": 9652
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 9652,
@@ -11793,7 +11794,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11818,7 +11819,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11843,7 +11844,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -11867,11 +11868,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-23": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0yMygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -11884,6 +11884,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -11911,7 +11912,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -11936,7 +11937,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11961,7 +11962,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -11986,7 +11987,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -12010,11 +12011,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-24": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0yNCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -12027,6 +12027,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -12079,7 +12080,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12104,7 +12105,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12129,7 +12130,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -12153,11 +12154,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-25": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0yNSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -12170,6 +12170,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -12222,7 +12223,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12247,7 +12248,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12272,7 +12273,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -12296,11 +12297,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-26": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0yNigAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -12313,6 +12313,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -12365,7 +12366,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12390,7 +12391,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12415,7 +12416,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -12439,11 +12440,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-27": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0yNygAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -12456,6 +12456,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -12483,7 +12484,7 @@
      "price_level": "typical"
     },
     {
-     "price": 10660,
+     "price": 9652,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -12508,7 +12509,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12533,7 +12534,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12558,7 +12559,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -12582,11 +12583,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-28": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0yOCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -12599,6 +12599,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -12626,7 +12627,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -12651,7 +12652,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12676,7 +12677,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12701,7 +12702,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -12725,11 +12726,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-29": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0yOSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -12742,6 +12742,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -12769,7 +12770,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -12794,7 +12795,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12819,7 +12820,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12844,7 +12845,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -12868,11 +12869,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-30": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0zMCgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -12885,6 +12885,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -12912,7 +12913,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -12937,7 +12938,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12962,7 +12963,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -12987,7 +12988,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -13011,11 +13012,10 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   },
   "2027-08-31": {
-   "checked_at": "2026-12-06T18:21:35+07:00",
+   "checked_at": "2026-12-13T10:55:29+07:00",
    "status": "ok",
    "n_raw": 5,
    "booking_url": "https://www.google.com/travel/flights/search?tfs=QgEBSAGYAQIaIxIKMjAyNy0wOC0zMSgAagUSA0JLS3IFEgNLSVhqBRIDRE1L&hl=en&curr=THB",
@@ -13028,6 +13028,7 @@
     "cheapest_tab": 6623
    },
    "tab_price": null,
+   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB",
    "flights": [
     {
      "price": 6623,
@@ -13055,7 +13056,7 @@
      "price_level": "typical"
     },
     {
-     "price": 9186,
+     "price": 8867,
      "currency": "THB",
      "airlines": [
       "Thai AirAsia X"
@@ -13080,7 +13081,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -13105,7 +13106,7 @@
      "price_level": null
     },
     {
-     "price": 13650,
+     "price": 13640,
      "currency": "THB",
      "airlines": [
       "THAI"
@@ -13130,7 +13131,7 @@
      "price_level": null
     },
     {
-     "price": 17175,
+     "price": 17160,
      "currency": "THB",
      "airlines": [
       "JAL"
@@ -13154,9 +13155,8 @@
      ],
      "price_level": null
     }
-   ],
-   "search": "BKK/DMK>KIX|stops:0|economy|adults:1|THB"
+   ]
   }
  },
- "updated_at": "2026-12-06T18:21:35+07:00"
+ "updated_at": "2026-12-13T10:55:29+07:00"
 }
