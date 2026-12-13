@@ -4,7 +4,7 @@ import json
 import random
 
 from tracker.config import Config
-from tracker.scrape import parse_delay, plan_requests, run_scrape
+from tracker.scrape import parse_delay, plan_requests, progress, run_scrape
 from tracker.source import Flight
 from tracker.storage import BKK, Storage
 
@@ -344,3 +344,8 @@ def test_old_history_file_is_upgraded_not_dropped(tmp_path):
     assert [x["min_price"] for x in rows] == ["8188", "6000"]
     assert rows[0]["search"] == "" and rows[1]["search"] == r.search_key
     assert path.read_text("utf-8").splitlines()[0].endswith(",tab_price,search,quality")
+
+
+def test_progress_shows_count_percent_and_eta():
+    assert progress(30, 150, START, START + dt.timedelta(minutes=5)) == "[ 30/150  20% eta 20m00s]"
+    assert progress(150, 150, START, START + dt.timedelta(minutes=25)) == "[150/150 100% eta done]"

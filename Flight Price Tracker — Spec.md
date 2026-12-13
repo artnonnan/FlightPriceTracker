@@ -6,7 +6,7 @@ Dec 6, 2026 · @Nontanan Samkhamlue
 
 Git hub : https://github.com/artnonnan/FlightPriceTracker
 
-ระบบนี้เช็คราคาตั๋ว**เที่ยวเดียว (ขาไป)** จาก Google Flights ด้วย library `fast-flights` วันละ 3 รอบผ่าน GitHub Actions เก็บประวัติราคาเป็นไฟล์ใน repo แสดงผลบน dashboard static ที่ GitHub Pages และแจ้งเตือนทาง Telegram ค่าใช้จ่าย 0 บาท ไม่มี server และไม่มี API key ที่ต้องจ่ายเงิน
+ระบบนี้เช็คราคาตั๋ว**เที่ยวเดียว (ขาไป)** จาก Google Flights ด้วย library `fast-flights` โดยสั่งรัน `scrape.cmd` เองบนเครื่อง (เลิกใช้ GitHub Actions และรอบตามเวลาตั้งแต่ 13 ธ.ค. 2026) เก็บประวัติราคาเป็นไฟล์ใน repo แสดงผลบน dashboard static ที่เปิดดูในเครื่อง และแจ้งเตือนทาง Telegram ได้ถ้าสั่งเอง ค่าใช้จ่าย 0 บาท ไม่มี server และไม่มี API key ที่ต้องจ่ายเงิน
 
 เส้นทางแรกคือ CNX → FUK และเพิ่มเส้นทางอื่น (เช่น BKK → KIX หรือขากลับ FUK → CNX แยกเป็นอีก route) ได้ด้วยการแก้ `routes.yaml` อย่างเดียว
 
@@ -21,9 +21,11 @@ Git hub : https://github.com/artnonnan/FlightPriceTracker
 
 - ไม่ค้นแบบไป-กลับ (ถ้าต้องการขากลับ ให้เพิ่มเป็น route เที่ยวเดียวอีกเส้น)
 - ไม่จองตั๋ว แค่ส่งลิงก์ไป Google Flights
-- ไม่มี backend, login หรือปุ่มสั่งค้นจากหน้าเว็บ (สั่งรันเองผ่าน `workflow_dispatch` ใน GitHub)
+- ไม่มี backend, login หรือปุ่มสั่งค้นจากหน้าเว็บ (สั่งรันเองด้วย `scrape.cmd`)
 
 ## สถาปัตยกรรม
+
+> 13 ธ.ค. 2026: ปัจจุบัน `scrape.cmd` บนเครื่องทำแค่ Scrape → Store → Build (ดูหัวข้อ "การรันบนเครื่อง") ลำดับข้างล่างคือแบบเดิมตอนใช้ GitHub Actions
 
 ทุกอย่างรันใน GitHub Actions workflow เดียว ไม่มี server รันค้างไว้ แต่ละรอบทำงานต่อกันตามลำดับนี้:
 
@@ -41,8 +43,8 @@ Git hub : https://github.com/artnonnan/FlightPriceTracker
 | Config | YAML + Pydantic v2 |
 | ข้อมูล | CSV (ประวัติ) + JSON (snapshot และข้อมูลหน้าเว็บ) |
 | Dashboard | HTML + vanilla JS + Chart.js จาก CDN ไม่มี build step |
-| Scheduler | GitHub Actions `schedule` + `workflow_dispatch` |
-| Hosting | GitHub Pages ผ่าน `actions/deploy-pages` |
+| Scheduler | ไม่มี สั่งเองด้วย `scrape.cmd` |
+| Hosting | เปิดในเครื่องด้วย `python -m http.server -d site` |
 | แจ้งเตือน | Telegram Bot API |
 
 repo ต้องเป็น **public** เพราะ GitHub Free เปิดให้ใช้ GitHub Pages เฉพาะ repo public ([GitHub plans](https://docs.github.com/en/get-started/learning-about-github/githubs-plans)) และ repo public ใช้ Actions ได้ฟรีไม่จำกัดนาที ข้อมูลราคาและเส้นทางที่ตามจึงเปิดให้คนอื่นเห็นได้ ส่วน token ของ Telegram เก็บใน GitHub Secrets
@@ -157,57 +159,21 @@ routes:
 
 เวลาเก็บเป็น ISO 8601 เวลาไทย (`+07:00`) ทุกแถวของรอบเดียวกันใช้ `observed_at` เป็นเวลาเริ่มรอบ ราคาเป็นจำนวนเต็มหน่วยบาท `arr_time` ที่ถึงวันถัดไปเขียนเป็น `17:00+1` แถวที่ค้นไม่สำเร็จยังบันทึกไว้ด้วย `status=error` และ `min_price` ว่าง เพื่อให้เห็นช่วงที่ scraper พัง ไฟล์ถูกเขียนทีละวันระหว่างรอบ ถ้า job โดน timeout กลางทาง ข้อมูลที่ค้นแล้วจะไม่หาย
 
-## GitHub Actions workflow
+## การรันบนเครื่อง (scrape.cmd)
 
-ไฟล์เดียว `.github/workflows/track.yml` รันวันละ 3 รอบตามเวลาไทย 06:40, 13:20, 21:10 (cron ของ GitHub เป็น UTC และมักรันช้ากว่าเวลาที่ตั้ง จึงเลี่ยงนาทีที่ 0)
+13 ธ.ค. 2026: เลิกใช้ GitHub Actions และไม่รันตามเวลาแล้ว ลบ `.github/workflows/track.yml` ออก และ disable task `GitHub runner - FlightPriceTracker` ใน Task Scheduler การ scrape ทุกครั้งสั่งเองบนเครื่องที่บ้านเท่านั้น
 
-```yaml
-name: track
-on:
-  schedule:
-    - cron: "40 23 * * *"   # 06:40 BKK
-    - cron: "20 6 * * *"    # 13:20 BKK
-    - cron: "10 14 * * *"   # 21:10 BKK
-  workflow_dispatch:
-    inputs:
-      route: { description: "route key (ว่าง = ทุก route)", required: false }
-      dry_run: { type: boolean, default: false }
-  push:
-    paths: ["site/**", "tracker/build.py"]   # แก้หน้าเว็บแล้ว deploy ใหม่โดยไม่ scrape
+`scrape.cmd` ที่ root ของ repo เปิดเป็นหน้าต่าง cmd ให้เห็น progress ทุกบรรทัด:
 
-concurrency: { group: track, cancel-in-progress: false }
-permissions: { contents: write, pages: write, id-token: write }
-```
+1. `python -m tracker scrape` ด้วย Python ใน `.venv` (args ทั้งหมดส่งต่อให้ scrape เช่น `--route cnx-fuk`, `--limit 5`, `--dry-run`) ไม่ใส่ `--route` = ทุก route ที่ `enabled` ค้นต่อกันใน 1 รอบ แล้วบันทึกสรุปลง `data/state.json` → `last_run`
+2. `python -m tracker build` → `site/data/`
+3. พิมพ์เวลาจบกับ exit code แล้ว `pause` ค้างหน้าต่างไว้ให้อ่าน
 
-Job `test`: `ruff check` + `pytest` (ไม่เรียก Google จริง)
+ทุกบรรทัดของวันที่ค้นขึ้นต้นด้วย progress เช่น `[ 30/150  20% eta 20m00s] bkk-kix 2027-01-05 ok       6,530 THB` (eta คิดจากเวลาเฉลี่ยต่อวันที่ค้นมาแล้ว)
 
-Job `plan` (`needs: test`, ข้ามเมื่อ trigger เป็น `push`): `python -m tracker routes [--route X]` ส่งรายชื่อ route เป็น JSON ให้ matrix
+เปิดหน้าต่างใหม่จาก PowerShell: `Start-Process cmd -ArgumentList '/c','D:\Engine\FlightPriceTracker\scrape.cmd'` หรือดับเบิลคลิก `scrape.cmd`
 
-Job `scrape` — **1 job ต่อ 1 route รันพร้อมกันบนคนละ runner** (`strategy.matrix`, `fail-fast: false`), `timeout-minutes: 45` (route ยาวสุด 151 วัน × ราว 9 วินาที ≈ 23 นาที):
-
-1. checkout → setup uv → `uv sync --frozen`
-2. `uv run python -m tracker scrape --route X --summary-out summaries/summary-X.json [--dry-run]` เขียนสรุปผลลงไฟล์แทน `state.json` เพราะหลาย job ใช้ `state.json` ร่วมกันไม่ได้ job จะล้ม (exit 1) เฉพาะเมื่อค้นสำเร็จไม่ถึงครึ่ง ส่วน route ที่ยังไม่มีเที่ยวบินขายเลยไม่นับว่าล้ม
-3. อัปโหลดสรุปผลเป็น artifact
-4. commit เฉพาะ `data/history/X/`, `data/flights/X/` กับ `data/latest/X.json` ด้วยข้อความ `data: X 2026-12-06 21:10 (+151 rows)` แล้ว `git pull --rebase && git push` (ลองใหม่ได้ 5 ครั้ง) แต่ละ job แตะคนละไฟล์จึง rebase ไม่ชนกัน ขั้นนี้ใส่ `if: ${{ !cancelled() }}` ข้อมูลที่ค้นได้ก่อนพังจึงยังถูก commit (แต่ถ้า job โดน timeout GitHub จะข้ามทุกขั้นที่เหลือ ข้อมูลของรอบนั้นจะหาย)
-
-Job `finalize` (`needs: [plan, scrape]`, รันแม้บาง route ล้ม):
-
-1. checkout `main` ล่าสุด (มีข้อมูลที่ทุก route เพิ่ง push) แล้วดาวน์โหลดสรุปผลทุก route
-2. `python -m tracker finalize` รวมสรุปผลเป็น `state.json` → `last_run` และคิดสถานะรวม (`down` ถ้าค้นสำเร็จไม่ถึงครึ่ง หรือไม่มี route ไหนมีราคาเลย)
-3. `python -m tracker alert` (ใช้ secrets `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`) ส่ง `--scrape-failed` ถ้ามี scrape job ไหนล้ม
-4. commit `data/state.json`
-
-Job `deploy` (`needs: [test, finalize]`, `if: ${{ !cancelled() && needs.test.result == 'success' }}`):
-
-1. checkout ด้วย `ref: ${{ github.ref_name }}` เพื่อให้ได้ commit ข้อมูลล่าสุด (ถ้าไม่ใส่ จะได้ commit ที่ทำให้ workflow เริ่ม ซึ่งเป็นข้อมูลเก่า)
-2. `uv run python -m tracker build` → สร้าง `site/data/*.json`
-3. `actions/upload-pages-artifact` จาก `site/` → `actions/deploy-pages` (ถ้า Pages ตอบว่า "Deployment failed" จะรอ 60 วินาทีแล้วลองใหม่ 1 ครั้ง)
-
-ล็อก concurrency แยกตาม job: `scrape-{route}` (route เดียวกันรันทีละรอบ), `finalize`, `pages` push โค้ดจึง test และ deploy ได้ทันทีโดยไม่ต้องรอ scrape
-
-ต้องตั้งใน repo: Settings → Pages → Source = GitHub Actions และใส่ secrets ของ Telegram ถ้า scrape ล้มหรือถูกข้าม deploy ยังต้องรันได้จากข้อมูลเดิม (เงื่อนไข `!cancelled()` ข้างบน) แต่ถ้า test ตกจะไม่ deploy
-
-commit ที่ bot push ด้วย `GITHUB_TOKEN` จะไม่ trigger workflow ซ้ำ จึงไม่เกิด loop
+ไม่ทำอัตโนมัติ: commit/push ข้อมูล, ส่ง Telegram (`tracker alert`), deploy GitHub Pages ถ้าต้องการให้สั่งแยกเอง ข้อมูลที่ commit และหน้า GitHub Pages จึงค้างอยู่ที่รอบสุดท้ายของ Actions (13 ธ.ค. 2026 12:55) จนกว่าจะ push เอง
 
 ## Dashboard (GitHub Pages)
 
@@ -238,7 +204,7 @@ commit ที่ bot push ด้วย `GITHUB_TOKEN` จะไม่ trigger wo
 
 ## แจ้งเตือน (Telegram)
 
-ส่งผ่าน Telegram Bot API หลัง scrape ทุกรอบ รวมทุก alert ของรอบไว้ในข้อความเดียว ถ้าไม่ได้ตั้ง secrets ให้ข้ามโดยไม่ error
+ไม่ได้ส่งอัตโนมัติแล้ว สั่ง `python -m tracker alert` เองหลัง scrape (ต้องตั้ง env `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`) ส่งผ่าน Telegram Bot API รวมทุก alert ของรอบไว้ในข้อความเดียว ถ้าไม่ได้ตั้ง secrets ให้ข้ามโดยไม่ error
 
 > รายละเอียดการแจ้งเตือนจะคุยกันอีกทีตอนทำ M4 ข้างล่างนี้เป็นสิ่งที่ตกลงกันไว้แล้ว
 
@@ -266,7 +232,7 @@ commit ที่ bot push ด้วย `GITHUB_TOKEN` จะไม่ trigger wo
 
 ```
 FlightPriceTracker/
-├─ .github/workflows/track.yml
+├─ scrape.cmd         # เปิด cmd: scrape แล้ว build (ส่ง args ต่อให้ scrape)
 ├─ config/routes.yaml
 ├─ tracker/
 │  ├─ __main__.py     # CLI: scrape | alert | build  (--route, --dry-run)

@@ -241,6 +241,15 @@ def search_with_retry(
     raise AssertionError("unreachable")
 
 
+def progress(index: int, total: int, started_at: dt.datetime, current: dt.datetime) -> str:
+    width = len(str(total))
+    pct = index * 100 // total if total else 100
+    elapsed = max((current - started_at).total_seconds(), 0.0)
+    left = int(elapsed / index * (total - index)) if index else 0
+    eta = f"{left // 60}m{left % 60:02d}s" if index < total else "done"
+    return f"[{index:>{width}}/{total} {pct:>3}% eta {eta}]"
+
+
 def run_scrape(
     plan: list[tuple[Route, dt.date]],
     *,
@@ -256,7 +265,8 @@ def run_scrape(
     summary = RunSummary(started_at=started_at)
     streak: dict[str, int] = {}
     first = True
-    for route, date in plan:
+    total = len(plan)
+    for index, (route, date) in enumerate(plan, start=1):
         rs = summary.routes.setdefault(route.key, RouteSummary())
         rs.planned += 1
         if rs.stopped:
@@ -271,7 +281,8 @@ def run_scrape(
         rs.mismatch += result.mismatch
         cheapest = result.cheapest
         price = f"{cheapest.price:,} {cheapest.currency}" if cheapest else "-"
-        log(f"{route.key} {date} {result.status:<8} {price}")
+        bar = progress(index, total, started_at, now())
+        log(f"{bar} {route.key} {date} {result.status:<8} {price}")
         on_result(route, result)
 
         if result.succeeded:
