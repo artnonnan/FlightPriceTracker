@@ -1,49 +1,29 @@
 {
  "last_run": {
-  "started_at": "2026-12-13T11:18:07+07:00",
-  "finished_at": "2026-12-13T12:53:29+07:00",
+  "started_at": "2026-12-13T12:55:41+07:00",
+  "finished_at": "2026-12-13T13:02:57+07:00",
   "health": "partial",
-  "planned": 335,
-  "succeeded": 325,
-  "ok": 264,
+  "planned": 31,
+  "succeeded": 30,
+  "ok": 28,
   "filtered": 0,
-  "empty": 61,
-  "error": 10,
+  "empty": 2,
+  "error": 1,
   "skipped": 0,
   "mismatch": 0,
   "routes": {
-   "bkk-fuk-h1": {
-    "planned": 151,
-    "ok": 148,
-    "filtered": 0,
-    "empty": 0,
-    "error": 3,
-    "skipped": 0,
-    "mismatch": 0,
-    "stopped": false
-   },
    "bkk-fuk-q4": {
-    "planned": 92,
+    "planned": 31,
     "ok": 28,
     "filtered": 0,
-    "empty": 61,
-    "error": 3,
-    "skipped": 0,
-    "mismatch": 0,
-    "stopped": false
-   },
-   "bkk-kix": {
-    "planned": 92,
-    "ok": 88,
-    "filtered": 0,
-    "empty": 0,
-    "error": 4,
+    "empty": 2,
+    "error": 1,
     "skipped": 0,
     "mismatch": 0,
     "stopped": false
    }
   },
-  "rows": 335
+  "rows": 31
  },
  "routes": {
   "bkk-kix": {
@@ -75,6 +55,6 @@
   }
  },
  "alerts": {
-  "scraper_down_date": "2026-12-13"
+  "scraper_down_date": "2026-12-14"
  }
 }
